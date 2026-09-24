@@ -1,0 +1,318 @@
+{
+  "global": {
+    "companyName": "GrowthHive Digital Marketing",
+    "logo": {
+      "src": "/images/logo.png",
+      "alt": "GrowthHive Logo"
+    },
+    "contact": {
+      "address": "123 Business Street, New Delhi, India",
+      "phone": "+91 98765 43210",
+      "email": "info@growthhive.com"
+    },
+    "socials": [
+      { "name": "LinkedIn", "url": "#", "icon": "FaLinkedinIn" },
+      { "name": "Instagram", "url": "#", "icon": "FaInstagram" },
+      { "name": "X", "url": "#", "icon": "FaXTwitter" },
+      { "name": "Facebook", "url": "#", "icon": "FaFacebookF" },
+      { "name": "YouTube", "url": "#", "icon": "FaYoutube" }
+    ]
+  },
+  "topbar": {
+    "hours": "Mon - Fri: 9:00 AM - 6:00 PM"
+  },
+  "navbar": {
+    "menu": [
+      { "label": "Home", "href": "/" },
+      { "label": "About Us", "href": "/about" },
+      { "label": "Services", "hasDropdown": true },
+      { "label": "Industries", "hasDropdown": true },
+      { "label": "Case Study", "href": "/case-study" },
+      { "label": "Blog", "href": "/blog" },
+      { "label": "Careers", "href": "/careers" }
+    ],
+    "cta": {
+      "label": "Get In Touch",
+      "href": "/contact"
+    }
+  },
+  "heroBanner": {
+    "badge": "Grow Your Brand Online",
+    "heading": {
+      "main": "Smart Digital Marketing\nfor Real ",
+      "highlight": "Business Growth"
+    },
+    "description": "We help brands grow online with proven digital marketing strategies — from SEO and social media to paid ads and content that connects with your audience.",
+    "features": [
+      { "title": "SEO", "subtitle": "Rank Higher", "icon": "Search" },
+      { "title": "Social Media", "subtitle": "Build Your Brand", "icon": "Megaphone" },
+      { "title": "Google Ads", "subtitle": "Get More Leads", "icon": "Target" },
+      { "title": "Content Marketing", "subtitle": "Tell Your Story", "icon": "FileText" }
+    ],
+    "image": {
+      "src": "/images/Hero-banner.png",
+      "alt": "Digital Marketing Professional"
+    }
+  },
+  "aboutUs": {
+    "badge": "About Us",
+    "heading": {
+      "main": "More Than a Team, \n",
+      "highlight": "Your Growth Partner"
+    },
+    "description": "At GrowthHive, we're a close-knit team of strategists, creatives and digital experts who are passionate about helping businesses grow. We combine fresh ideas, practical strategies and a result-driven approach to create digital experiences that make a real impact.",
+    "image": {
+      "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtXexi9ghrTrXBqNA7bIBbpDg_S4vAg-CVDJC-OWNWl1_QeLkdSNRVcgfj&s=10",
+      "alt": "Our Team"
+    },
+    "features": [
+      {
+        "title": "Our Mission",
+        "description": "To empower businesses with innovative digital solutions that create real opportunities.",
+        "icon": "Lightbulb"
+      },
+      {
+        "title": "Our People",
+        "description": "A passionate team of strategists, designers and marketers committed to your success.",
+        "icon": "FaUsers"
+      },
+      {
+        "title": "Our Approach",
+        "description": "Data-driven strategies, creative execution and continuous optimization for long-term growth.",
+        "icon": "FaChartColumn"
+      }
+    ],
+    "cta": {
+      "label": "Know More About Us",
+      "href": "/why-choose-us"
+    }
+  },
+  "services": {
+    "badge": "Our Services",
+    "heading": {
+      "main": "Digital Marketing ",
+      "highlight": "Services"
+    },
+    "description": "Strategic, creative and data-driven digital marketing solutions to help your brand grow, get noticed and achieve real results.",
+    "list": [
+      {
+        "title": "PPC Advertising",
+        "description": "We create data-driven PPC campaigns that deliver instant visibility, targeted traffic and higher conversions for your business.",
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&q=80",
+        "icon": "TbHandClick"
+      },
+      {
+        "title": "SEO Optimization",
+        "description": "We help your website rank higher on search engines with proven SEO strategies that drive organic traffic and long-term growth.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80",
+        "icon": "SEO_Custom"
+      },
+      {
+        "title": "Web Development",
+        "description": "We build custom, high-performance websites that are fast, responsive and designed to convert visitors into customers.",
+        "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500&q=80",
+        "icon": "WebDev_Custom"
+      }
+    ]
+  },
+  "caseStudies": {
+    "badge": "Case Studies",
+    "heading": {
+      "main": "Real Businesses. ",
+      "highlight": "Real Growth."
+    },
+    "description": "Discover how we've helped brands across industries achieve their goals with creative strategies and measurable results.",
+    "list": [
+      {
+        "category": "Real Estate",
+        "title": "Property Leads Growth",
+        "description": "How we helped a real estate brand increase qualified leads by 180% through targeted campaigns.",
+        "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=500&q=80"
+      },
+      {
+        "category": "E-Commerce",
+        "title": "Higher Conversion Rates",
+        "description": "How we improved an eCommerce brand's conversion rate by 3x with data-driven strategies.",
+        "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&q=80"
+      },
+      {
+        "category": "Beauty & Personal Care",
+        "title": "Boosted Online Sales",
+        "description": "How we helped a skincare brand grow online revenue by 250% with strategic social media marketing.",
+        "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=500&q=80"
+      },
+      {
+        "category": "Healthcare",
+        "title": "More Patient Inquiries",
+        "description": "How we helped a healthcare provider increase patient inquiries by 150% through local SEO and content marketing.",
+        "image": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=500&q=80"
+      }
+    ],
+    "cta": {
+      "label": "View All Case Studies",
+      "href": "#"
+    }
+  },
+  "team": {
+    "badge": "Our Team",
+    "heading": {
+      "main": "Driven by People, ",
+      "highlight": "Powered by Passion"
+    },
+    "description": "Meet the talented individuals working behind the scenes to make your digital dreams a reality.",
+    "members": [
+      {
+        "name": "Aarohi Sharma",
+        "role": "Strategy Lead",
+        "desc": "Turns ideas into clear strategies that drive measurable results.",
+        "image": "https://i.pravatar.cc/150?u=aarohi",
+        "gender": "Her",
+        "icon": "Lightbulb"
+      },
+      {
+        "name": "Rohan Mehta",
+        "role": "Tech & Development",
+        "desc": "Builds digital experiences that are fast, scalable and future-ready.",
+        "image": "https://i.pravatar.cc/150?u=rohan",
+        "gender": "Him",
+        "icon": "Code"
+      },
+      {
+        "name": "Meera Kapoor",
+        "role": "Creative Lead",
+        "desc": "Brings brands to life through creative design and storytelling.",
+        "image": "https://i.pravatar.cc/150?u=meera",
+        "gender": "Her",
+        "icon": "Pencil"
+      },
+      {
+        "name": "Karan Verma",
+        "role": "Growth Specialist",
+        "desc": "Focuses on data-driven marketing to help brands grow and scale.",
+        "image": "https://i.pravatar.cc/150?u=karan",
+        "gender": "Him",
+        "icon": "BarChart"
+      }
+    ]
+  },
+  "blog": {
+    "badge": "Our Blog",
+    "heading": {
+      "main": "Stories, Strategies and Insights \nfor a Better ",
+      "highlight": "Digital Tomorrow"
+    },
+    "description": "Thoughts, trends and practical guides to help you build, grow and stay ahead in the ever-evolving digital world.",
+    "posts": [
+      {
+        "category": "Marketing",
+        "date": "Oct 15, 2024",
+        "title": "10 Digital Marketing Strategies for 2024",
+        "description": "Discover the core strategies to maximize your online visibility and boost growth.",
+        "image": "https://images.unsplash.com/photo-1432821596592-e2c18b78144f?w=500&q=80"
+      },
+      {
+        "category": "Strategy",
+        "date": "Oct 10, 2024",
+        "title": "A Practical Guide to Building a Growth Strategy",
+        "description": "Learn how to establish a solid growth strategy for your business with actionable steps.",
+        "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=500&q=80"
+      },
+      {
+        "category": "Design",
+        "date": "Oct 05, 2024",
+        "title": "How Great Design Builds Stronger Connections",
+        "description": "Uncover how highly converting creatives and web design can help your business stand out.",
+        "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&q=80"
+      }
+    ]
+  },
+  "whyChooseUs": {
+    "heading": {
+      "main": "Why Choose ",
+      "highlight": "Us"
+    },
+    "description": "We don't just market brands — we help them grow with purpose, strategy and measurable results.",
+    "image": {
+      "src": "/images/why-choose.jpg",
+      "alt": "Why Choose Us"
+    },
+    "features": [
+      {
+        "title": "Tailored Strategies",
+        "description": "Custom marketing solutions designed for your unique goals.",
+        "icon": "/icons/goal.png"
+      },
+      {
+        "title": "Transparent Communication",
+        "description": "Clear updates, honest insights and a true partnership approach.",
+        "icon": "/icons/chat-bubble.png"
+      },
+      {
+        "title": "Creative + Performance Focus",
+        "description": "Data-backed creativity that drives real business results.",
+        "icon": "/icons/light-on.png"
+      },
+      {
+        "title": "Continuous Optimization",
+        "description": "We test, learn and refine to keep your growth on track.",
+        "icon": "/icons/positive-dynamic.png"
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "TESTIMONIALS",
+    "heading": {
+      "main": "What Our ",
+      "highlight": "Clients Say"
+    },
+    "description": "Real feedback from businesses who have grown with GrowthHive.",
+    "list": [
+      {
+        "name": "Priya Sharma",
+        "role": "Marketing Manager, UrbanKart",
+        "quote": "\"GrowthHive helped us increase our brand visibility and brought in high-quality leads. Their team is professional, creative, and always supportive.\"",
+        "image": "https://i.pravatar.cc/150?u=priya",
+        "rating": 5
+      },
+      {
+        "name": "Rahul Mehta",
+        "role": "Founder, StyleHut",
+        "quote": "\"The social media strategy by GrowthHive delivered real results. Our engagement and sales both improved significantly within months. Highly recommended!\"",
+        "image": "https://i.pravatar.cc/150?u=rahul",
+        "rating": 5
+      }
+    ]
+  },
+  "footer": {
+    "description": "Helping brands grow online with data-driven strategies, creative ideas and measurable results.",
+    "quickLinks": [
+      { "label": "Home", "href": "/" },
+      { "label": "About Us", "href": "/about" },
+      { "label": "Services", "href": "/services" },
+      { "label": "Portfolio", "href": "/portfolio" },
+      { "label": "Blog", "href": "/blog" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "services": [
+      { "label": "Web Development", "href": "/services/web-development" },
+      { "label": "UI/UX Design", "href": "/services/ui-ux-design" },
+      { "label": "Digital Marketing", "href": "/services/digital-marketing" },
+      { "label": "Brand Strategy", "href": "/services/brand-strategy" },
+      { "label": "E-commerce Solutions", "href": "/services/ecommerce" },
+      { "label": "Consulting", "href": "/services/consulting" }
+    ],
+    "resources": [
+      { "label": "Team", "href": "/team" },
+      { "label": "Career", "href": "/careers" },
+      { "label": "FAQ", "href": "/faq" },
+      { "label": "Privacy Policy", "href": "/privacy-policy" },
+      { "label": "Terms & Conditions", "href": "/terms" },
+      { "label": "Support", "href": "/support" }
+    ],
+    "image": {
+      "src": "/images/footer.png",
+      "alt": "Digital marketing growth illustration"
+    },
+    "copyright": "© 2025 Growthhive Digital Marketing. All rights reserved."
+  }
+}
