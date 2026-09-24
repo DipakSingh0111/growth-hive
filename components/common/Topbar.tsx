@@ -1,8 +1,8 @@
 import React from 'react';
 import { Phone, Mail, MapPin, Search } from 'lucide-react';
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaYoutube, FaXTwitter } from 'react-icons/fa6';
-import data from '../data/growthHive.json';
-import { GrowthHiveData } from '../types/growthHive';
+import data from '../../data/growthHive.json';
+import { GrowthHiveData } from '../../types/growthHive';
 
 const getSocialIcon = (iconName: string, size: number) => {
   switch (iconName) {

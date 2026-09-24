@@ -1,5 +1,5 @@
 import HeroBanner from "../components/HeroBanner";
-import AboutUs from "../components/AboutUs";
+import AboutUs from "../components/common/AboutUs";
 import Services from "../components/Services";
 import CaseStudies from "../components/CaseStudies";
 import Team from "../components/Team";

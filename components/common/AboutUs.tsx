@@ -5,8 +5,8 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { Lightbulb, ArrowRight } from "lucide-react";
 import { FaUsers, FaChartColumn } from "react-icons/fa6";
-import data from "../data/growthHive.json";
-import { GrowthHiveData } from "../types/growthHive";
+import data from "../../data/growthHive.json";
+import { GrowthHiveData } from "../../types/growthHive";
 
 const getAboutIcon = (iconName: string) => {
   switch (iconName) {

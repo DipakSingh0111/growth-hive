@@ -11,11 +11,31 @@
       "email": "info@growthhive.com"
     },
     "socials": [
-      { "name": "LinkedIn", "url": "#", "icon": "FaLinkedinIn" },
-      { "name": "Instagram", "url": "#", "icon": "FaInstagram" },
-      { "name": "X", "url": "#", "icon": "FaXTwitter" },
-      { "name": "Facebook", "url": "#", "icon": "FaFacebookF" },
-      { "name": "YouTube", "url": "#", "icon": "FaYoutube" }
+      {
+        "name": "LinkedIn",
+        "url": "#",
+        "icon": "FaLinkedinIn"
+      },
+      {
+        "name": "Instagram",
+        "url": "#",
+        "icon": "FaInstagram"
+      },
+      {
+        "name": "X",
+        "url": "#",
+        "icon": "FaXTwitter"
+      },
+      {
+        "name": "Facebook",
+        "url": "#",
+        "icon": "FaFacebookF"
+      },
+      {
+        "name": "YouTube",
+        "url": "#",
+        "icon": "FaYoutube"
+      }
     ]
   },
   "topbar": {
@@ -23,17 +43,80 @@
   },
   "navbar": {
     "menu": [
-      { "label": "Home", "href": "/" },
-      { "label": "About Us", "href": "/about" },
-      { "label": "Services", "hasDropdown": true },
-      { "label": "Industries", "hasDropdown": true },
-      { "label": "Case Study", "href": "/case-study" },
-      { "label": "Blog", "href": "/blog" },
-      { "label": "Careers", "href": "/careers" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/#",
+        "hasDropdown": true,
+        "dropdown": [
+          {
+            "label": "About Us",
+            "href": "/about"
+          },
+          {
+            "label": "Why Choose Us",
+            "href": "/why-choose-us"
+          },
+          {
+            "label": "Mission & Vision",
+            "href": "/mission-vision"
+          },
+          {
+            "label": "Testimonials",
+            "href": "/testimonials"
+          },
+          {
+            "label": "Clients",
+            "href": "/clients"
+          }
+        ]
+      },
+      {
+        "label": "Services",
+        "href": "/services",
+        "hasDropdown": true,
+        "dropdown": [
+          {
+            "label": "Services",
+            "href": "/services"
+          },
+          {
+            "label": "Projects",
+            "href": "/projects"
+          },
+          {
+            "label": "Case Studies",
+            "href": "/case-studies"
+          },
+          {
+            "label": "Pricing",
+            "href": "/pricing"
+          }
+        ]
+      },
+      {
+        "label": "Industries",
+        "hasDropdown": true
+      },
+      {
+        "label": "Blog",
+        "href": "/blog"
+      },
+      {
+        "label": "Careers",
+        "href": "/careers"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
     ],
     "cta": {
       "label": "Get In Touch",
-      "href": "/contact"
+      "href": "/get-a-quote"
     }
   },
   "heroBanner": {
@@ -44,10 +127,26 @@
     },
     "description": "We help brands grow online with proven digital marketing strategies — from SEO and social media to paid ads and content that connects with your audience.",
     "features": [
-      { "title": "SEO", "subtitle": "Rank Higher", "icon": "Search" },
-      { "title": "Social Media", "subtitle": "Build Your Brand", "icon": "Megaphone" },
-      { "title": "Google Ads", "subtitle": "Get More Leads", "icon": "Target" },
-      { "title": "Content Marketing", "subtitle": "Tell Your Story", "icon": "FileText" }
+      {
+        "title": "SEO",
+        "subtitle": "Rank Higher",
+        "icon": "Search"
+      },
+      {
+        "title": "Social Media",
+        "subtitle": "Build Your Brand",
+        "icon": "Megaphone"
+      },
+      {
+        "title": "Google Ads",
+        "subtitle": "Get More Leads",
+        "icon": "Target"
+      },
+      {
+        "title": "Content Marketing",
+        "subtitle": "Tell Your Story",
+        "icon": "FileText"
+      }
     ],
     "image": {
       "src": "/images/Hero-banner.png",
@@ -99,24 +198,233 @@
         "title": "PPC Advertising",
         "description": "We create data-driven PPC campaigns that deliver instant visibility, targeted traffic and higher conversions for your business.",
         "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&q=80",
-        "icon": "TbHandClick"
+        "icon": "TbHandClick",
+        "slug": "ppc-advertising"
       },
       {
         "title": "SEO Optimization",
         "description": "We help your website rank higher on search engines with proven SEO strategies that drive organic traffic and long-term growth.",
         "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80",
-        "icon": "SEO_Custom"
+        "icon": "TbSeo",
+        "slug": "seo-optimization"
       },
       {
         "title": "Web Development",
         "description": "We build custom, high-performance websites that are fast, responsive and designed to convert visitors into customers.",
         "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500&q=80",
-        "icon": "WebDev_Custom"
+        "icon": "FaCode",
+        "slug": "web-development"
+      },
+      {
+        "title": "Social Media Marketing",
+        "description": "We create engaging social media strategies to connect your brand with the right audience, increase brand awareness and drive meaningful engagement.",
+        "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80",
+        "icon": "HiOutlineSpeakerphone",
+        "slug": "social-media-marketing"
+      },
+      {
+        "title": "Email Marketing",
+        "description": "We design targeted email marketing campaigns that nurture leads, build customer relationships and drive repeat business.",
+        "image": "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=500&q=80",
+        "icon": "HiOutlineMail",
+        "slug": "email-marketing"
+      },
+      {
+        "title": "Analytics & Reporting",
+        "description": "We provide detailed analytics and performance reports to track progress, measure results and make data-driven decisions for continuous growth.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80",
+        "icon": "TbChartBar",
+        "slug": "analytics-reporting"
+      }
+    ],
+    "serviceDetails": [
+      {
+        "slug": "social-media-marketing",
+        "title": "Social Media ",
+        "highlight": "Marketing",
+        "mainImage": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80",
+        "description": "Social media is more than just posting — it's about creating meaningful connections, building brand awareness, and driving real business results. At GrowthHive, we develop customized social media strategies that help your brand stand out, engage the right audience, and turn followers into loyal customers. From content creation to campaign management, we handle everything to grow your online presence. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
+        "whatWeDo": {
+          "description": "We offer complete social media marketing solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
+          "cards": [
+            {
+              "title": "Content Creation",
+              "description": "We create engaging and high-quality content tailored to your brand and audience, including posts, reels, and visuals that get noticed.",
+              "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+            },
+            {
+              "title": "Audience Engagement",
+              "description": "We help you connect with your target audience, build a loyal community, and increase brand awareness through consistent engagement.",
+              "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+            }
+          ]
+        },
+        "challenge": {
+          "description": "Many businesses struggle to get the desired results from social media due to inconsistent posting, lack of strategy, and low engagement. Without the right approach, it becomes difficult to stand out and convert followers into customers.",
+          "list": [
+            "Low brand awareness on social media",
+            "High competition in your industry",
+            "Inconsistent posting and content strategy",
+            "Difficulty in converting followers into customers",
+            "Low engagement rate and follower growth",
+            "Lack of clear strategy and goal setting"
+          ]
+        }
+      },
+      {
+        "slug": "ppc-advertising",
+        "title": "PPC ",
+        "highlight": "Advertising",
+        "mainImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+        "description": "We create data-driven PPC campaigns that deliver instant visibility, targeted traffic and higher conversions for your business. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
+        "whatWeDo": {
+          "description": "We offer complete solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
+          "cards": [
+            {
+              "title": "Strategy & Planning",
+              "description": "We create engaging and high-quality content tailored to your brand.",
+              "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+            },
+            {
+              "title": "Execution",
+              "description": "We help you connect with your target audience and build a loyal community.",
+              "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+            }
+          ]
+        },
+        "challenge": {
+          "description": "Many businesses struggle to get the desired results due to inconsistent strategies and low engagement.",
+          "list": [
+            "High competition in your industry",
+            "Difficulty in converting followers into customers",
+            "Lack of clear strategy and goal setting"
+          ]
+        }
+      },
+      {
+        "slug": "seo-optimization",
+        "title": "SEO ",
+        "highlight": "Optimization",
+        "mainImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+        "description": "We help your website rank higher on search engines with proven SEO strategies that drive organic traffic and long-term growth. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
+        "whatWeDo": {
+          "description": "We offer complete solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
+          "cards": [
+            {
+              "title": "Strategy & Planning",
+              "description": "We create engaging and high-quality content tailored to your brand.",
+              "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+            },
+            {
+              "title": "Execution",
+              "description": "We help you connect with your target audience and build a loyal community.",
+              "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+            }
+          ]
+        },
+        "challenge": {
+          "description": "Many businesses struggle to get the desired results due to inconsistent strategies and low engagement.",
+          "list": [
+            "High competition in your industry",
+            "Difficulty in converting followers into customers",
+            "Lack of clear strategy and goal setting"
+          ]
+        }
+      },
+      {
+        "slug": "web-development",
+        "title": "Web ",
+        "highlight": "Development",
+        "mainImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+        "description": "We build custom, high-performance websites that are fast, responsive and designed to convert visitors into customers. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
+        "whatWeDo": {
+          "description": "We offer complete solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
+          "cards": [
+            {
+              "title": "Strategy & Planning",
+              "description": "We create engaging and high-quality content tailored to your brand.",
+              "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+            },
+            {
+              "title": "Execution",
+              "description": "We help you connect with your target audience and build a loyal community.",
+              "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+            }
+          ]
+        },
+        "challenge": {
+          "description": "Many businesses struggle to get the desired results due to inconsistent strategies and low engagement.",
+          "list": [
+            "High competition in your industry",
+            "Difficulty in converting followers into customers",
+            "Lack of clear strategy and goal setting"
+          ]
+        }
+      },
+      {
+        "slug": "email-marketing",
+        "title": "Email ",
+        "highlight": "Marketing",
+        "mainImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+        "description": "We design targeted email marketing campaigns that nurture leads, build customer relationships and drive repeat business. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
+        "whatWeDo": {
+          "description": "We offer complete solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
+          "cards": [
+            {
+              "title": "Strategy & Planning",
+              "description": "We create engaging and high-quality content tailored to your brand.",
+              "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+            },
+            {
+              "title": "Execution",
+              "description": "We help you connect with your target audience and build a loyal community.",
+              "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+            }
+          ]
+        },
+        "challenge": {
+          "description": "Many businesses struggle to get the desired results due to inconsistent strategies and low engagement.",
+          "list": [
+            "High competition in your industry",
+            "Difficulty in converting followers into customers",
+            "Lack of clear strategy and goal setting"
+          ]
+        }
+      },
+      {
+        "slug": "analytics-reporting",
+        "title": "Analytics ",
+        "highlight": "& Reporting",
+        "mainImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+        "description": "We provide detailed analytics and performance reports to track progress, measure results and make data-driven decisions for continuous growth. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
+        "whatWeDo": {
+          "description": "We offer complete solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
+          "cards": [
+            {
+              "title": "Strategy & Planning",
+              "description": "We create engaging and high-quality content tailored to your brand.",
+              "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+            },
+            {
+              "title": "Execution",
+              "description": "We help you connect with your target audience and build a loyal community.",
+              "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+            }
+          ]
+        },
+        "challenge": {
+          "description": "Many businesses struggle to get the desired results due to inconsistent strategies and low engagement.",
+          "list": [
+            "High competition in your industry",
+            "Difficulty in converting followers into customers",
+            "Lack of clear strategy and goal setting"
+          ]
+        }
       }
     ]
   },
   "caseStudies": {
-    "badge": "Case Studies",
+    "badge": "CASE STUDIES",
     "heading": {
       "main": "Real Businesses. ",
       "highlight": "Real Growth."
@@ -127,31 +435,533 @@
         "category": "Real Estate",
         "title": "Property Leads Growth",
         "description": "How we helped a real estate brand increase qualified leads by 180% through targeted campaigns.",
-        "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=500&q=80"
+        "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
+        "slug": "property-leads-growth"
       },
       {
         "category": "E-Commerce",
         "title": "Higher Conversion Rates",
         "description": "How we improved an eCommerce brand's conversion rate by 3x with data-driven strategies.",
-        "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&q=80"
+        "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+        "slug": "higher-conversion-rates"
       },
       {
         "category": "Beauty & Personal Care",
         "title": "Boosted Online Sales",
         "description": "How we helped a skincare brand grow online revenue by 250% with strategic social media marketing.",
-        "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=500&q=80"
+        "image": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&q=80",
+        "slug": "boosted-online-sales"
       },
       {
         "category": "Healthcare",
         "title": "More Patient Inquiries",
         "description": "How we helped a healthcare provider increase patient inquiries by 150% through local SEO and content marketing.",
-        "image": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=500&q=80"
+        "image": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&q=80",
+        "slug": "more-patient-inquiries"
+      },
+      {
+        "category": "Travel & Hospitality",
+        "title": "Increased Bookings",
+        "description": "How we helped a travel brand boost direct bookings by 200% with engaging social media campaigns.",
+        "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80",
+        "slug": "increased-bookings"
+      },
+      {
+        "category": "Fitness & Wellness",
+        "title": "Stronger Brand Presence",
+        "description": "How we helped a fitness brand grow its community by 300% through creative content and ads.",
+        "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80",
+        "slug": "stronger-brand-presence"
+      },
+      {
+        "category": "Food & Beverage",
+        "title": "More Footfall & Orders",
+        "description": "How we helped a restaurant brand increase in-store visits and online orders by 170% with targeted campaigns.",
+        "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80",
+        "slug": "more-footfall-orders"
+      },
+      {
+        "category": "B2B Services",
+        "title": "Quality Leads Growth",
+        "description": "How we helped a B2B company generate 4x more qualified leads through LinkedIn marketing and content.",
+        "image": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80",
+        "slug": "quality-leads-growth"
       }
     ],
-    "cta": {
-      "label": "View All Case Studies",
-      "href": "#"
-    }
+    "caseStudyDetails": [
+      {
+        "slug": "property-leads-growth",
+        "title": "Boosting Online Sales for a",
+        "highlight": "Fashion Brand",
+        "client": "StyleWave",
+        "industry": "Fashion & Lifestyle",
+        "duration": "6 Months",
+        "description": "See how we helped StyleWave, a fashion brand, increase their online sales, improve website traffic, and build a stronger brand presence through a data-driven digital marketing strategy.",
+        "mainImage": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&q=80",
+        "overview": {
+          "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+          "description": "StyleWave is a fast-growing fashion brand offering trendy and affordable clothing for modern women. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
+        },
+        "challenge": {
+          "description": "Despite having high-quality products, StyleWave faced several challenges in the digital space. Their website traffic was low, social media engagement was minimal, and they struggled to convert visitors into customers. They needed a clear strategy to stand out in a highly competitive fashion industry and reach the right audience.",
+          "list": [
+            "Low brand visibility online",
+            "Inconsistent social media presence",
+            "Low website traffic",
+            "Minimal engagement and follower growth",
+            "High competition in the fashion industry"
+          ]
+        },
+        "solution": {
+          "description": "We developed a customized digital marketing strategy for StyleWave, focusing on social media marketing, influencer collaborations, targeted ad campaigns, and content optimization. Our approach was designed to increase brand awareness, drive quality traffic, and improve conversion rates.",
+          "list": [
+            "Created a tailored social media strategy",
+            "Produced high-quality product visuals and videos",
+            "Collaborated with relevant fashion influencers",
+            "Ran targeted ad campaigns across multiple platforms",
+            "Optimized website content for better conversions"
+          ]
+        },
+        "results": {
+          "description": "In just 6 months, StyleWave achieved significant growth across all digital channels. Our strategy helped them increase website traffic, boost engagement, and generate a remarkable rise in online sales.",
+          "stats": [
+            {
+              "value": "250%",
+              "label": "Increase in Website Traffic"
+            },
+            {
+              "value": "180%",
+              "label": "Growth in Social Media Engagement"
+            },
+            {
+              "value": "120%",
+              "label": "More Conversions"
+            },
+            {
+              "value": "200%",
+              "label": "Increase in Online Sales"
+            }
+          ]
+        },
+        "takeaway": {
+          "description": "With the right strategy and consistent execution, StyleWave was able to transform its online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results for eCommerce brands.",
+          "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+        }
+      },
+      {
+        "slug": "higher-conversion-rates",
+        "title": "Higher Conversion Rates",
+        "highlight": "",
+        "client": "Acme Corp",
+        "industry": "E-Commerce",
+        "duration": "6 Months",
+        "description": "How we improved an eCommerce brand's conversion rate by 3x with data-driven strategies.",
+        "mainImage": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+        "overview": {
+          "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+          "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
+        },
+        "challenge": {
+          "description": "Despite having high-quality products, they faced several challenges in the digital space. Their website traffic was low, social media engagement was minimal, and they struggled to convert visitors into customers.",
+          "list": [
+            "Low brand visibility online",
+            "Inconsistent social media presence",
+            "Low website traffic",
+            "Minimal engagement and follower growth",
+            "High competition in the industry"
+          ]
+        },
+        "solution": {
+          "description": "We developed a customized digital marketing strategy, focusing on social media marketing, influencer collaborations, targeted ad campaigns, and content optimization. Our approach was designed to increase brand awareness, drive quality traffic, and improve conversion rates.",
+          "list": [
+            "Created a tailored social media strategy",
+            "Produced high-quality product visuals and videos",
+            "Collaborated with relevant influencers",
+            "Ran targeted ad campaigns across multiple platforms",
+            "Optimized website content for better conversions"
+          ]
+        },
+        "results": {
+          "description": "In just 6 months, they achieved significant growth across all digital channels. Our strategy helped them increase website traffic, boost engagement, and generate a remarkable rise in online sales.",
+          "stats": [
+            {
+              "value": "250%",
+              "label": "Increase in Website Traffic"
+            },
+            {
+              "value": "180%",
+              "label": "Growth in Social Media Engagement"
+            },
+            {
+              "value": "120%",
+              "label": "More Conversions"
+            },
+            {
+              "value": "200%",
+              "label": "Increase in Online Sales"
+            }
+          ]
+        },
+        "takeaway": {
+          "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
+          "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+        }
+      },
+      {
+        "slug": "boosted-online-sales",
+        "title": "Boosted Online Sales",
+        "highlight": "",
+        "client": "Acme Corp",
+        "industry": "Beauty & Personal Care",
+        "duration": "6 Months",
+        "description": "How we helped a skincare brand grow online revenue by 250% with strategic social media marketing.",
+        "mainImage": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&q=80",
+        "overview": {
+          "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+          "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
+        },
+        "challenge": {
+          "description": "Despite having high-quality products, they faced several challenges in the digital space. Their website traffic was low, social media engagement was minimal, and they struggled to convert visitors into customers.",
+          "list": [
+            "Low brand visibility online",
+            "Inconsistent social media presence",
+            "Low website traffic",
+            "Minimal engagement and follower growth",
+            "High competition in the industry"
+          ]
+        },
+        "solution": {
+          "description": "We developed a customized digital marketing strategy, focusing on social media marketing, influencer collaborations, targeted ad campaigns, and content optimization. Our approach was designed to increase brand awareness, drive quality traffic, and improve conversion rates.",
+          "list": [
+            "Created a tailored social media strategy",
+            "Produced high-quality product visuals and videos",
+            "Collaborated with relevant influencers",
+            "Ran targeted ad campaigns across multiple platforms",
+            "Optimized website content for better conversions"
+          ]
+        },
+        "results": {
+          "description": "In just 6 months, they achieved significant growth across all digital channels. Our strategy helped them increase website traffic, boost engagement, and generate a remarkable rise in online sales.",
+          "stats": [
+            {
+              "value": "250%",
+              "label": "Increase in Website Traffic"
+            },
+            {
+              "value": "180%",
+              "label": "Growth in Social Media Engagement"
+            },
+            {
+              "value": "120%",
+              "label": "More Conversions"
+            },
+            {
+              "value": "200%",
+              "label": "Increase in Online Sales"
+            }
+          ]
+        },
+        "takeaway": {
+          "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
+          "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+        }
+      },
+      {
+        "slug": "more-patient-inquiries",
+        "title": "More Patient Inquiries",
+        "highlight": "",
+        "client": "Acme Corp",
+        "industry": "Healthcare",
+        "duration": "6 Months",
+        "description": "How we helped a healthcare provider increase patient inquiries by 150% through local SEO and content marketing.",
+        "mainImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&q=80",
+        "overview": {
+          "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+          "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
+        },
+        "challenge": {
+          "description": "Despite having high-quality products, they faced several challenges in the digital space. Their website traffic was low, social media engagement was minimal, and they struggled to convert visitors into customers.",
+          "list": [
+            "Low brand visibility online",
+            "Inconsistent social media presence",
+            "Low website traffic",
+            "Minimal engagement and follower growth",
+            "High competition in the industry"
+          ]
+        },
+        "solution": {
+          "description": "We developed a customized digital marketing strategy, focusing on social media marketing, influencer collaborations, targeted ad campaigns, and content optimization. Our approach was designed to increase brand awareness, drive quality traffic, and improve conversion rates.",
+          "list": [
+            "Created a tailored social media strategy",
+            "Produced high-quality product visuals and videos",
+            "Collaborated with relevant influencers",
+            "Ran targeted ad campaigns across multiple platforms",
+            "Optimized website content for better conversions"
+          ]
+        },
+        "results": {
+          "description": "In just 6 months, they achieved significant growth across all digital channels. Our strategy helped them increase website traffic, boost engagement, and generate a remarkable rise in online sales.",
+          "stats": [
+            {
+              "value": "250%",
+              "label": "Increase in Website Traffic"
+            },
+            {
+              "value": "180%",
+              "label": "Growth in Social Media Engagement"
+            },
+            {
+              "value": "120%",
+              "label": "More Conversions"
+            },
+            {
+              "value": "200%",
+              "label": "Increase in Online Sales"
+            }
+          ]
+        },
+        "takeaway": {
+          "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
+          "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+        }
+      },
+      {
+        "slug": "increased-bookings",
+        "title": "Increased Bookings",
+        "highlight": "",
+        "client": "Acme Corp",
+        "industry": "Travel & Hospitality",
+        "duration": "6 Months",
+        "description": "How we helped a travel brand boost direct bookings by 200% with engaging social media campaigns.",
+        "mainImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80",
+        "overview": {
+          "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+          "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
+        },
+        "challenge": {
+          "description": "Despite having high-quality products, they faced several challenges in the digital space. Their website traffic was low, social media engagement was minimal, and they struggled to convert visitors into customers.",
+          "list": [
+            "Low brand visibility online",
+            "Inconsistent social media presence",
+            "Low website traffic",
+            "Minimal engagement and follower growth",
+            "High competition in the industry"
+          ]
+        },
+        "solution": {
+          "description": "We developed a customized digital marketing strategy, focusing on social media marketing, influencer collaborations, targeted ad campaigns, and content optimization. Our approach was designed to increase brand awareness, drive quality traffic, and improve conversion rates.",
+          "list": [
+            "Created a tailored social media strategy",
+            "Produced high-quality product visuals and videos",
+            "Collaborated with relevant influencers",
+            "Ran targeted ad campaigns across multiple platforms",
+            "Optimized website content for better conversions"
+          ]
+        },
+        "results": {
+          "description": "In just 6 months, they achieved significant growth across all digital channels. Our strategy helped them increase website traffic, boost engagement, and generate a remarkable rise in online sales.",
+          "stats": [
+            {
+              "value": "250%",
+              "label": "Increase in Website Traffic"
+            },
+            {
+              "value": "180%",
+              "label": "Growth in Social Media Engagement"
+            },
+            {
+              "value": "120%",
+              "label": "More Conversions"
+            },
+            {
+              "value": "200%",
+              "label": "Increase in Online Sales"
+            }
+          ]
+        },
+        "takeaway": {
+          "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
+          "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+        }
+      },
+      {
+        "slug": "stronger-brand-presence",
+        "title": "Stronger Brand Presence",
+        "highlight": "",
+        "client": "Acme Corp",
+        "industry": "Fitness & Wellness",
+        "duration": "6 Months",
+        "description": "How we helped a fitness brand grow its community by 300% through creative content and ads.",
+        "mainImage": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80",
+        "overview": {
+          "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+          "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
+        },
+        "challenge": {
+          "description": "Despite having high-quality products, they faced several challenges in the digital space. Their website traffic was low, social media engagement was minimal, and they struggled to convert visitors into customers.",
+          "list": [
+            "Low brand visibility online",
+            "Inconsistent social media presence",
+            "Low website traffic",
+            "Minimal engagement and follower growth",
+            "High competition in the industry"
+          ]
+        },
+        "solution": {
+          "description": "We developed a customized digital marketing strategy, focusing on social media marketing, influencer collaborations, targeted ad campaigns, and content optimization. Our approach was designed to increase brand awareness, drive quality traffic, and improve conversion rates.",
+          "list": [
+            "Created a tailored social media strategy",
+            "Produced high-quality product visuals and videos",
+            "Collaborated with relevant influencers",
+            "Ran targeted ad campaigns across multiple platforms",
+            "Optimized website content for better conversions"
+          ]
+        },
+        "results": {
+          "description": "In just 6 months, they achieved significant growth across all digital channels. Our strategy helped them increase website traffic, boost engagement, and generate a remarkable rise in online sales.",
+          "stats": [
+            {
+              "value": "250%",
+              "label": "Increase in Website Traffic"
+            },
+            {
+              "value": "180%",
+              "label": "Growth in Social Media Engagement"
+            },
+            {
+              "value": "120%",
+              "label": "More Conversions"
+            },
+            {
+              "value": "200%",
+              "label": "Increase in Online Sales"
+            }
+          ]
+        },
+        "takeaway": {
+          "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
+          "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+        }
+      },
+      {
+        "slug": "more-footfall-orders",
+        "title": "More Footfall & Orders",
+        "highlight": "",
+        "client": "Acme Corp",
+        "industry": "Food & Beverage",
+        "duration": "6 Months",
+        "description": "How we helped a restaurant brand increase in-store visits and online orders by 170% with targeted campaigns.",
+        "mainImage": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80",
+        "overview": {
+          "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+          "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
+        },
+        "challenge": {
+          "description": "Despite having high-quality products, they faced several challenges in the digital space. Their website traffic was low, social media engagement was minimal, and they struggled to convert visitors into customers.",
+          "list": [
+            "Low brand visibility online",
+            "Inconsistent social media presence",
+            "Low website traffic",
+            "Minimal engagement and follower growth",
+            "High competition in the industry"
+          ]
+        },
+        "solution": {
+          "description": "We developed a customized digital marketing strategy, focusing on social media marketing, influencer collaborations, targeted ad campaigns, and content optimization. Our approach was designed to increase brand awareness, drive quality traffic, and improve conversion rates.",
+          "list": [
+            "Created a tailored social media strategy",
+            "Produced high-quality product visuals and videos",
+            "Collaborated with relevant influencers",
+            "Ran targeted ad campaigns across multiple platforms",
+            "Optimized website content for better conversions"
+          ]
+        },
+        "results": {
+          "description": "In just 6 months, they achieved significant growth across all digital channels. Our strategy helped them increase website traffic, boost engagement, and generate a remarkable rise in online sales.",
+          "stats": [
+            {
+              "value": "250%",
+              "label": "Increase in Website Traffic"
+            },
+            {
+              "value": "180%",
+              "label": "Growth in Social Media Engagement"
+            },
+            {
+              "value": "120%",
+              "label": "More Conversions"
+            },
+            {
+              "value": "200%",
+              "label": "Increase in Online Sales"
+            }
+          ]
+        },
+        "takeaway": {
+          "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
+          "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+        }
+      },
+      {
+        "slug": "quality-leads-growth",
+        "title": "Quality Leads Growth",
+        "highlight": "",
+        "client": "Acme Corp",
+        "industry": "B2B Services",
+        "duration": "6 Months",
+        "description": "How we helped a B2B company generate 4x more qualified leads through LinkedIn marketing and content.",
+        "mainImage": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80",
+        "overview": {
+          "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+          "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
+        },
+        "challenge": {
+          "description": "Despite having high-quality products, they faced several challenges in the digital space. Their website traffic was low, social media engagement was minimal, and they struggled to convert visitors into customers.",
+          "list": [
+            "Low brand visibility online",
+            "Inconsistent social media presence",
+            "Low website traffic",
+            "Minimal engagement and follower growth",
+            "High competition in the industry"
+          ]
+        },
+        "solution": {
+          "description": "We developed a customized digital marketing strategy, focusing on social media marketing, influencer collaborations, targeted ad campaigns, and content optimization. Our approach was designed to increase brand awareness, drive quality traffic, and improve conversion rates.",
+          "list": [
+            "Created a tailored social media strategy",
+            "Produced high-quality product visuals and videos",
+            "Collaborated with relevant influencers",
+            "Ran targeted ad campaigns across multiple platforms",
+            "Optimized website content for better conversions"
+          ]
+        },
+        "results": {
+          "description": "In just 6 months, they achieved significant growth across all digital channels. Our strategy helped them increase website traffic, boost engagement, and generate a remarkable rise in online sales.",
+          "stats": [
+            {
+              "value": "250%",
+              "label": "Increase in Website Traffic"
+            },
+            {
+              "value": "180%",
+              "label": "Growth in Social Media Engagement"
+            },
+            {
+              "value": "120%",
+              "label": "More Conversions"
+            },
+            {
+              "value": "200%",
+              "label": "Increase in Online Sales"
+            }
+          ]
+        },
+        "takeaway": {
+          "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
+          "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+        }
+      }
+    ]
   },
   "team": {
     "badge": "Our Team",
@@ -231,7 +1041,7 @@
       "main": "Why Choose ",
       "highlight": "Us"
     },
-    "description": "We don't just market brands — we help them grow with purpose, strategy and measurable results.",
+    "description": "We don't just market brands — we help them grow with purpose, strategy and measurable results. Our dedicated team works closely with you to understand your unique challenges and deliver customized solutions that maximize your ROI.",
     "image": {
       "src": "/images/why-choose.jpg",
       "alt": "Why Choose Us"
@@ -259,6 +1069,26 @@
       }
     ]
   },
+  "missionAndVision": {
+    "vision": {
+      "badge": "OUR VISION",
+      "heading": {
+        "main": "A Smarter, More Connected, \n",
+        "highlight": "Digital Tomorrow."
+      },
+      "description": "We envision a digital world where every brand — big or small — has the tools, insights and opportunities to grow, connect and create meaningful impact. Our goal is to empower businesses with innovative solutions, build lasting relationships and help them thrive in an ever-evolving digital landscape.",
+      "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80"
+    },
+    "mission": {
+      "badge": "OUR MISSION",
+      "heading": {
+        "main": "Turning Ideas into \n",
+        "highlight": "Meaningful Growth."
+      },
+      "description": "Our mission is to empower businesses with result-driven digital marketing solutions that create real growth, build lasting relationships and deliver measurable success. We are committed to understanding your unique goals, bringing innovative ideas to life and helping your brand thrive in an ever-changing digital world.",
+      "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80"
+    }
+  },
   "testimonials": {
     "badge": "TESTIMONIALS",
     "heading": {
@@ -280,39 +1110,519 @@
         "quote": "\"The social media strategy by GrowthHive delivered real results. Our engagement and sales both improved significantly within months. Highly recommended!\"",
         "image": "https://i.pravatar.cc/150?u=rahul",
         "rating": 5
+      },
+      {
+        "name": "Anjali Verma",
+        "role": "Co-Founder, FitLife",
+        "quote": "\"Their SEO expertise helped us rank higher and get consistent organic traffic. The team is knowledgeable, responsive, and truly understands business goals.\"",
+        "image": "https://i.pravatar.cc/150?u=anjali",
+        "rating": 5
+      },
+      {
+        "name": "Karan Malhotra",
+        "role": "CEO, TechNova",
+        "quote": "\"GrowthHive created a data-driven campaign that significantly boosted our conversions. Their strategic approach and creative ideas made a real difference to our business.\"",
+        "image": "https://i.pravatar.cc/150?u=karan",
+        "rating": 5
+      },
+      {
+        "name": "Vikram Sinha",
+        "role": "Operations Head, BuildMate",
+        "quote": "\"We saw a clear improvement in our online presence after working with GrowthHive. Their team is proactive, detail-oriented, and easy to work with.\"",
+        "image": "https://i.pravatar.cc/150?u=vikram",
+        "rating": 5
+      },
+      {
+        "name": "Neha Kapoor",
+        "role": "Brand Manager, GlowNaturals",
+        "quote": "\"The content and ad strategy by GrowthHive helped us reach the right audience and generate quality leads. Their support throughout the process was excellent.\"",
+        "image": "https://i.pravatar.cc/150?u=neha",
+        "rating": 5
+      }
+    ]
+  },
+  "faq": {
+    "badge": "FAQ",
+    "heading": {
+      "main": "Frequently Asked ",
+      "highlight": "Questions"
+    },
+    "description": "Get clear answers to common questions about our digital marketing services, process, pricing and support.",
+    "list": [
+      {
+        "question": "What services does GrowthHive offer?",
+        "answer": "We offer a complete range of digital marketing services including Search Engine Optimization (SEO), Social Media Marketing, Google Ads, Content Marketing, Website Design & Development, Branding, and ongoing support to help your business grow online."
+      },
+      {
+        "question": "How long does it take to see results?",
+        "answer": "Results vary depending on the service. For PPC and Social Media Ads, you can see results almost immediately. For SEO and organic growth, it typically takes 3 to 6 months to see significant improvements."
+      },
+      {
+        "question": "How much do your services cost?",
+        "answer": "Our pricing depends on your specific needs, goals, and the scope of the project. We offer customized packages and transparent pricing with no hidden fees. Contact us for a free quote!"
+      },
+      {
+        "question": "Do you work with businesses of all sizes?",
+        "answer": "Yes, we work with startups, small businesses, and large enterprises across various industries to help them achieve their digital marketing goals."
+      },
+      {
+        "question": "Is there a long-term contract?",
+        "answer": "No, we believe in earning your business every month. While we recommend a minimum of 3-6 months for SEO campaigns to see full results, we offer flexible month-to-month contracts for most of our services."
+      },
+      {
+        "question": "Which industries do you specialize in?",
+        "answer": "We have experience working across multiple industries including E-commerce, Healthcare, Real Estate, B2B services, Food & Beverage, and Travel & Hospitality."
+      },
+      {
+        "question": "Will I have a dedicated account manager?",
+        "answer": "Absolutely! You will be assigned a dedicated account manager who will be your main point of contact, ensuring clear communication and keeping you updated on your campaign's progress."
+      },
+      {
+        "question": "Do you provide customized strategies?",
+        "answer": "Yes, we do not believe in cookie-cutter approaches. Every business is unique, and we tailor our digital marketing strategies to align specifically with your goals, target audience, and budget."
+      },
+      {
+        "question": "What kind of support do you provide?",
+        "answer": "We provide ongoing support, regular progress reports, and strategy consultation. Our team is always available to answer your questions and optimize your campaigns for the best possible results."
+      },
+      {
+        "question": "What information do you need to get started?",
+        "answer": "To get started, we need an understanding of your business goals, target audience, current marketing efforts, and access to relevant accounts (like Google Analytics, Social Media pages, or your website)."
+      }
+    ]
+  },
+  "pricing": {
+    "badge": "OUR PRICING",
+    "heading": {
+      "main": "Plans That Fit ",
+      "highlight": "Your Growth"
+    },
+    "description": "Flexible and transparent pricing for businesses of all sizes.\nChoose the plan that matches your goals and start growing with us.",
+    "features": [
+      {
+        "title": "Result-Driven",
+        "subtitle": "Strategies",
+        "icon": "BarChart2"
+      },
+      {
+        "title": "Expert",
+        "subtitle": "Team",
+        "icon": "Users"
+      },
+      {
+        "title": "Transparent",
+        "subtitle": "Pricing",
+        "icon": "ShieldCheck"
+      },
+      {
+        "title": "Ongoing",
+        "subtitle": "Support",
+        "icon": "Headphones"
+      }
+    ],
+    "plans": [
+      {
+        "id": "starter",
+        "title": "Starter",
+        "description": "Perfect for small businesses starting their digital journey.",
+        "price": "₹ 9,999",
+        "period": "/ month",
+        "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
+        "features": [
+          "Social Media Management",
+          "8 Posts per Month",
+          "Basic SEO Setup",
+          "Monthly Performance Report"
+        ],
+        "button": {
+          "label": "Get Started",
+          "href": "/get-a-quote"
+        }
+      },
+      {
+        "id": "growth",
+        "title": "Growth",
+        "description": "Ideal for growing businesses looking for more reach.",
+        "price": "₹ 19,999",
+        "period": "/ month",
+        "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80",
+        "isPopular": true,
+        "features": [
+          "Social Media Management",
+          "15 Posts per Month",
+          "Advanced SEO Optimization",
+          "Google Ads Management"
+        ],
+        "button": {
+          "label": "Get Started",
+          "href": "/get-a-quote",
+          "primary": true
+        }
+      },
+      {
+        "id": "business",
+        "title": "Business",
+        "description": "For established brands that want faster results.",
+        "price": "₹ 29,999",
+        "period": "/ month",
+        "image": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80",
+        "features": [
+          "Social Media Management (All Platforms)",
+          "25 Posts per Month",
+          "Advanced SEO + Content",
+          "Google & Meta Ads Management"
+        ],
+        "button": {
+          "label": "Get Started",
+          "href": "/get-a-quote"
+        }
+      },
+      {
+        "id": "enterprise",
+        "title": "Enterprise",
+        "description": "Fully customized solutions for large businesses.",
+        "price": "Custom Pricing",
+        "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80",
+        "features": [
+          "Everything in Business Plan",
+          "Custom Strategy & Roadmap",
+          "Multi-Channel Campaigns",
+          "Dedicated Team"
+        ],
+        "button": {
+          "label": "Contact Us",
+          "href": "/contact"
+        }
       }
     ]
   },
   "footer": {
     "description": "Helping brands grow online with data-driven strategies, creative ideas and measurable results.",
     "quickLinks": [
-      { "label": "Home", "href": "/" },
-      { "label": "About Us", "href": "/about" },
-      { "label": "Services", "href": "/services" },
-      { "label": "Portfolio", "href": "/portfolio" },
-      { "label": "Blog", "href": "/blog" },
-      { "label": "Contact", "href": "/contact" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About Us",
+        "href": "/about"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Portfolio",
+        "href": "/portfolio"
+      },
+      {
+        "label": "Blog",
+        "href": "/blog"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
     ],
     "services": [
-      { "label": "Web Development", "href": "/services/web-development" },
-      { "label": "UI/UX Design", "href": "/services/ui-ux-design" },
-      { "label": "Digital Marketing", "href": "/services/digital-marketing" },
-      { "label": "Brand Strategy", "href": "/services/brand-strategy" },
-      { "label": "E-commerce Solutions", "href": "/services/ecommerce" },
-      { "label": "Consulting", "href": "/services/consulting" }
+      {
+        "label": "Web Development",
+        "href": "/services/web-development"
+      },
+      {
+        "label": "UI/UX Design",
+        "href": "/services/ui-ux-design"
+      },
+      {
+        "label": "Digital Marketing",
+        "href": "/services/digital-marketing"
+      },
+      {
+        "label": "Brand Strategy",
+        "href": "/services/brand-strategy"
+      },
+      {
+        "label": "E-commerce Solutions",
+        "href": "/services/ecommerce"
+      },
+      {
+        "label": "Consulting",
+        "href": "/services/consulting"
+      }
     ],
     "resources": [
-      { "label": "Team", "href": "/team" },
-      { "label": "Career", "href": "/careers" },
-      { "label": "FAQ", "href": "/faq" },
-      { "label": "Privacy Policy", "href": "/privacy-policy" },
-      { "label": "Terms & Conditions", "href": "/terms" },
-      { "label": "Support", "href": "/support" }
+      {
+        "label": "FAQ",
+        "href": "/faq"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy-policy"
+      },
+      {
+        "label": "Terms & Conditions",
+        "href": "/terms"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookie-policy"
+      },
+      {
+        "label": "Disclaimer",
+        "href": "/disclaimer"
+      }
     ],
     "image": {
       "src": "/images/footer.png",
       "alt": "Digital marketing growth illustration"
     },
     "copyright": "© 2025 Growthhive Digital Marketing. All rights reserved."
+  },
+  "projects": {
+    "badge": "OUR PROJECTS",
+    "heading": {
+      "main": "Ideas That ",
+      "highlight": "Create Real Impact"
+    },
+    "description": "Explore our latest projects and see how we turn ideas into measurable growth across different industries.",
+    "list": [
+      {
+        "category": "E-COMMERCE",
+        "title": "UrbanCart",
+        "description": "Boosted online sales by 200% through a complete website revamp and data-driven digital marketing strategy.",
+        "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+        "icon": "ShoppingCart"
+      },
+      {
+        "category": "REAL ESTATE",
+        "title": "DreamSpaces",
+        "description": "Generated 3x more qualified leads with a modern website, SEO strategy and targeted ad campaigns.",
+        "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80",
+        "icon": "Home"
+      },
+      {
+        "category": "HEALTHCARE",
+        "title": "MediCare+",
+        "description": "Increased patient inquiries by 150% through local SEO and strategic content marketing.",
+        "image": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&q=80",
+        "icon": "HeartPulse"
+      },
+      {
+        "category": "EDUCATION",
+        "title": "EduNext",
+        "description": "Built a high-converting website and ran targeted campaigns, resulting in a 180% increase in enrollments.",
+        "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80",
+        "icon": "GraduationCap"
+      },
+      {
+        "category": "FOOD & BEVERAGE",
+        "title": "TastyBites",
+        "description": "Increased online orders by 220% through social media marketing and performance ads.",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80",
+        "icon": "Utensils"
+      },
+      {
+        "category": "TRAVEL & TOURISM",
+        "title": "WanderMore",
+        "description": "Achieved 3x higher bookings with a stunning website and targeted digital campaigns.",
+        "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80",
+        "icon": "Plane"
+      }
+    ]
+  },
+  "legalPages": {
+    "privacy-policy": {
+      "heading": {
+        "main": "Privacy ",
+        "highlight": "Policy"
+      },
+      "description": "At GrowthHive, we value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.",
+      "policies": [
+        {
+          "title": "Information We Collect",
+          "content": "We may collect personal information that you provide directly to us, such as your name, email address, phone number, company name, and any other details you share through contact forms, service inquiries, or email communication. We also automatically collect certain information when you visit our website, such as your IP address, browser type, device information, pages visited, and time spent on our site. This helps us understand how our website is used and improve your experience."
+        },
+        {
+          "title": "How We Use Your Information",
+          "content": "We use the information we collect to provide and improve our services, respond to your inquiries, communicate with you about our services, send important updates, and personalize your experience. It also helps us analyze website performance, understand user behavior, and enhance the functionality and content of our website."
+        },
+        {
+          "title": "Sharing Your Information",
+          "content": "We do not sell, rent, or trade your personal information. We may share your information with trusted third-party service providers who assist us in operating our website, delivering our services, or communicating with you. These partners are obligated to keep your information confidential and use it only for the purpose of providing services to us. We may also disclose your information if required by law or to protect our rights, property, or safety."
+        },
+        {
+          "title": "Cookies",
+          "content": "Our website uses cookies to enhance your browsing experience, analyze website traffic, and understand user behavior. Cookies help us remember your preferences and improve our content and services. You can choose to disable cookies through your browser settings, but this may affect certain features of our website."
+        },
+        {
+          "title": "Data Security",
+          "content": "We take appropriate security measures to protect your personal information from unauthorized access, alteration, disclosure, or destruction. While we strive to use commercially acceptable means to protect your data, please understand that no method of transmission over the internet or method of electronic storage is 100% secure."
+        }
+      ]
+    },
+    "cookie-policy": {
+      "heading": {
+        "main": "Cookie ",
+        "highlight": "Policy"
+      },
+      "description": "This Cookie Policy explains how we use cookies and similar technologies to recognize you when you visit our website.",
+      "policies": [
+        {
+          "title": "Information We Collect",
+          "content": "We may collect personal information that you provide directly to us, such as your name, email address, phone number, company name, and any other details you share through contact forms, service inquiries, or email communication. We also automatically collect certain information when you visit our website, such as your IP address, browser type, device information, pages visited, and time spent on our site. This helps us understand how our website is used and improve your experience."
+        },
+        {
+          "title": "How We Use Your Information",
+          "content": "We use the information we collect to provide and improve our services, respond to your inquiries, communicate with you about our services, send important updates, and personalize your experience. It also helps us analyze website performance, understand user behavior, and enhance the functionality and content of our website."
+        },
+        {
+          "title": "Sharing Your Information",
+          "content": "We do not sell, rent, or trade your personal information. We may share your information with trusted third-party service providers who assist us in operating our website, delivering our services, or communicating with you. These partners are obligated to keep your information confidential and use it only for the purpose of providing services to us. We may also disclose your information if required by law or to protect our rights, property, or safety."
+        },
+        {
+          "title": "Cookies",
+          "content": "Our website uses cookies to enhance your browsing experience, analyze website traffic, and understand user behavior. Cookies help us remember your preferences and improve our content and services. You can choose to disable cookies through your browser settings, but this may affect certain features of our website."
+        },
+        {
+          "title": "Data Security",
+          "content": "We take appropriate security measures to protect your personal information from unauthorized access, alteration, disclosure, or destruction. While we strive to use commercially acceptable means to protect your data, please understand that no method of transmission over the internet or method of electronic storage is 100% secure."
+        }
+      ]
+    },
+    "disclaimer": {
+      "heading": {
+        "main": "Dis",
+        "highlight": "claimer"
+      },
+      "description": "The information provided by GrowthHive on our website is for general informational purposes only.",
+      "policies": [
+        {
+          "title": "Information We Collect",
+          "content": "We may collect personal information that you provide directly to us, such as your name, email address, phone number, company name, and any other details you share through contact forms, service inquiries, or email communication. We also automatically collect certain information when you visit our website, such as your IP address, browser type, device information, pages visited, and time spent on our site. This helps us understand how our website is used and improve your experience."
+        },
+        {
+          "title": "How We Use Your Information",
+          "content": "We use the information we collect to provide and improve our services, respond to your inquiries, communicate with you about our services, send important updates, and personalize your experience. It also helps us analyze website performance, understand user behavior, and enhance the functionality and content of our website."
+        },
+        {
+          "title": "Sharing Your Information",
+          "content": "We do not sell, rent, or trade your personal information. We may share your information with trusted third-party service providers who assist us in operating our website, delivering our services, or communicating with you. These partners are obligated to keep your information confidential and use it only for the purpose of providing services to us. We may also disclose your information if required by law or to protect our rights, property, or safety."
+        },
+        {
+          "title": "Cookies",
+          "content": "Our website uses cookies to enhance your browsing experience, analyze website traffic, and understand user behavior. Cookies help us remember your preferences and improve our content and services. You can choose to disable cookies through your browser settings, but this may affect certain features of our website."
+        },
+        {
+          "title": "Data Security",
+          "content": "We take appropriate security measures to protect your personal information from unauthorized access, alteration, disclosure, or destruction. While we strive to use commercially acceptable means to protect your data, please understand that no method of transmission over the internet or method of electronic storage is 100% secure."
+        }
+      ]
+    },
+    "terms": {
+      "heading": {
+        "main": "Terms & ",
+        "highlight": "Conditions"
+      },
+      "description": "These terms and conditions outline the rules and regulations for the use of GrowthHive's Website.",
+      "policies": [
+        {
+          "title": "Information We Collect",
+          "content": "We may collect personal information that you provide directly to us, such as your name, email address, phone number, company name, and any other details you share through contact forms, service inquiries, or email communication. We also automatically collect certain information when you visit our website, such as your IP address, browser type, device information, pages visited, and time spent on our site. This helps us understand how our website is used and improve your experience."
+        },
+        {
+          "title": "How We Use Your Information",
+          "content": "We use the information we collect to provide and improve our services, respond to your inquiries, communicate with you about our services, send important updates, and personalize your experience. It also helps us analyze website performance, understand user behavior, and enhance the functionality and content of our website."
+        },
+        {
+          "title": "Sharing Your Information",
+          "content": "We do not sell, rent, or trade your personal information. We may share your information with trusted third-party service providers who assist us in operating our website, delivering our services, or communicating with you. These partners are obligated to keep your information confidential and use it only for the purpose of providing services to us. We may also disclose your information if required by law or to protect our rights, property, or safety."
+        },
+        {
+          "title": "Cookies",
+          "content": "Our website uses cookies to enhance your browsing experience, analyze website traffic, and understand user behavior. Cookies help us remember your preferences and improve our content and services. You can choose to disable cookies through your browser settings, but this may affect certain features of our website."
+        },
+        {
+          "title": "Data Security",
+          "content": "We take appropriate security measures to protect your personal information from unauthorized access, alteration, disclosure, or destruction. While we strive to use commercially acceptable means to protect your data, please understand that no method of transmission over the internet or method of electronic storage is 100% secure."
+        }
+      ]
+    }
+  },
+  "clients": {
+    "badge": "OUR CLIENTS",
+    "heading": {
+      "main": "Trusted by Businesses\nThat ",
+      "highlight": "Believe in Growth"
+    },
+    "description": "We're proud to partner with businesses across industries, helping them build stronger brands, reach the right audience, and achieve measurable results through result-driven digital marketing.",
+    "subDescription": "From startups to established brands, our clients trust us for our commitment, creativity, and consistent performance.",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+    "list": [
+      {
+        "id": 0,
+        "src": "/images/Google.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 1,
+        "src": "/images/microsoft.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 2,
+        "src": "/images/amazon.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 4,
+        "src": "/images/IBM.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 6,
+        "src": "/images/Meta.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 7,
+        "src": "/images/Paypal.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 8,
+        "src": "/images/Airbnb.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 9,
+        "src": "/images/Uber.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 10,
+        "src": "/images/LinkedIn.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 11,
+        "src": "/images/Nike.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 12,
+        "src": "/images/Google.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 13,
+        "src": "/images/microsoft.jpg",
+        "alt": "Client Logo"
+      },
+      {
+        "id": 14,
+        "src": "/images/amazon.jpg",
+        "alt": "Client Logo"
+      }
+    ]
   }
 }

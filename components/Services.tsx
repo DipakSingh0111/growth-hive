@@ -5,6 +5,7 @@ import { TbHandClick } from 'react-icons/tb';
 import { motion } from 'framer-motion';
 import data from '../data/growthHive.json';
 import { GrowthHiveData } from '../types/growthHive';
+import Link from 'next/link';
 
 const getServiceIcon = (iconName: string) => {
   switch (iconName) {
@@ -75,7 +76,7 @@ export default function Services() {
 
         {/* Services Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {services.list.map((service, index) => (
+          {services.list.slice(0, 3).map((service, index) => (
             <motion.div variants={fadeUp} key={index} className="bg-[#001229] rounded-[1rem] overflow-hidden group hover:-translate-y-2 transition-transform duration-300 border border-[#0055ff]/40 shadow-[0_4px_20px_rgba(0,0,0,0.2)] flex flex-col relative">
               
               {/* Image Section */}
@@ -101,12 +102,12 @@ export default function Services() {
                 </p>
                 
                 {/* Read More Link */}
-                <a href="#" className="inline-flex flex-col gap-1 w-max group/link">
+                <Link href={`/services/${service.slug}`} className="inline-flex flex-col gap-1 w-max group/link">
                   <span className="flex items-center gap-2 text-[#00bfff] font-bold text-[15px] group-hover/link:text-white transition-colors">
                     Read More <ArrowRight size={18} strokeWidth={2.5} />
                   </span>
                   <div className="h-[2px] w-8 bg-[#00bfff] group-hover/link:bg-white group-hover/link:w-full transition-all duration-300"></div>
-                </a>
+                </Link>
               </div>
 
             </motion.div>

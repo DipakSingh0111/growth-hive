@@ -43,8 +43,7 @@ export default function TestimonialsSection() {
           </p>
         </div>
 
-        {/* Testimonial cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 max-w-6xl mx-auto">
           {testimonials.list.map((testimonial, index) => (
             <motion.div
               key={testimonial.name}
@@ -53,33 +52,38 @@ export default function TestimonialsSection() {
               whileInView="visible"
               viewport={{ once: true, margin: "-40px" }}
               transition={{ delay: index * 0.08 }}
-              className="bg-white rounded-xl shadow-[0_4px_18px_rgba(0,0,0,0.04)] p-5 md:p-6 flex gap-4 items-start"
+              className="bg-white rounded-[14px] border border-[#f0f4f8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] p-8 md:p-10 flex gap-6 md:gap-8 items-start relative overflow-hidden"
             >
-              <div className="relative w-16 h-16 md:w-20 md:h-20 shrink-0 rounded-full overflow-hidden">
+              {/* Blue left bar */}
+              <div className="absolute left-0 top-10 w-[4px] h-24 bg-[#0066ff]" />
+              
+              {/* Profile Image */}
+              <div className="relative w-24 h-24 md:w-28 md:h-28 shrink-0 rounded-full overflow-hidden mt-1">
                 <Image
                   src={testimonial.image}
                   alt={testimonial.name}
                   fill
-                  sizes="80px"
+                  sizes="112px"
                   className="object-cover"
                 />
               </div>
 
-              <div className="flex flex-col border-l-[3px] border-[#0066ff] pl-4 min-w-0">
-                <p className="text-gray-600 text-sm leading-relaxed mb-2.5">
+              {/* Content */}
+              <div className="flex flex-col min-w-0">
+                <p className="text-[#4a5a70] text-[15px] md:text-base leading-relaxed mb-5">
                   {testimonial.quote}
                 </p>
 
-                <div className="flex items-center gap-0.5 mb-1.5 text-[#ffb800]">
+                <div className="flex items-center gap-1 mb-2.5 text-[#ffb800]">
                   {[...Array(testimonial.rating)].map((_, i) => (
-                    <FaStar key={i} size={13} />
+                    <FaStar key={i} size={15} />
                   ))}
                 </div>
 
-                <h4 className="text-[#0066ff] font-bold text-base leading-tight">
+                <h4 className="text-[#001f3f] font-bold text-lg leading-tight">
                   {testimonial.name}
                 </h4>
-                <span className="text-gray-500 text-xs mt-0.5">
+                <span className="text-[#4a5a70] text-sm md:text-[15px] mt-1">
                   {testimonial.role}
                 </span>
               </div>

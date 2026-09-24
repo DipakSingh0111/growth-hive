@@ -4,14 +4,14 @@ import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 
-interface PageHeaderProps {
-  title: string;
+interface PageBannerProps {
+  title: React.ReactNode;
   breadcrumbs: { label: string; href?: string }[];
 }
 
-export default function PageHeader({ title, breadcrumbs }: PageHeaderProps) {
+export default function PageBanner({ title, breadcrumbs }: PageBannerProps) {
   return (
-    <section className="bg-[#001f3f] py-10 md:py-12 relative overflow-hidden border-t border-[#003b70]/40">
+    <section className="bg-[#001f3f] py-10 md:py-28 relative overflow-hidden border-t border-[#003b70]/40">
       <div className="max-w-[85rem] mx-auto px-4 md:px-8 relative z-10 flex flex-col items-center justify-center text-center">
         <motion.div
           initial={{ opacity: 0, y: 16 }}

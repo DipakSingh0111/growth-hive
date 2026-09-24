@@ -2,6 +2,7 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
+import Link from 'next/link';
 import data from '../data/growthHive.json';
 import { GrowthHiveData } from '../types/growthHive';
 
@@ -51,49 +52,53 @@ export default function CaseStudies() {
 
         {/* Case Studies Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-          {caseStudies.list.map((item, index) => (
+          {caseStudies.list.slice(0, 4).map((item, index) => (
             <motion.div variants={fadeUp} key={index} className="bg-white rounded-[1.25rem] shadow-sm border border-gray-100 overflow-hidden flex flex-col group cursor-pointer hover:shadow-xl transition-all duration-300 pb-2">
-              
-              {/* Image */}
-              <div className="w-full h-44 relative overflow-hidden bg-gray-100">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img 
-                  src={item.image} 
-                  alt={item.title} 
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-                />
-              </div>
-              
-              {/* Content */}
-              <div className="px-6 pt-5 pb-4 flex flex-col flex-grow">
-                <div className="mb-3">
-                  <span className="inline-block bg-[#e5f0ff] text-[#0066ff] text-[11px] font-bold px-3 py-1 rounded-full">
-                    {item.category}
-                  </span>
+              <Link href={`/case-studies/${item.slug}`} className="flex flex-col h-full">
+                
+                {/* Image */}
+                <div className="w-full h-44 relative overflow-hidden bg-gray-100">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img 
+                    src={item.image} 
+                    alt={item.title} 
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
+                  />
                 </div>
                 
-                <div className="flex items-start justify-between gap-2 mb-2">
-                  <h3 className="text-[#001730] font-extrabold text-[1.1rem] leading-snug">{item.title}</h3>
-                  <div className="w-8 h-8 shrink-0 rounded-full bg-[#e5f0ff] text-[#0066ff] flex items-center justify-center group-hover:bg-[#0099ff] group-hover:text-white transition-colors duration-300">
-                    <ArrowRight size={16} strokeWidth={2.5} />
+                {/* Content */}
+                <div className="px-6 pt-5 pb-4 flex flex-col flex-grow">
+                  <div className="mb-3">
+                    <span className="inline-block bg-[#e5f0ff] text-[#0066ff] text-[11px] font-bold px-3 py-1 rounded-full">
+                      {item.category}
+                    </span>
                   </div>
-                </div>
+                  
+                  <div className="flex items-start justify-between gap-2 mb-2">
+                    <h3 className="text-[#001730] font-extrabold text-[1.1rem] leading-snug">{item.title}</h3>
+                    <div className="w-8 h-8 shrink-0 rounded-full bg-[#e5f0ff] text-[#0066ff] flex items-center justify-center group-hover:bg-[#0099ff] group-hover:text-white transition-colors duration-300">
+                      <ArrowRight size={16} strokeWidth={2.5} />
+                    </div>
+                  </div>
 
-                <p className="text-[#5a6b82] text-xs md:text-[13px] leading-relaxed line-clamp-3">
-                  {item.description}
-                </p>
-              </div>
+                  <p className="text-[#5a6b82] text-xs md:text-[13px] leading-relaxed line-clamp-3">
+                    {item.description}
+                  </p>
+                </div>
+              </Link>
             </motion.div>
           ))}
         </div>
 
         {/* CTA Button */}
-        <motion.div variants={fadeUp} className="flex justify-center mt-6">
-          <button className="bg-[#0066ff] hover:bg-[#0052cc] text-white px-8 py-3.5 rounded-full flex items-center gap-3 font-semibold transition-colors text-base shadow-lg shadow-[#0066ff]/20">
-            {caseStudies.cta.label}
-            <ArrowRight size={20} />
-          </button>
-        </motion.div>
+        {caseStudies.cta && (
+          <motion.div variants={fadeUp} className="flex justify-center mt-6">
+            <button className="bg-[#0066ff] hover:bg-[#0052cc] text-white px-8 py-3.5 rounded-full flex items-center gap-3 font-semibold transition-colors text-base shadow-lg shadow-[#0066ff]/20">
+              {caseStudies.cta.label}
+              <ArrowRight size={20} />
+            </button>
+          </motion.div>
+        )}
 
       </motion.div>
     </section>

@@ -3,8 +3,8 @@ import { ChevronDown, Send } from 'lucide-react';
 import { FaPaperPlane } from 'react-icons/fa6';
 import Link from 'next/link';
 import Image from 'next/image';
-import data from '../data/growthHive.json';
-import { GrowthHiveData } from '../types/growthHive';
+import data from '../../data/growthHive.json';
+import { GrowthHiveData } from '../../types/growthHive';
 
 export default function Navbar() {
   const typedData = data as GrowthHiveData;
@@ -30,8 +30,27 @@ export default function Navbar() {
           {navbar.menu.map((item, index) => {
             if (item.hasDropdown) {
               return (
-                <div key={index} className="flex items-center gap-1 cursor-pointer hover:text-[#0099ff] transition-colors group relative">
-                  {item.label} <ChevronDown size={14} />
+                <div key={index} className="relative group py-2">
+                  <div className="flex items-center gap-1 cursor-pointer hover:text-[#0099ff] transition-colors">
+                    <Link href={item.href || "#"} className="hover:text-[#0099ff]">
+                      {item.label}
+                    </Link>
+                    <ChevronDown size={14} className="group-hover:rotate-180 transition-transform duration-200" />
+                  </div>
+                  
+                  {item.dropdown && (
+                    <div className="absolute top-full left-0 mt-0 w-48 bg-white border border-gray-100 shadow-lg rounded-md py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                      {item.dropdown.map((subItem, subIndex) => (
+                        <Link 
+                          key={subIndex} 
+                          href={subItem.href}
+                          className="block px-4 py-2.5 text-[15px] font-normal text-gray-700 hover:bg-[#e6f0ff] hover:text-[#0066ff] transition-colors"
+                        >
+                          {subItem.label}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
                 </div>
               );
             }

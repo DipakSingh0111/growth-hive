@@ -3,8 +3,8 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import data from "../data/growthHive.json";
-import { GrowthHiveData } from "../types/growthHive";
+import data from "../../data/growthHive.json";
+import { GrowthHiveData } from "../../types/growthHive";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
@@ -21,13 +21,13 @@ export default function WhyChooseUsSection() {
     <section className="bg-white py-10 md:py-12 overflow-hidden">
       <div className="max-w-[85rem] mx-auto px-4 md:px-8">
         {/* Left text + right why-choose image */}
-        <div className="flex flex-col lg:flex-row lg:items-center gap-8 lg:gap-10 mb-10 md:mb-12">
+        <div className="flex flex-col lg:flex-row lg:items-center gap-6 lg:gap-8 mb-10 md:mb-12">
           <motion.div
             initial={{ opacity: 0, x: -28 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-40px" }}
             transition={{ duration: 0.5 }}
-            className="w-full lg:w-[38%] flex flex-col justify-center"
+            className="w-full lg:w-1/2 flex flex-col justify-center"
           >
             <div className="h-[3px] w-10 bg-[#2f8fff] mb-3 rounded-full" />
             <h2 className="text-3xl md:text-4xl font-extrabold text-[#0a1f3d] leading-tight mb-3">
@@ -36,7 +36,7 @@ export default function WhyChooseUsSection() {
                 {whyChooseUs.heading.highlight}
               </span>
             </h2>
-            <p className="text-[#4a5a70] text-base md:text-lg leading-relaxed max-w-sm">
+            <p className="text-[#4a5a70] text-base md:text-lg leading-relaxed w-full lg:max-w-[95%]">
               {whyChooseUs.description}
             </p>
           </motion.div>
@@ -46,23 +46,17 @@ export default function WhyChooseUsSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-40px" }}
             transition={{ duration: 0.5 }}
-            className="w-full lg:w-[62%] relative"
+            className="w-full lg:w-1/2 relative"
           >
-            <div className="relative w-full max-w-2xl ml-auto">
-              {/* Soft faded blue glow — behind only, not on the photo */}
-              <div
-                className="pointer-events-none absolute -z-0 -inset-2 bg-[#d6eaff]/40 blur-xl rounded-[2rem]"
-                aria-hidden
-              />
-
-              <div className="relative z-10 overflow-hidden rounded-2xl shadow-[0_12px_32px_rgba(47,143,255,0.12)] ring-1 ring-[#c8ddf5]/70">
+            <div className="relative w-full flex justify-center lg:justify-end">
+              <div className="relative z-10 w-full max-w-[600px] origin-right">
                 <Image
                   src={whyChooseUs.image.src}
                   alt={whyChooseUs.image.alt || "Why Choose Us"}
-                  width={1600}
-                  height={900}
-                  quality={95}
-                  className="w-full h-[200px] sm:h-[240px] md:h-[280px] lg:h-[300px] object-cover object-center"
+                  width={800}
+                  height={600}
+                  quality={100}
+                  className="w-full h-auto object-contain"
                   sizes="(max-width: 1024px) 100vw, 700px"
                   priority
                 />

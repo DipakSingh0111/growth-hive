@@ -11,8 +11,8 @@ import {
   FaFacebookF,
   FaYoutube,
 } from "react-icons/fa6";
-import data from "../data/growthHive.json";
-import { GrowthHiveData } from "../types/growthHive";
+import data from "../../data/growthHive.json";
+import { GrowthHiveData } from "../../types/growthHive";
 
 const getSocialIcon = (iconName: string) => {
   switch (iconName) {
