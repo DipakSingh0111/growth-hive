@@ -13,7 +13,7 @@ export default function Home() {
       <Services />
       <CaseStudies />
       <Team />
-      <Blog />
+      <Blog limit={3} />
     </main>
   );
 }

@@ -71,6 +71,10 @@
           {
             "label": "Clients",
             "href": "/clients"
+          },
+          {
+            "label": "Our Teams",
+            "href": "/team"
           }
         ]
       },
@@ -99,15 +103,18 @@
       },
       {
         "label": "Industries",
-        "hasDropdown": true
+        "hasDropdown": true,
+        "href": "/industries",
+        "dropdown": [
+          {
+            "label": "Industries We Serve",
+            "href": "/industries"
+          }
+        ]
       },
       {
         "label": "Blog",
         "href": "/blog"
-      },
-      {
-        "label": "Careers",
-        "href": "/careers"
       },
       {
         "label": "Contact",
@@ -975,7 +982,7 @@
         "name": "Aarohi Sharma",
         "role": "Strategy Lead",
         "desc": "Turns ideas into clear strategies that drive measurable results.",
-        "image": "https://i.pravatar.cc/150?u=aarohi",
+        "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&h=300&fit=crop&crop=faces",
         "gender": "Her",
         "icon": "Lightbulb"
       },
@@ -983,7 +990,7 @@
         "name": "Rohan Mehta",
         "role": "Tech & Development",
         "desc": "Builds digital experiences that are fast, scalable and future-ready.",
-        "image": "https://i.pravatar.cc/150?u=rohan",
+        "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&h=300&fit=crop&crop=faces",
         "gender": "Him",
         "icon": "Code"
       },
@@ -991,7 +998,7 @@
         "name": "Meera Kapoor",
         "role": "Creative Lead",
         "desc": "Brings brands to life through creative design and storytelling.",
-        "image": "https://i.pravatar.cc/150?u=meera",
+        "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&h=300&fit=crop&crop=faces",
         "gender": "Her",
         "icon": "Pencil"
       },
@@ -999,7 +1006,7 @@
         "name": "Karan Verma",
         "role": "Growth Specialist",
         "desc": "Focuses on data-driven marketing to help brands grow and scale.",
-        "image": "https://i.pravatar.cc/150?u=karan",
+        "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=300&h=300&fit=crop&crop=faces",
         "gender": "Him",
         "icon": "BarChart"
       }
@@ -1015,26 +1022,435 @@
     "posts": [
       {
         "category": "Marketing",
-        "date": "Oct 15, 2024",
-        "title": "10 Digital Marketing Strategies for 2024",
-        "description": "Discover the core strategies to maximize your online visibility and boost growth.",
-        "image": "https://images.unsplash.com/photo-1432821596592-e2c18b78144f?w=500&q=80"
+        "date": "OCT 21, 2024",
+        "title": "10 Digital Marketing Strategies for 2025",
+        "description": "Explore proven strategies to increase your online visibility, attract the right audience and drive real growth.",
+        "image": "https://images.unsplash.com/photo-1432821596592-e2c18b78144f?w=500&q=80",
+        "content": {
+          "intro": "Explore proven strategies to increase your online visibility, attract the right audience and drive real growth. The landscape is constantly evolving, and businesses need to stay ahead with the right strategies. In this blog, we will explore the most effective approaches that can help you grow your brand and achieve real results in the modern era.",
+          "heading1": "Why Marketing Matters Today",
+          "paragraph1": "The digital landscape is more competitive than ever, but it also offers incredible opportunities. With the right approach to marketing, businesses can connect with their audience, build trust, and drive measurable growth. It helps you reach the right people at the right time, with the right message.",
+          "secondaryImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80",
+          "heading2": "Top Marketing Strategies to Focus On",
+          "paragraph2": "Here are some proven strategies to help your business grow using marketing:",
+          "list": [
+            "Create high-quality, valuable content",
+            "Focus on targeting the right audience",
+            "Leverage new platforms for brand building",
+            "Use data and analytics to make smarter decisions",
+            "Personalize user experiences",
+            "Invest in video marketing and interactive media"
+          ]
+        },
+        "author": {
+          "name": "Priya Sharma",
+          "role": "Digital Marketing Specialist",
+          "image": "https://i.pravatar.cc/150?u=priya",
+          "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
+        },
+        "comments": [
+          {
+            "name": "Rahul Mehta",
+            "date": "OCT 22, 2024",
+            "text": "Very helpful insights! Looking forward to more such blogs about marketing.",
+            "image": "https://i.pravatar.cc/150?u=rahul0"
+          },
+          {
+            "name": "Anita Desai",
+            "date": "OCT 23, 2024",
+            "text": "Great read! I've been trying to implement these strategies in my own business.",
+            "image": "https://i.pravatar.cc/150?u=anita0"
+          }
+        ]
       },
       {
-        "category": "Strategy",
-        "date": "Oct 10, 2024",
+        "category": "Business",
+        "date": "OCT 15, 2024",
         "title": "A Practical Guide to Building a Growth Strategy",
-        "description": "Learn how to establish a solid growth strategy for your business with actionable steps.",
-        "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=500&q=80"
+        "description": "Learn how to create a scalable growth strategy for your business with actionable steps and real-world examples.",
+        "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=500&q=80",
+        "content": {
+          "intro": "Learn how to create a scalable growth strategy for your business with actionable steps and real-world examples. The landscape is constantly evolving, and businesses need to stay ahead with the right strategies. In this blog, we will explore the most effective approaches that can help you grow your brand and achieve real results in the modern era.",
+          "heading1": "Why Business Matters Today",
+          "paragraph1": "The digital landscape is more competitive than ever, but it also offers incredible opportunities. With the right approach to business, businesses can connect with their audience, build trust, and drive measurable growth. It helps you reach the right people at the right time, with the right message.",
+          "secondaryImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80",
+          "heading2": "Top Business Strategies to Focus On",
+          "paragraph2": "Here are some proven strategies to help your business grow using business:",
+          "list": [
+            "Create high-quality, valuable content",
+            "Focus on targeting the right audience",
+            "Leverage new platforms for brand building",
+            "Use data and analytics to make smarter decisions",
+            "Personalize user experiences",
+            "Invest in video marketing and interactive media"
+          ]
+        },
+        "author": {
+          "name": "Priya Sharma",
+          "role": "Digital Marketing Specialist",
+          "image": "https://i.pravatar.cc/150?u=priya",
+          "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
+        },
+        "comments": [
+          {
+            "name": "Rahul Mehta",
+            "date": "OCT 22, 2024",
+            "text": "Very helpful insights! Looking forward to more such blogs about business.",
+            "image": "https://i.pravatar.cc/150?u=rahul1"
+          },
+          {
+            "name": "Anita Desai",
+            "date": "OCT 23, 2024",
+            "text": "Great read! I've been trying to implement these strategies in my own business.",
+            "image": "https://i.pravatar.cc/150?u=anita1"
+          }
+        ]
       },
       {
         "category": "Design",
-        "date": "Oct 05, 2024",
+        "date": "OCT 10, 2024",
         "title": "How Great Design Builds Stronger Connections",
-        "description": "Uncover how highly converting creatives and web design can help your business stand out.",
-        "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&q=80"
+        "description": "Discover how thoughtful and user-centric design can help your brand stand out and create lasting impressions.",
+        "image": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&q=80",
+        "content": {
+          "intro": "Discover how thoughtful and user-centric design can help your brand stand out and create lasting impressions. The landscape is constantly evolving, and businesses need to stay ahead with the right strategies. In this blog, we will explore the most effective approaches that can help you grow your brand and achieve real results in the modern era.",
+          "heading1": "Why Design Matters Today",
+          "paragraph1": "The digital landscape is more competitive than ever, but it also offers incredible opportunities. With the right approach to design, businesses can connect with their audience, build trust, and drive measurable growth. It helps you reach the right people at the right time, with the right message.",
+          "secondaryImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80",
+          "heading2": "Top Design Strategies to Focus On",
+          "paragraph2": "Here are some proven strategies to help your business grow using design:",
+          "list": [
+            "Create high-quality, valuable content",
+            "Focus on targeting the right audience",
+            "Leverage new platforms for brand building",
+            "Use data and analytics to make smarter decisions",
+            "Personalize user experiences",
+            "Invest in video marketing and interactive media"
+          ]
+        },
+        "author": {
+          "name": "Priya Sharma",
+          "role": "Digital Marketing Specialist",
+          "image": "https://i.pravatar.cc/150?u=priya",
+          "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
+        },
+        "comments": [
+          {
+            "name": "Rahul Mehta",
+            "date": "OCT 22, 2024",
+            "text": "Very helpful insights! Looking forward to more such blogs about design.",
+            "image": "https://i.pravatar.cc/150?u=rahul2"
+          },
+          {
+            "name": "Anita Desai",
+            "date": "OCT 23, 2024",
+            "text": "Great read! I've been trying to implement these strategies in my own business.",
+            "image": "https://i.pravatar.cc/150?u=anita2"
+          }
+        ]
+      },
+      {
+        "category": "SEO",
+        "date": "OCT 05, 2024",
+        "title": "SEO Best Practices to Boost Your Rankings",
+        "description": "A step-by-step guide to SEO essentials that help you rank higher, attract organic traffic and grow your business.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80",
+        "content": {
+          "intro": "A step-by-step guide to SEO essentials that help you rank higher, attract organic traffic and grow your business. The landscape is constantly evolving, and businesses need to stay ahead with the right strategies. In this blog, we will explore the most effective approaches that can help you grow your brand and achieve real results in the modern era.",
+          "heading1": "Why SEO Matters Today",
+          "paragraph1": "The digital landscape is more competitive than ever, but it also offers incredible opportunities. With the right approach to seo, businesses can connect with their audience, build trust, and drive measurable growth. It helps you reach the right people at the right time, with the right message.",
+          "secondaryImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80",
+          "heading2": "Top SEO Strategies to Focus On",
+          "paragraph2": "Here are some proven strategies to help your business grow using seo:",
+          "list": [
+            "Create high-quality, valuable content",
+            "Focus on targeting the right audience",
+            "Leverage new platforms for brand building",
+            "Use data and analytics to make smarter decisions",
+            "Personalize user experiences",
+            "Invest in video marketing and interactive media"
+          ]
+        },
+        "author": {
+          "name": "Priya Sharma",
+          "role": "Digital Marketing Specialist",
+          "image": "https://i.pravatar.cc/150?u=priya",
+          "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
+        },
+        "comments": [
+          {
+            "name": "Rahul Mehta",
+            "date": "OCT 22, 2024",
+            "text": "Very helpful insights! Looking forward to more such blogs about seo.",
+            "image": "https://i.pravatar.cc/150?u=rahul3"
+          },
+          {
+            "name": "Anita Desai",
+            "date": "OCT 23, 2024",
+            "text": "Great read! I've been trying to implement these strategies in my own business.",
+            "image": "https://i.pravatar.cc/150?u=anita3"
+          }
+        ]
+      },
+      {
+        "category": "Social Media",
+        "date": "SEP 28, 2024",
+        "title": "The Power of Social Media for Brand Growth",
+        "description": "Learn how to use social media effectively to increase engagement, build a loyal community and drive business growth.",
+        "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80",
+        "content": {
+          "intro": "Learn how to use social media effectively to increase engagement, build a loyal community and drive business growth. The landscape is constantly evolving, and businesses need to stay ahead with the right strategies. In this blog, we will explore the most effective approaches that can help you grow your brand and achieve real results in the modern era.",
+          "heading1": "Why Social Media Matters Today",
+          "paragraph1": "The digital landscape is more competitive than ever, but it also offers incredible opportunities. With the right approach to social media, businesses can connect with their audience, build trust, and drive measurable growth. It helps you reach the right people at the right time, with the right message.",
+          "secondaryImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80",
+          "heading2": "Top Social Media Strategies to Focus On",
+          "paragraph2": "Here are some proven strategies to help your business grow using social media:",
+          "list": [
+            "Create high-quality, valuable content",
+            "Focus on targeting the right audience",
+            "Leverage new platforms for brand building",
+            "Use data and analytics to make smarter decisions",
+            "Personalize user experiences",
+            "Invest in video marketing and interactive media"
+          ]
+        },
+        "author": {
+          "name": "Priya Sharma",
+          "role": "Digital Marketing Specialist",
+          "image": "https://i.pravatar.cc/150?u=priya",
+          "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
+        },
+        "comments": [
+          {
+            "name": "Rahul Mehta",
+            "date": "OCT 22, 2024",
+            "text": "Very helpful insights! Looking forward to more such blogs about social media.",
+            "image": "https://i.pravatar.cc/150?u=rahul4"
+          },
+          {
+            "name": "Anita Desai",
+            "date": "OCT 23, 2024",
+            "text": "Great read! I've been trying to implement these strategies in my own business.",
+            "image": "https://i.pravatar.cc/150?u=anita4"
+          }
+        ]
+      },
+      {
+        "category": "Strategy",
+        "date": "SEP 20, 2024",
+        "title": "Turning Data into Actionable Marketing Strategies",
+        "description": "Find out how to use data and analytics to make smarter decisions and achieve better marketing results.",
+        "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=500&q=80",
+        "content": {
+          "intro": "Find out how to use data and analytics to make smarter decisions and achieve better marketing results. The landscape is constantly evolving, and businesses need to stay ahead with the right strategies. In this blog, we will explore the most effective approaches that can help you grow your brand and achieve real results in the modern era.",
+          "heading1": "Why Strategy Matters Today",
+          "paragraph1": "The digital landscape is more competitive than ever, but it also offers incredible opportunities. With the right approach to strategy, businesses can connect with their audience, build trust, and drive measurable growth. It helps you reach the right people at the right time, with the right message.",
+          "secondaryImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80",
+          "heading2": "Top Strategy Strategies to Focus On",
+          "paragraph2": "Here are some proven strategies to help your business grow using strategy:",
+          "list": [
+            "Create high-quality, valuable content",
+            "Focus on targeting the right audience",
+            "Leverage new platforms for brand building",
+            "Use data and analytics to make smarter decisions",
+            "Personalize user experiences",
+            "Invest in video marketing and interactive media"
+          ]
+        },
+        "author": {
+          "name": "Priya Sharma",
+          "role": "Digital Marketing Specialist",
+          "image": "https://i.pravatar.cc/150?u=priya",
+          "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
+        },
+        "comments": [
+          {
+            "name": "Rahul Mehta",
+            "date": "OCT 22, 2024",
+            "text": "Very helpful insights! Looking forward to more such blogs about strategy.",
+            "image": "https://i.pravatar.cc/150?u=rahul5"
+          },
+          {
+            "name": "Anita Desai",
+            "date": "OCT 23, 2024",
+            "text": "Great read! I've been trying to implement these strategies in my own business.",
+            "image": "https://i.pravatar.cc/150?u=anita5"
+          }
+        ]
+      },
+      {
+        "category": "Trends",
+        "date": "SEP 12, 2024",
+        "title": "Top Digital Marketing Trends to Watch in 2025",
+        "description": "Stay ahead with the latest digital marketing trends, emerging technologies and opportunities shaping the future.",
+        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&q=80",
+        "content": {
+          "intro": "Stay ahead with the latest digital marketing trends, emerging technologies and opportunities shaping the future. The landscape is constantly evolving, and businesses need to stay ahead with the right strategies. In this blog, we will explore the most effective approaches that can help you grow your brand and achieve real results in the modern era.",
+          "heading1": "Why Trends Matters Today",
+          "paragraph1": "The digital landscape is more competitive than ever, but it also offers incredible opportunities. With the right approach to trends, businesses can connect with their audience, build trust, and drive measurable growth. It helps you reach the right people at the right time, with the right message.",
+          "secondaryImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80",
+          "heading2": "Top Trends Strategies to Focus On",
+          "paragraph2": "Here are some proven strategies to help your business grow using trends:",
+          "list": [
+            "Create high-quality, valuable content",
+            "Focus on targeting the right audience",
+            "Leverage new platforms for brand building",
+            "Use data and analytics to make smarter decisions",
+            "Personalize user experiences",
+            "Invest in video marketing and interactive media"
+          ]
+        },
+        "author": {
+          "name": "Priya Sharma",
+          "role": "Digital Marketing Specialist",
+          "image": "https://i.pravatar.cc/150?u=priya",
+          "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
+        },
+        "comments": [
+          {
+            "name": "Rahul Mehta",
+            "date": "OCT 22, 2024",
+            "text": "Very helpful insights! Looking forward to more such blogs about trends.",
+            "image": "https://i.pravatar.cc/150?u=rahul6"
+          },
+          {
+            "name": "Anita Desai",
+            "date": "OCT 23, 2024",
+            "text": "Great read! I've been trying to implement these strategies in my own business.",
+            "image": "https://i.pravatar.cc/150?u=anita6"
+          }
+        ]
+      },
+      {
+        "category": "E-commerce",
+        "date": "SEP 08, 2024",
+        "title": "How to Grow Your E-commerce Business",
+        "description": "Practical tips to optimize your online store, improve customer experience and increase conversions.",
+        "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&q=80",
+        "content": {
+          "intro": "Practical tips to optimize your online store, improve customer experience and increase conversions. The landscape is constantly evolving, and businesses need to stay ahead with the right strategies. In this blog, we will explore the most effective approaches that can help you grow your brand and achieve real results in the modern era.",
+          "heading1": "Why E-commerce Matters Today",
+          "paragraph1": "The digital landscape is more competitive than ever, but it also offers incredible opportunities. With the right approach to e-commerce, businesses can connect with their audience, build trust, and drive measurable growth. It helps you reach the right people at the right time, with the right message.",
+          "secondaryImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80",
+          "heading2": "Top E-commerce Strategies to Focus On",
+          "paragraph2": "Here are some proven strategies to help your business grow using e-commerce:",
+          "list": [
+            "Create high-quality, valuable content",
+            "Focus on targeting the right audience",
+            "Leverage new platforms for brand building",
+            "Use data and analytics to make smarter decisions",
+            "Personalize user experiences",
+            "Invest in video marketing and interactive media"
+          ]
+        },
+        "author": {
+          "name": "Priya Sharma",
+          "role": "Digital Marketing Specialist",
+          "image": "https://i.pravatar.cc/150?u=priya",
+          "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
+        },
+        "comments": [
+          {
+            "name": "Rahul Mehta",
+            "date": "OCT 22, 2024",
+            "text": "Very helpful insights! Looking forward to more such blogs about e-commerce.",
+            "image": "https://i.pravatar.cc/150?u=rahul7"
+          },
+          {
+            "name": "Anita Desai",
+            "date": "OCT 23, 2024",
+            "text": "Great read! I've been trying to implement these strategies in my own business.",
+            "image": "https://i.pravatar.cc/150?u=anita7"
+          }
+        ]
+      },
+      {
+        "category": "Content",
+        "date": "AUG 30, 2024",
+        "title": "The Power of Content in Digital Marketing",
+        "description": "Learn how high-quality content can attract, engage and convert your target audience more effectively.",
+        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=500&q=80",
+        "content": {
+          "intro": "Learn how high-quality content can attract, engage and convert your target audience more effectively. The landscape is constantly evolving, and businesses need to stay ahead with the right strategies. In this blog, we will explore the most effective approaches that can help you grow your brand and achieve real results in the modern era.",
+          "heading1": "Why Content Matters Today",
+          "paragraph1": "The digital landscape is more competitive than ever, but it also offers incredible opportunities. With the right approach to content, businesses can connect with their audience, build trust, and drive measurable growth. It helps you reach the right people at the right time, with the right message.",
+          "secondaryImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80",
+          "heading2": "Top Content Strategies to Focus On",
+          "paragraph2": "Here are some proven strategies to help your business grow using content:",
+          "list": [
+            "Create high-quality, valuable content",
+            "Focus on targeting the right audience",
+            "Leverage new platforms for brand building",
+            "Use data and analytics to make smarter decisions",
+            "Personalize user experiences",
+            "Invest in video marketing and interactive media"
+          ]
+        },
+        "author": {
+          "name": "Priya Sharma",
+          "role": "Digital Marketing Specialist",
+          "image": "https://i.pravatar.cc/150?u=priya",
+          "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
+        },
+        "comments": [
+          {
+            "name": "Rahul Mehta",
+            "date": "OCT 22, 2024",
+            "text": "Very helpful insights! Looking forward to more such blogs about content.",
+            "image": "https://i.pravatar.cc/150?u=rahul8"
+          },
+          {
+            "name": "Anita Desai",
+            "date": "OCT 23, 2024",
+            "text": "Great read! I've been trying to implement these strategies in my own business.",
+            "image": "https://i.pravatar.cc/150?u=anita8"
+          }
+        ]
       }
-    ]
+    ],
+    "categories": [
+      {
+        "name": "Digital Marketing",
+        "count": "12"
+      },
+      {
+        "name": "SEO",
+        "count": "08"
+      },
+      {
+        "name": "Social Media",
+        "count": "10"
+      },
+      {
+        "name": "Content Marketing",
+        "count": "06"
+      },
+      {
+        "name": "Strategy",
+        "count": "09"
+      },
+      {
+        "name": "Design & Branding",
+        "count": "05"
+      },
+      {
+        "name": "E-commerce",
+        "count": "04"
+      }
+    ],
+    "popularTags": [
+      "Marketing",
+      "SEO",
+      "Social Media",
+      "Strategy",
+      "Content",
+      "Branding"
+    ],
+    "sidebar": {
+      "latestPostsTitle": "Latest Posts",
+      "categoriesTitle": "Categories",
+      "popularTagsTitle": "Popular Tags"
+    }
   },
   "whyChooseUs": {
     "heading": {
@@ -1370,6 +1786,10 @@
       {
         "label": "Disclaimer",
         "href": "/disclaimer"
+      },
+      {
+        "label": "Sitemap",
+        "href": "/sitemap"
       }
     ],
     "image": {
@@ -1624,5 +2044,1443 @@
         "alt": "Client Logo"
       }
     ]
+  },
+  "industriesPage": {
+    "hero": {
+      "title": "Industries We Serve",
+      "breadcrumb": [
+        "Home",
+        "Industries We Serve"
+      ],
+      "titleMain": "Industries ",
+      "titleHighlight": "We Serve"
+    },
+    "content": {
+      "badge": "INDUSTRIES WE SERVE",
+      "heading": {
+        "main": "Digital Solutions for ",
+        "highlight": "Every Industry"
+      },
+      "description": "We understand that every industry has unique goals and challenges. Our tailored digital marketing strategies help businesses across diverse sectors grow, build brand value, and achieve measurable results.",
+      "industries": [
+        {
+          "title": "Retail & E-commerce",
+          "description": "Driving online sales with data-backed strategies and performance marketing.",
+          "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+          "icon": "ShoppingCart",
+          "link": "/industries/retail-ecommerce",
+          "slug": "retail-e-commerce",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Retail & E-commerce",
+            "headingHighlight": " Industry",
+            "description": "The retail & e-commerce industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help retail & e-commerce brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the retail & e-commerce industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Retail & E-commerce brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Healthcare",
+          "description": "Helping healthcare brands build trust and reach more patients online.",
+          "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80",
+          "icon": "HeartPulse",
+          "link": "/industries/healthcare",
+          "slug": "healthcare",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Healthcare",
+            "headingHighlight": " Industry",
+            "description": "The healthcare industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help healthcare brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the healthcare industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Healthcare brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Real Estate",
+          "description": "Generating high-quality leads for residential and commercial properties.",
+          "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
+          "icon": "Home",
+          "link": "/industries/real-estate",
+          "slug": "real-estate",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Real Estate",
+            "headingHighlight": " Industry",
+            "description": "The real estate industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help real estate brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the real estate industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Real Estate brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Education",
+          "description": "Increasing enrollments through targeted digital campaigns.",
+          "image": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&q=80",
+          "icon": "GraduationCap",
+          "link": "/industries/education",
+          "slug": "education",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Education",
+            "headingHighlight": " Industry",
+            "description": "The education industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help education brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the education industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Education brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Travel & Hospitality",
+          "description": "Attracting more travelers with engaging content and targeted ads.",
+          "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80",
+          "icon": "Plane",
+          "link": "/industries/travel-hospitality",
+          "slug": "travel-hospitality",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Travel & Hospitality",
+            "headingHighlight": " Industry",
+            "description": "The travel & hospitality industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help travel & hospitality brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the travel & hospitality industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Travel & Hospitality brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Food & Beverage",
+          "description": "Building stronger brand presence and driving customer engagement online.",
+          "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
+          "icon": "Utensils",
+          "link": "/industries/food-beverage",
+          "slug": "food-beverage",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Food & Beverage",
+            "headingHighlight": " Industry",
+            "description": "The food & beverage industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help food & beverage brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the food & beverage industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Food & Beverage brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Automotive",
+          "description": "Generating qualified leads and boosting showroom visits through digital marketing.",
+          "image": "https://images.unsplash.com/photo-1542282088-fe8426682b8f?w=800&q=80",
+          "icon": "Car",
+          "link": "/industries/automotive",
+          "slug": "automotive",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1542282088-fe8426682b8f?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Automotive",
+            "headingHighlight": " Industry",
+            "description": "The automotive industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help automotive brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the automotive industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Automotive brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Finance & Insurance",
+          "description": "Building trust and generating high-value leads with data-driven campaigns.",
+          "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+          "icon": "LineChart",
+          "link": "/industries/finance-insurance",
+          "slug": "finance-insurance",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Finance & Insurance",
+            "headingHighlight": " Industry",
+            "description": "The finance & insurance industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help finance & insurance brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the finance & insurance industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Finance & Insurance brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Technology & SaaS",
+          "description": "Creating visibility, attracting users, and driving product growth with digital strategies.",
+          "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+          "icon": "Laptop",
+          "link": "/industries/technology-saas",
+          "slug": "technology-saas",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Technology & SaaS",
+            "headingHighlight": " Industry",
+            "description": "The technology & saas industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help technology & saas brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the technology & saas industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Technology & SaaS brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Manufacturing",
+          "description": "Showcasing capabilities and generating business opportunities globally.",
+          "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80",
+          "icon": "Factory",
+          "link": "/industries/manufacturing",
+          "slug": "manufacturing",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Manufacturing",
+            "headingHighlight": " Industry",
+            "description": "The manufacturing industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help manufacturing brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the manufacturing industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Manufacturing brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Fashion & Lifestyle",
+          "description": "Building brand awareness and driving online sales with creative campaigns.",
+          "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80",
+          "icon": "Shirt",
+          "link": "/industries/fashion-lifestyle",
+          "slug": "fashion-lifestyle",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Fashion & Lifestyle",
+            "headingHighlight": " Industry",
+            "description": "The fashion & lifestyle industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help fashion & lifestyle brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the fashion & lifestyle industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Fashion & Lifestyle brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        },
+        {
+          "title": "Media & Entertainment",
+          "description": "Increasing audience engagement and growing digital presence across platforms.",
+          "image": "https://images.unsplash.com/photo-1516280440502-86348bb95b05?w=800&q=80",
+          "icon": "PlaySquare",
+          "link": "/industries/media-entertainment",
+          "slug": "media-entertainment",
+          "detail": {
+            "heroImage": "https://images.unsplash.com/photo-1516280440502-86348bb95b05?w=800&q=80",
+            "badge": "INDUSTRY DETAIL",
+            "headingMain": "Media & Entertainment",
+            "headingHighlight": " Industry",
+            "description": "The media & entertainment industry is growing rapidly, and so is the competition. At GrowthHive, we create data-driven digital marketing strategies to help media & entertainment brands increase visibility, attract the right audience, and drive more sales. From performance marketing to content strategy, we provide end-to-end solutions to grow your business.",
+            "whatWeDo": {
+              "titleMain": "What We ",
+              "titleHighlight": "Do",
+              "subtitle": "We offer complete digital marketing solutions tailored for the media & entertainment industry.",
+              "cards": [
+                {
+                  "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                  "title": "Product Promotion",
+                  "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
+                },
+                {
+                  "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                  "title": "Conversion Optimization",
+                  "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
+                }
+              ]
+            },
+            "challenges": {
+              "titleMain": "The ",
+              "titleHighlight": "Challenge",
+              "description": "Media & Entertainment brands face unique challenges in a highly competitive and fast-changing market. With increasing ad costs, changing consumer behavior, and the need for continuous innovation, it can be difficult to stand out and drive consistent sales.",
+              "list": [
+                "High competition in the online marketplace",
+                "Difficulty in building brand trust",
+                "Rising cost of digital advertising",
+                "Constantly changing customer preferences",
+                "Cart abandonment and low conversions",
+                "Managing inventory and demand fluctuations"
+              ]
+            }
+          }
+        }
+      ],
+      "viewDetailsText": "View Details"
+    },
+    "sidebar": {
+      "title": "All Industries",
+      "openingHours": {
+        "title": "Opening Hours",
+        "schedule": [
+          {
+            "days": "Monday - Friday",
+            "hours": "09:00 AM - 06:00 PM"
+          },
+          {
+            "days": "Saturday",
+            "hours": "09:00 AM - 02:00 PM"
+          },
+          {
+            "days": "Sunday",
+            "hours": "Closed"
+          }
+        ],
+        "buttonText": "Book a Consultation",
+        "buttonLink": "/contact"
+      }
+    },
+    "detailHero": {
+      "titleMain": "Industry ",
+      "titleHighlight": "Detail",
+      "breadcrumbHome": "Home",
+      "breadcrumbIndustries": "Industries"
+    }
+  },
+  "teamPage": {
+    "hero": {
+      "title": "Our Teams",
+      "breadcrumb": [
+        "Home",
+        "Our Teams"
+      ],
+      "titleMain": "Our ",
+      "titleHighlight": "Teams"
+    },
+    "content": {
+      "badge": "OUR TEAM",
+      "heading": {
+        "main": "Driven by People, ",
+        "highlight": "Powered by Passion"
+      },
+      "description": "A diverse team of thinkers, creators, and doers working together to turn your ideas into digital success.",
+      "members": [
+        {
+          "name": "Aarohi Sharma",
+          "role": "Strategy Lead",
+          "desc": "Turns ideas into clear strategies that drive measurable results.",
+          "gender": "Her",
+          "icon": "Lightbulb",
+          "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
+          "slug": "aarohi-sharma",
+          "firstName": "Aarohi",
+          "lastName": "Sharma",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and strategy lead, Aarohi Sharma helps brands tell their stories in a way that connects, engages, and drives results. Her creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "aarohi@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "Strategy Lead",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a strategy lead with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "Strategy Lead",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        },
+        {
+          "name": "Rohan Mehta",
+          "role": "Tech & Development",
+          "desc": "Builds digital experiences that are fast, scalable and future-ready.",
+          "gender": "Him",
+          "icon": "Code",
+          "image": "https://images.unsplash.com/photo-1506277886164-e25aa3f4ef7f?w=400&q=80",
+          "slug": "rohan-mehta",
+          "firstName": "Rohan",
+          "lastName": "Mehta",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and tech & development, Rohan Mehta helps brands tell their stories in a way that connects, engages, and drives results. His creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "rohan@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "Tech & Development",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a tech & development with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "Tech & Development",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        },
+        {
+          "name": "Meera Kapoor",
+          "role": "Creative Lead",
+          "desc": "Brings brands to life through creative design and storytelling.",
+          "gender": "Her",
+          "icon": "Pencil",
+          "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80",
+          "slug": "meera-kapoor",
+          "firstName": "Meera",
+          "lastName": "Kapoor",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and creative lead, Meera Kapoor helps brands tell their stories in a way that connects, engages, and drives results. Her creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "meera@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "Creative Lead",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a creative lead with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "Creative Lead",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        },
+        {
+          "name": "Karan Verma",
+          "role": "Growth Specialist",
+          "desc": "Focuses on data-driven marketing to help brands grow and scale.",
+          "gender": "Him",
+          "icon": "BarChart3",
+          "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80",
+          "slug": "karan-verma",
+          "firstName": "Karan",
+          "lastName": "Verma",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and growth specialist, Karan Verma helps brands tell their stories in a way that connects, engages, and drives results. His creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "karan@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "Growth Specialist",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a growth specialist with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "Growth Specialist",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        },
+        {
+          "name": "Aditya Singh",
+          "role": "SEO Specialist",
+          "desc": "Helps brands rank higher and reach the right audience.",
+          "gender": "Him",
+          "icon": "Megaphone",
+          "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80",
+          "slug": "aditya-singh",
+          "firstName": "Aditya",
+          "lastName": "Singh",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and seo specialist, Aditya Singh helps brands tell their stories in a way that connects, engages, and drives results. His creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "aditya@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "SEO Specialist",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a seo specialist with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "SEO Specialist",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        },
+        {
+          "name": "Priya Nair",
+          "role": "Content Strategist",
+          "desc": "Creates engaging content that connects brands with people.",
+          "gender": "Her",
+          "icon": "Users",
+          "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&q=80",
+          "slug": "priya-nair",
+          "firstName": "Priya",
+          "lastName": "Nair",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and content strategist, Priya Nair helps brands tell their stories in a way that connects, engages, and drives results. Her creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "priya@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "Content Strategist",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a content strategist with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "Content Strategist",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        },
+        {
+          "name": "Vikram Joshi",
+          "role": "PPC Specialist",
+          "desc": "Drives targeted traffic and better conversions through ads.",
+          "gender": "Him",
+          "icon": "Settings",
+          "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80",
+          "slug": "vikram-joshi",
+          "firstName": "Vikram",
+          "lastName": "Joshi",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and ppc specialist, Vikram Joshi helps brands tell their stories in a way that connects, engages, and drives results. His creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "vikram@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "PPC Specialist",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a ppc specialist with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "PPC Specialist",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        },
+        {
+          "name": "Sneha Gupta",
+          "role": "Client Success Manager",
+          "desc": "Ensures every client gets the support they need to grow.",
+          "gender": "Her",
+          "icon": "Heart",
+          "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&q=80",
+          "slug": "sneha-gupta",
+          "firstName": "Sneha",
+          "lastName": "Gupta",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and client success manager, Sneha Gupta helps brands tell their stories in a way that connects, engages, and drives results. Her creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "sneha@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "Client Success Manager",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a client success manager with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "Client Success Manager",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        },
+        {
+          "name": "Neha Malhotra",
+          "role": "Social Media Specialist",
+          "desc": "Builds strong online communities and meaningful engagement.",
+          "gender": "Her",
+          "icon": "BarChart",
+          "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80",
+          "slug": "neha-malhotra",
+          "firstName": "Neha",
+          "lastName": "Malhotra",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and social media specialist, Neha Malhotra helps brands tell their stories in a way that connects, engages, and drives results. Her creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "neha@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "Social Media Specialist",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a social media specialist with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "Social Media Specialist",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        },
+        {
+          "name": "Arjun Khanna",
+          "role": "UI/UX Designer",
+          "desc": "Designs user-friendly experiences that make brands stand out.",
+          "gender": "Him",
+          "icon": "PenTool",
+          "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+          "slug": "arjun-khanna",
+          "firstName": "Arjun",
+          "lastName": "Khanna",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and ui/ux designer, Arjun Khanna helps brands tell their stories in a way that connects, engages, and drives results. His creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "arjun@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "UI/UX Designer",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a ui/ux designer with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "UI/UX Designer",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        },
+        {
+          "name": "Ritika Soni",
+          "role": "Project Manager",
+          "desc": "Keeps projects on track and ideas moving forward.",
+          "gender": "Her",
+          "icon": "FileText",
+          "image": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80",
+          "slug": "ritika-soni",
+          "firstName": "Ritika",
+          "lastName": "Soni",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and project manager, Ritika Soni helps brands tell their stories in a way that connects, engages, and drives results. Her creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "ritika@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "Project Manager",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a project manager with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "Project Manager",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        },
+        {
+          "name": "Manish Rao",
+          "role": "Analytics Specialist",
+          "desc": "Turns data into insights for smarter business decisions.",
+          "gender": "Him",
+          "icon": "Target",
+          "image": "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=400&q=80",
+          "slug": "manish-rao",
+          "firstName": "Manish",
+          "lastName": "Rao",
+          "details": {
+            "bio": "With over 5 years of experience in digital marketing and analytics specialist, Manish Rao helps brands tell their stories in a way that connects, engages, and drives results. His creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
+            "contact": [
+              {
+                "label": "Email",
+                "value": "manish@growthhive.com",
+                "icon": "Mail"
+              },
+              {
+                "label": "Phone",
+                "value": "+91 98765 43210",
+                "icon": "Phone"
+              },
+              {
+                "label": "Website",
+                "value": "www.growthhive.com",
+                "icon": "Globe"
+              },
+              {
+                "label": "Department",
+                "value": "Analytics Specialist",
+                "icon": "Users"
+              },
+              {
+                "label": "Experience",
+                "value": "5+ Years",
+                "icon": "Calendar"
+              },
+              {
+                "label": "Location",
+                "value": "New Delhi, India",
+                "icon": "MapPin"
+              }
+            ],
+            "experienceBadge": "5+ YEARS OF EXPERIENCE",
+            "aboutMe": "I'm a analytics specialist with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
+            "skills": [
+              {
+                "name": "Analytics Specialist",
+                "percentage": 90
+              },
+              {
+                "name": "Strategic Planning",
+                "percentage": 80
+              },
+              {
+                "name": "Team Leadership",
+                "percentage": 85
+              }
+            ]
+          }
+        }
+      ],
+      "getToKnowText": "Get to Know"
+    },
+    "detailHero": {
+      "titleMain": "Team ",
+      "titleHighlight": "Details",
+      "breadcrumbHome": "Home",
+      "breadcrumbTeam": "Our Teams",
+      "aboutMain": "About ",
+      "aboutHighlight": "Me",
+      "skillsMain": "Key ",
+      "skillsHighlight": "Skills"
+    }
+  },
+  "sitemapPage": {
+    "hero": {
+      "titleMain": "Site",
+      "titleHighlight": "map",
+      "breadcrumb": [
+        "Home",
+        "Sitemap"
+      ]
+    },
+    "content": {
+      "badge": "DISCLAIMER",
+      "headingMain": "Important Information ",
+      "headingHighlight": "to Note",
+      "description": "Please read the following information carefully before using our website and services.",
+      "cards": [
+        {
+          "title": "General Information",
+          "description": "The content on this website is for general informational purposes only.",
+          "bullets": [
+            "Information is provided in good faith",
+            "We strive for accuracy and up-to-date content",
+            "No warranties about completeness or reliability"
+          ]
+        },
+        {
+          "title": "No Professional Advice",
+          "description": "Our content does not constitute professional, legal, financial, or business advice.",
+          "bullets": [
+            "Use the information at your own risk",
+            "Consult a qualified professional for specific advice",
+            "We are not liable for decisions made based on our content"
+          ]
+        },
+        {
+          "title": "Results May Vary",
+          "description": "We provide digital marketing services, but results are not guaranteed.",
+          "bullets": [
+            "Outcomes depend on multiple factors",
+            "No guarantee of specific traffic, leads or sales",
+            "Results vary by industry, competition and market conditions"
+          ]
+        },
+        {
+          "title": "External Links",
+          "description": "Our website may contain links to third-party websites for your convenience.",
+          "bullets": [
+            "We do not control external websites",
+            "Not responsible for their content or policies",
+            "Visiting external links is at your own risk"
+          ]
+        },
+        {
+          "title": "Testimonials & Case Studies",
+          "description": "Client testimonials and case studies are real experiences, but individual results may vary.",
+          "bullets": [
+            "Results are based on actual client experiences",
+            "Not a guarantee of similar outcomes",
+            "Each business has unique goals and circumstances"
+          ]
+        },
+        {
+          "title": "Limitation of Liability",
+          "description": "GrowthHive and its team are not liable for any damages arising from the use of this website.",
+          "bullets": [
+            "Includes direct, indirect or consequential damages",
+            "Includes loss of data, business interruption or loss of profits",
+            "Use of this website is at your own risk"
+          ]
+        }
+      ]
+    }
   }
 }
