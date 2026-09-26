@@ -96,9 +96,10 @@ export interface TeamMemberObj {
   image: string;
   gender: string;
   icon: string;
+  slug?: string;
 }
 
-export interface BlogPostObj {
+export interface BlogPostObj { [key: string]: any;
   category: string;
   date: string;
   title: string;
@@ -106,7 +107,7 @@ export interface BlogPostObj {
   image: string;
 }
 
-export interface GrowthHiveData {
+export interface GrowthHiveData { [key: string]: any;
   global: {
     companyName: string;
     logo: ImageObj;
@@ -160,7 +161,7 @@ export interface GrowthHiveData {
     description: string;
     members: TeamMemberObj[];
   };
-  blog: {
+  blog: { [key: string]: any;
     badge: string;
     heading: HeadingObj;
     description: string;

@@ -1,33 +1,26 @@
 import React from "react";
 import Link from "next/link";
-import { ChevronRight, CheckCircle2 } from "lucide-react";
-import data from "@/data/growthHive.json";
+import { CheckCircle2 } from "lucide-react";
+import data from "@/data/dataMapper";
+import PageBanner from "@/components/common/PageBanner";
 
 export default function SitemapPage() {
   const { hero, content } = data.sitemapPage;
 
   return (
     <main className="min-h-screen bg-white">
-      {/* Hero Section */}
-      <section className="bg-[#002b55] text-white pt-32 pb-24 relative overflow-hidden flex flex-col items-center justify-center text-center">
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-[#001a33]/50 pointer-events-none" />
-
-        <div className="relative z-10 flex flex-col items-center">
-          <div className="w-12 h-1 bg-[#3BA9F4] mb-6 rounded-full" />
-          
-          <h1 className="text-4xl md:text-[3.5rem] font-black tracking-tight mb-8">
-            {hero.titleMain}<span className="text-[#3BA9F4]">{hero.titleHighlight}</span>
-          </h1>
-
-          <div className="flex items-center gap-2 text-[15px] font-medium">
-            <Link href="/" className="hover:text-[#3BA9F4] transition-colors">
-              {hero.breadcrumb[0]}
-            </Link>
-            <ChevronRight size={16} strokeWidth={3} className="text-white" />
-            <span className="text-[#3BA9F4]">{hero.breadcrumb[1]}</span>
-          </div>
-        </div>
-      </section>
+      <PageBanner
+        title={
+          <>
+            {hero.titleMain}
+            <span className="text-[#0099ff]">{hero.titleHighlight}</span>
+          </>
+        }
+        breadcrumbs={[
+          { label: hero.breadcrumb[0], href: "/" },
+          { label: hero.breadcrumb[1] },
+        ]}
+      />
 
       {/* Main Content */}
       <section className="pt-20 pb-28 px-4 md:px-8 max-w-[85rem] mx-auto">

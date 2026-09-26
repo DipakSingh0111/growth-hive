@@ -2,7 +2,6 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
-  ChevronRight,
   Calendar,
   User,
   CheckCircle2,
@@ -10,8 +9,8 @@ import {
   Link as LinkIcon,
 } from "lucide-react";
 import { FaFacebookF, FaLinkedinIn, FaXTwitter } from "react-icons/fa6";
-import data from "../../../data/growthHive.json";
-import ScrollToTop from "./ScrollToTop";
+import data from "../../../data/dataMapper";
+import PageBanner from "@/components/common/PageBanner";
 
 // Helper to generate a URL-friendly slug from a title
 const generateSlug = (title: string) => {
@@ -37,24 +36,18 @@ export default async function BlogDetailsPage({
 
   return (
     <main className="min-h-screen bg-white text-[#001730]">
-      <ScrollToTop />
-      {/* Hero Section */}
-      <section className="bg-[#002b55] text-white pt-32 pb-24 relative overflow-hidden flex flex-col items-center justify-center text-center">
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-[#001a33]/50 pointer-events-none" />
-        <div className="relative z-10 flex flex-col items-center px-4">
-          <div className="w-12 h-1 bg-[#3BA9F4] mb-6 rounded-full" />
-          <h1 className="text-4xl md:text-6xl font-black tracking-tight mb-8">
-            Blog <span className="text-[#3BA9F4]">Details</span>
-          </h1>
-          <div className="flex items-center gap-2 text-[15px] font-medium text-white/80 flex-wrap justify-center">
-            <Link href="/" className="hover:text-white transition-colors">Home</Link>
-            <ChevronRight size={16} strokeWidth={2.5} />
-            <Link href="/blog" className="hover:text-white transition-colors">Blog</Link>
-            <ChevronRight size={16} strokeWidth={2.5} />
-            <span className="text-[#3BA9F4] font-semibold">{post.category}</span>
-          </div>
-        </div>
-      </section>
+      <PageBanner
+        title={
+          <>
+            Blog <span className="text-[#0099ff]">Details</span>
+          </>
+        }
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Blog", href: "/blog" },
+          { label: post.category },
+        ]}
+      />
 
       {/* Main Content Area */}
       <section className="max-w-[85rem] mx-auto px-4 md:px-8 py-16">
@@ -107,7 +100,7 @@ export default async function BlogDetailsPage({
   <h3 className="text-[22px] font-bold text-[#000b1e] mb-4">{post.content?.heading2}</h3>
   <p className="mb-4 text-[15px]">{post.content?.paragraph2}</p>
   <ul className="list-none pl-0 mb-8 space-y-3">
-    {post.content?.list?.map((item, i) => (
+    {post.content?.list?.map((item: any, i: any) => (
       <li key={i} className="flex items-start gap-3">
         <CheckCircle2 className="text-[#3BA9F4] flex-shrink-0 mt-0.5" size={20} />
         <span className="text-[#000b1e] font-medium text-[15px]">{item}</span>

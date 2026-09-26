@@ -1,6 +1,6 @@
 import React from "react";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/growthHive.json";
+import data from "@/data/dataMapper";
 import { GrowthHiveData } from "@/types/growthHive";
 import { MapPin, Mail, Phone, Clock, ArrowRight } from "lucide-react";
 

@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import data from "@/data/growthHive.json";
+import data from "@/data/dataMapper";
 import { GrowthHiveData } from "@/types/growthHive";
 import LegalPageLayout from "@/components/common/LegalPageLayout";
 

@@ -5,19 +5,19 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { Lightbulb, ArrowRight } from "lucide-react";
 import { FaUsers, FaChartColumn } from "react-icons/fa6";
-import data from "../../data/growthHive.json";
+import data from "../../data/dataMapper";
 import { GrowthHiveData } from "../../types/growthHive";
 
 const getAboutIcon = (iconName: string) => {
   switch (iconName) {
     case "Lightbulb":
       return (
-        <Lightbulb className="text-[#0066ff]" size={28} strokeWidth={2.5} />
+        <Lightbulb className="text-[#0066ff] size-5 sm:size-6 md:size-7" strokeWidth={2.5} />
       );
     case "FaUsers":
-      return <FaUsers className="text-[#0066ff]" size={26} />;
+      return <FaUsers className="text-[#0066ff] size-5 sm:size-6 md:size-[26px]" />;
     case "FaChartColumn":
-      return <FaChartColumn className="text-[#0066ff]" size={26} />;
+      return <FaChartColumn className="text-[#0066ff] size-5 sm:size-6 md:size-[26px]" />;
     default:
       return null;
   }
@@ -74,21 +74,20 @@ export default function AboutUs() {
   const { aboutUs } = typedData;
 
   return (
-    <section className="bg-white py-14 md:py-16 overflow-hidden">
+    <section className="bg-white py-10 sm:py-12 md:py-16 overflow-hidden">
       <motion.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-50px" }}
-        className="max-w-[85rem] mx-auto px-4 md:px-8 flex flex-col lg:flex-row lg:items-stretch gap-10 lg:gap-14"
+        className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 flex flex-col lg:flex-row lg:items-stretch gap-8 sm:gap-10 lg:gap-14"
       >
-        {/* Left: height matches right content (top + bottom equal) */}
+        {/* Left: masked image */}
         <motion.div
           variants={fadeLeft}
           className="w-full lg:w-[48%] relative self-stretch flex"
         >
-          <div className="relative w-full h-full min-h-[300px] aspect-[4/5] lg:aspect-auto lg:min-h-full">
-            {/* bg.png — fills same height */}
+          <div className="relative w-full mx-auto max-w-md lg:max-w-none h-full min-h-[240px] sm:min-h-[280px] aspect-[4/5] sm:aspect-[3/4] lg:aspect-auto lg:min-h-full">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/masking/mask-bg.png"
@@ -97,7 +96,6 @@ export default function AboutUs() {
               className="absolute inset-0 w-full h-full object-fill pointer-events-none select-none"
             />
 
-            {/* masked photo — stretches top to bottom with right column */}
             <div
               className="relative w-full h-full overflow-hidden"
               style={maskStyle}
@@ -117,37 +115,39 @@ export default function AboutUs() {
           variants={fadeRight}
           className="w-full lg:w-[52%] flex flex-col justify-start"
         >
-          <div className="flex items-center gap-3 mb-4">
-            <span className="text-[#0066ff] font-bold text-sm tracking-[0.15em] uppercase">
+          <div className="flex items-center gap-2.5 sm:gap-3 mb-3 sm:mb-4">
+            <span className="text-[#0066ff] font-bold text-xs sm:text-sm tracking-[0.15em] uppercase">
               {aboutUs.badge}
             </span>
-            <span className="h-px w-14 bg-[#0066ff]" />
+            <span className="h-px w-10 sm:w-14 bg-[#0066ff]" />
           </div>
 
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#001f3f] leading-tight mb-5 whitespace-pre-line">
-            {aboutUs.heading.main}
+          <h2 className="text-[1.65rem] sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#001f3f] leading-tight mb-4 sm:mb-5">
+            <span className="whitespace-normal md:whitespace-pre-line">
+              {aboutUs.heading.main}
+            </span>
             <span className="text-[#0066ff]">{aboutUs.heading.highlight}</span>
           </h2>
 
-          <p className="text-gray-500 text-base md:text-lg mb-8 leading-relaxed max-w-xl">
+          <p className="text-gray-500 text-sm sm:text-base md:text-lg mb-6 sm:mb-8 leading-relaxed max-w-xl">
             {aboutUs.description}
           </p>
 
           <motion.div
             variants={staggerContainer}
-            className="flex flex-col gap-6 mb-8"
+            className="flex flex-col gap-4 sm:gap-5 md:gap-6 mb-6 sm:mb-8"
           >
             {aboutUs.features.map((feature) => (
               <motion.div
                 key={feature.title}
                 variants={fadeUp}
-                className="flex items-start gap-4"
+                className="flex items-start gap-3 sm:gap-4"
               >
-                <div className="w-14 h-14 md:w-16 md:h-16 rounded-full bg-[#e6f0ff] flex items-center justify-center shrink-0">
+                <div className="size-11 sm:size-14 md:size-16 rounded-full bg-[#e6f0ff] flex items-center justify-center shrink-0">
                   {getAboutIcon(feature.icon)}
                 </div>
-                <div className="flex flex-col pt-1">
-                  <h3 className="text-lg md:text-xl font-bold text-[#001f3f] mb-1">
+                <div className="flex flex-col pt-0.5 sm:pt-1 min-w-0">
+                  <h3 className="text-base sm:text-lg md:text-xl font-bold text-[#001f3f] mb-0.5 sm:mb-1">
                     {feature.title}
                   </h3>
                   <p className="text-gray-500 text-sm md:text-base leading-snug">
@@ -158,13 +158,13 @@ export default function AboutUs() {
             ))}
           </motion.div>
 
-          <motion.div variants={fadeUp}>
+          <motion.div variants={fadeUp} className="w-full sm:w-auto">
             <Link
               href={aboutUs.cta.href}
-              className="inline-flex bg-[#0066ff] hover:bg-[#0052cc] text-white px-8 py-3.5 rounded-full items-center gap-3 font-semibold transition-colors text-base"
+              className="inline-flex w-full sm:w-auto justify-center bg-[#0066ff] hover:bg-[#0052cc] text-white px-6 sm:px-8 py-3 sm:py-3.5 rounded-full items-center gap-2.5 sm:gap-3 font-semibold transition-colors text-sm sm:text-base"
             >
               {aboutUs.cta.label}
-              <ArrowRight size={20} />
+              <ArrowRight size={18} className="sm:w-5 sm:h-5" />
             </Link>
           </motion.div>
         </motion.div>

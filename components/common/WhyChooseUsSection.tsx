@@ -3,7 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import data from "../../data/growthHive.json";
+import data from "../../data/dataMapper";
 import { GrowthHiveData } from "../../types/growthHive";
 
 const fadeUp = {

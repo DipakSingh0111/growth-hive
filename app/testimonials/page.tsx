@@ -2,10 +2,10 @@
 
 import React, { useState, useRef, useEffect } from "react";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/growthHive.json";
+import data from "@/data/dataMapper";
 import { GrowthHiveData } from "@/types/growthHive";
 import Image from "next/image";
-import { FaChevronLeft, FaChevronRight, FaStar } from "react-icons/fa";
+import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
 export default function TestimonialsPage() {
   const typedData = data as GrowthHiveData;
@@ -17,7 +17,14 @@ export default function TestimonialsPage() {
   const gridRef = useRef<HTMLDivElement>(null);
   const isInitialRender = useRef(true);
 
-  // Scroll to grid top when page changes
+  // Always land at top when opening this page
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+  }, []);
+
+  // Scroll to grid top when pagination changes
   useEffect(() => {
     if (isInitialRender.current) {
       isInitialRender.current = false;
@@ -95,13 +102,6 @@ export default function TestimonialsPage() {
                   <p className="text-[#5a6b82] group-hover:text-gray-200 text-[15px] leading-[1.8] mb-5 font-medium transition-colors duration-300">
                     {testimonial.quote}
                   </p>
-                  
-                  {/* Stars */}
-                  <div className="flex gap-1 text-[#ffc107] mb-3 text-sm">
-                    {[...Array(testimonial.rating || 5)].map((_, i) => (
-                      <FaStar key={i} />
-                    ))}
-                  </div>
                   
                   {/* Name & Role */}
                   <h4 className="text-[#001730] group-hover:text-white font-extrabold text-[19px] mb-1 transition-colors duration-300">

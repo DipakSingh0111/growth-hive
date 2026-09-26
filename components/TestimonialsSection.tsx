@@ -3,8 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { FaStar } from "react-icons/fa";
-import data from "../data/growthHive.json";
+import data from "../data/dataMapper";
 import { GrowthHiveData } from "../types/growthHive";
 
 const fadeUp = {
@@ -73,12 +72,6 @@ export default function TestimonialsSection() {
                 <p className="text-[#4a5a70] text-[15px] md:text-base leading-relaxed mb-5">
                   {testimonial.quote}
                 </p>
-
-                <div className="flex items-center gap-1 mb-2.5 text-[#ffb800]">
-                  {[...Array(testimonial.rating)].map((_, i) => (
-                    <FaStar key={i} size={15} />
-                  ))}
-                </div>
 
                 <h4 className="text-[#001f3f] font-bold text-lg leading-tight">
                   {testimonial.name}

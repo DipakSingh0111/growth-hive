@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/growthHive.json";
+import data from "@/data/dataMapper";
 import { GrowthHiveData } from "@/types/growthHive";
 import { Plus, Minus } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";

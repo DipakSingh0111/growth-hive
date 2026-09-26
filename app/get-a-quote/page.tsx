@@ -1,7 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/growthHive.json";
+import data from "@/data/dataMapper";
 import { GrowthHiveData } from "@/types/growthHive";
 import { ArrowRight } from "lucide-react";
 

@@ -3,7 +3,7 @@ import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
-import data from '../data/growthHive.json';
+import data from "../data/dataMapper";
 import { GrowthHiveData } from '../types/growthHive';
 
 const fadeUp = {
@@ -26,7 +26,7 @@ export default function CaseStudies() {
   const { caseStudies } = typedData;
 
   return (
-    <section className="bg-[#f8f9fa] py-12">
+    <section className="bg-[#f8f9fa] pt-10 sm:pt-12 pb-6 sm:pb-8">
       <motion.div 
         variants={staggerContainer}
         initial="hidden"
@@ -36,7 +36,7 @@ export default function CaseStudies() {
       >
         
         {/* Header */}
-        <motion.div variants={fadeUp} className="flex flex-col items-center text-center mb-12">
+        <motion.div variants={fadeUp} className="flex flex-col items-center text-center mb-8 sm:mb-10">
           <div className="flex items-center gap-4 mb-5">
             <div className="h-px w-12 md:w-24 bg-gradient-to-r from-transparent to-[#0099ff]"></div>
             <span className="text-[#0099ff] font-bold text-sm tracking-[0.15em] uppercase">{caseStudies.badge}</span>
@@ -51,7 +51,7 @@ export default function CaseStudies() {
         </motion.div>
 
         {/* Case Studies Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-6 sm:mb-8">
           {caseStudies.list.slice(0, 4).map((item, index) => (
             <motion.div variants={fadeUp} key={index} className="bg-white rounded-[1.25rem] shadow-sm border border-gray-100 overflow-hidden flex flex-col group cursor-pointer hover:shadow-xl transition-all duration-300 pb-2">
               <Link href={`/case-studies/${item.slug}`} className="flex flex-col h-full">
@@ -92,7 +92,7 @@ export default function CaseStudies() {
 
         {/* CTA Button */}
         {caseStudies.cta && (
-          <motion.div variants={fadeUp} className="flex justify-center mt-6">
+          <motion.div variants={fadeUp} className="flex justify-center">
             <button className="bg-[#0066ff] hover:bg-[#0052cc] text-white px-8 py-3.5 rounded-full flex items-center gap-3 font-semibold transition-colors text-base shadow-lg shadow-[#0066ff]/20">
               {caseStudies.cta.label}
               <ArrowRight size={20} />
