@@ -3,8 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import data from "../data/dataMapper";
-import { GrowthHiveData } from "../types/growthHive";
+import { site, type MissionVisionData, type SectionProps } from "@/data";
 
 const textContainer = {
   hidden: { opacity: 0 },
@@ -27,15 +26,19 @@ const imageVariant = {
   visible: { opacity: 1, scale: 1, transition: { duration: 0.7, ease: "easeOut" as any } }
 };
 
-export default function MissionVisionSection() {
-  const typedData = data as GrowthHiveData;
-  const mv = typedData.missionAndVision;
+export default function MissionVisionSection({
+  data,
+  className,
+}: SectionProps<MissionVisionData> = {}) {
+  const mv = data ?? site.missionAndVision;
 
   if (!mv) return null;
 
   return (
-    <section className="bg-white py-16 md:py-24 overflow-hidden">
-      <div className="max-w-[85rem] mx-auto px-4 md:px-8 flex flex-col gap-24">
+    <section
+      className={`bg-white pt-16 md:pt-24 pb-12 md:pb-14 overflow-hidden ${className ?? ""}`.trim()}
+    >
+      <div className="max-w-[85rem] mx-auto px-4 md:px-8 flex flex-col gap-16 md:gap-20 lg:gap-12">
         
         {/* Vision Section (Image Left, Text Right) */}
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
@@ -53,7 +56,7 @@ export default function MissionVisionSection() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: 0.2 }}
-                className="absolute -inset-4 md:-inset-6 bg-gradient-to-br from-[#8470ff] to-[#00bfff] rounded-3xl -z-10 -translate-x-4 translate-y-4 md:-translate-x-6 md:translate-y-6" 
+                className="absolute top-[12%] bottom-[-6%] left-[-5%] right-[18%] bg-gradient-to-tr from-[#22c3ff] via-[#5f9bff] to-[#8470ff] rounded-2xl sm:rounded-3xl -z-10" 
               />
               <div className="relative z-10 rounded-2xl overflow-hidden shadow-xl aspect-[16/9]">
                 <Image
@@ -131,7 +134,7 @@ export default function MissionVisionSection() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: 0.2 }}
-                className="absolute -inset-4 md:-inset-6 bg-gradient-to-br from-[#8470ff] to-[#00bfff] rounded-3xl -z-10 translate-x-4 translate-y-4 md:translate-x-6 md:translate-y-6" 
+                className="absolute top-[12%] bottom-[-6%] right-[-5%] left-[18%] bg-gradient-to-tl from-[#22c3ff] via-[#5f9bff] to-[#8470ff] rounded-2xl sm:rounded-3xl -z-10" 
               />
               <div className="relative z-10 rounded-2xl overflow-hidden shadow-xl aspect-[16/9]">
                 <Image

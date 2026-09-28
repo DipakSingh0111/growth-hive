@@ -2,20 +2,24 @@
 
 import React, { useEffect } from "react";
 import PageBanner from "@/components/common/PageBanner";
-import Link from "next/link";
 import { motion } from "framer-motion";
+import type { LegalPagesData } from "@/data";
+
+type LegalPageContent = LegalPagesData[keyof LegalPagesData];
 
 interface LegalPageLayoutProps {
   pageId: string;
-  data: {
-    heading: { main: string; highlight?: string };
-    description: string;
-    policies: { title: string; content: string }[];
-  };
+  data: LegalPageContent;
   breadcrumbLabel: string;
+  className?: string;
 }
 
-export default function LegalPageLayout({ pageId, data, breadcrumbLabel }: LegalPageLayoutProps) {
+export default function LegalPageLayout({
+  pageId,
+  data,
+  breadcrumbLabel,
+  className,
+}: LegalPageLayoutProps) {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pageId]);
@@ -58,26 +62,19 @@ export default function LegalPageLayout({ pageId, data, breadcrumbLabel }: Legal
         ]}
       />
 
-      <section className="py-12 md:py-16 bg-white overflow-hidden">
+      <section
+        className={`py-12 md:py-16 bg-white overflow-hidden ${className ?? ""}`.trim()}
+      >
         <motion.div 
-          className="max-w-[1000px] mx-auto px-4 md:px-8"
+          className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 [&>*]:max-w-[1000px]"
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-50px" }}
         >
-          {/* Top Breadcrumb Text */}
-          <motion.div variants={itemVariants} className="text-[#5a6b82] text-sm mb-4 font-medium">
-            <Link href="/" className="hover:text-[#0066ff] transition-colors">
-              Home
-            </Link>
-            <span className="mx-2">&gt;</span>
-            <span className="text-[#001730]">{breadcrumbLabel}</span>
-          </motion.div>
-
           {/* Main Heading & Intro */}
           <motion.div variants={itemVariants} className="mb-10">
-            <h1 className="text-3xl md:text-[40px] font-extrabold text-[#001730] mb-4 tracking-tight">
+            <h1 className="text-3xl md:text-4xl lg:text-[40px] font-extrabold text-[#001730] mb-4 tracking-tight">
               {data.heading.main}{" "}
               {data.heading.highlight && (
                 <span className="text-[#0066ff]">

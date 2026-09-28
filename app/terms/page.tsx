@@ -1,21 +1,17 @@
 "use client";
 
 import React from "react";
-import data from "@/data/dataMapper";
-import { GrowthHiveData } from "@/types/growthHive";
+import { site } from "@/data";
 import LegalPageLayout from "@/components/common/LegalPageLayout";
 
 export default function TermsConditionsPage() {
-  const typedData = data as GrowthHiveData;
-  const pageData = typedData.legalPages?.["terms"];
-
-  if (!pageData) return null;
+  const pageData = site.legalPages["terms"];
 
   return (
-    <LegalPageLayout 
-      pageId="terms" 
-      data={pageData} 
-      breadcrumbLabel="Terms & Conditions" 
+    <LegalPageLayout
+      pageId="terms"
+      data={pageData}
+      breadcrumbLabel="Terms & Conditions"
     />
   );
 }

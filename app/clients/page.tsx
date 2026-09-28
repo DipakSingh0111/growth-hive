@@ -2,14 +2,12 @@
 
 import React, { useState, useRef, useEffect } from "react";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/dataMapper";
-import { GrowthHiveData } from "@/types/growthHive";
+import { site } from "@/data";
 import Image from "next/image";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
 export default function ClientsPage() {
-  const typedData = data as GrowthHiveData;
-  const clients = typedData.clients;
+  const clients = site.clients;
 
   const [currentPage, setCurrentPage] = useState(0);
   const itemsPerPage = 10;
@@ -75,8 +73,8 @@ export default function ClientsPage() {
         ]}
       />
 
-      <section className="py-10 sm:py-14 md:py-24 bg-white">
-        <div className="max-w-[1200px] mx-auto px-4 sm:px-6 md:px-8">
+      <section className="pt-8 sm:pt-10 md:pt-14 pb-10 sm:pb-14 md:pb-24 bg-white">
+        <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
           {/* Top Section */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-16 items-center mb-10 sm:mb-14 md:mb-20">
             {/* Left Image */}

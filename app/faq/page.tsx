@@ -2,14 +2,12 @@
 
 import React, { useState } from "react";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/dataMapper";
-import { GrowthHiveData } from "@/types/growthHive";
+import { site } from "@/data";
 import { Plus, Minus } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 export default function FAQPage() {
-  const typedData = data as GrowthHiveData;
-  const { faq } = typedData;
+  const { faq } = site;
 
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
@@ -46,7 +44,7 @@ export default function FAQPage() {
               <div className="h-px w-12 md:w-16 bg-gradient-to-l from-transparent to-[#0099ff]"></div>
             </div>
 
-            <h2 className="text-3xl md:text-5xl font-extrabold text-[#001730] leading-[1.2] tracking-tight mb-6">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#001730] leading-[1.2] tracking-tight mb-6">
               {faq.heading.main} <span className="text-[#0066ff]">{faq.heading.highlight}</span>
             </h2>
             

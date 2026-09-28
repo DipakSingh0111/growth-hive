@@ -33,7 +33,7 @@ export default function NotFound() {
             />
           </div>
 
-          <h1 className="text-4xl md:text-6xl font-extrabold text-[#001730] mb-5 tracking-tight">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#001730] mb-5 tracking-tight">
             Page Not <span className="text-[#0066ff]">Found!</span>
           </h1>
           

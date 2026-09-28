@@ -6,8 +6,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { useSearchParams } from "next/navigation";
-import data from "../data/dataMapper";
-import { GrowthHiveData } from "../types/growthHive";
+import { site, type BlogData, type SectionProps } from "@/data";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -43,13 +42,10 @@ const generateSlug = (title: string) => {
     .replace(/(^-|-$)+/g, "");
 };
 
-interface BlogProps {
-  limit?: number;
-}
+type BlogProps = SectionProps<BlogData> & { limit?: number };
 
-function BlogContent({ limit }: BlogProps) {
-  const typedData = data as GrowthHiveData;
-  const { blog } = typedData;
+function BlogContent({ data, className, limit }: BlogProps) {
+  const blog = data ?? site.blog;
 
   const searchParams = useSearchParams();
   const categoryParam = searchParams.get("category");
@@ -64,7 +60,9 @@ function BlogContent({ limit }: BlogProps) {
   const postsToShow = limit ? filteredPosts.slice(0, limit) : filteredPosts;
 
   return (
-    <section className="bg-white py-10 sm:py-14 md:py-20">
+    <section
+      className={`bg-white py-10 sm:py-14 md:py-20 ${className ?? ""}`.trim()}
+    >
       <motion.div
         variants={staggerContainer}
         initial="hidden"

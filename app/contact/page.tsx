@@ -1,13 +1,11 @@
 import React from "react";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/dataMapper";
-import { GrowthHiveData } from "@/types/growthHive";
+import { site } from "@/data";
 import { MapPin, Mail, Phone, Clock, ArrowRight } from "lucide-react";
 
 export default function ContactPage() {
-  const typedData = data as GrowthHiveData;
-  const { contact } = typedData.global;
-  const { hours } = typedData.topbar;
+  const { contact } = site.global;
+  const { hours } = site.topbar;
 
   return (
     <>
@@ -37,7 +35,7 @@ export default function ContactPage() {
                 <div className="h-px w-12 md:w-16 bg-gradient-to-l from-transparent to-[#0099ff]"></div>
               </div>
 
-              <h2 className="text-3xl md:text-5xl font-extrabold text-[#001730] leading-[1.2] tracking-tight mb-6">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#001730] leading-[1.2] tracking-tight mb-6">
                 Get in Touch <span className="text-[#0099ff]">With Us</span>
               </h2>
               
@@ -161,9 +159,9 @@ export default function ContactPage() {
           </div>
 
           {/* Map Section */}
-          <div className="mt-12 md:mt-16 w-full h-[400px] rounded-3xl overflow-hidden shadow-lg border border-gray-100 relative">
+          <div className="mt-12 md:mt-16 w-full h-[260px] sm:h-[320px] md:h-[360px] lg:h-[400px] rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-gray-100 relative">
             <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d112061.09262729584!2d77.1587379!3d28.6331308!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x37205b715389640!2sDelhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+              src="https://www.google.com/maps?q=New+York,+NY+10001,+USA&z=12&output=embed" 
               width="100%" 
               height="100%" 
               style={{ border: 0 }} 

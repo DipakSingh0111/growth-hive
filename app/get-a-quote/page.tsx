@@ -1,13 +1,11 @@
 import React from "react";
 import Image from "next/image";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/dataMapper";
-import { GrowthHiveData } from "@/types/growthHive";
+import { site } from "@/data";
 import { ArrowRight } from "lucide-react";
 
 export default function GetAQuotePage() {
-  const typedData = data as GrowthHiveData;
-  const services = typedData.services.list;
+  const services = site.services.list;
 
   return (
     <>
@@ -38,7 +36,7 @@ export default function GetAQuotePage() {
                 <div className="h-px w-12 md:w-16 bg-gradient-to-l from-transparent to-[#0099ff]"></div>
               </div>
 
-              <h2 className="text-4xl md:text-5xl font-extrabold text-[#001730] leading-[1.2] tracking-tight mb-6">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#001730] leading-[1.2] tracking-tight mb-6">
                 Let&apos;s Build <br />
                 <span className="text-[#0066ff]">Something Great</span>
               </h2>
@@ -89,9 +87,9 @@ export default function GetAQuotePage() {
               </div>
 
               {/* Image Section */}
-              <div className="w-full max-w-[500px] mt-auto relative -ml-4">
+              <div className="w-full max-w-[440px] lg:max-w-[500px] mt-auto relative mx-auto lg:mx-0 lg:-ml-4">
                 {/* Faded blue background blob */}
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-[#dbeafe] rounded-full blur-3xl opacity-80 -z-10"></div>
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full lg:w-[120%] lg:h-[120%] bg-[#dbeafe] rounded-full blur-3xl opacity-80 -z-10"></div>
                 
                 <Image 
                   src="/images/get_tauch.png" 

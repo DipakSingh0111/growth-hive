@@ -54,34 +54,34 @@
                 "alt": "GrowthHive Logo"
               },
               "contact": {
-                "address": "123 Business Street, New Delhi, India",
-                "phone": "+91 98765 43210",
-                "email": "info@growthhive.com"
+                "address": "123 Business Street, New York, NY 10001, USA",
+                "phone": "+91 0000000000",
+                "email": "info@xyz.com"
               },
               "socials": [
                 {
                   "name": "LinkedIn",
-                  "url": "#",
+                  "url": "https://www.linkedin.com/",
                   "icon": "FaLinkedinIn"
                 },
                 {
                   "name": "Instagram",
-                  "url": "#",
+                  "url": "https://www.instagram.com/",
                   "icon": "FaInstagram"
                 },
                 {
                   "name": "X",
-                  "url": "#",
+                  "url": "https://x.com/",
                   "icon": "FaXTwitter"
                 },
                 {
                   "name": "Facebook",
-                  "url": "#",
+                  "url": "https://www.facebook.com/",
                   "icon": "FaFacebookF"
                 },
                 {
                   "name": "YouTube",
-                  "url": "#",
+                  "url": "https://www.youtube.com/",
                   "icon": "FaYoutube"
                 }
               ]
@@ -226,7 +226,7 @@
               },
               "description": "At GrowthHive, we're a close-knit team of strategists, creatives and digital experts who are passionate about helping businesses grow. We combine fresh ideas, practical strategies and a result-driven approach to create digital experiences that make a real impact.",
               "image": {
-                "src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtXexi9ghrTrXBqNA7bIBbpDg_S4vAg-CVDJC-OWNWl1_QeLkdSNRVcgfj&s=10",
+                "src": "/images/image_03.jpg",
                 "alt": "Our Team"
               },
               "features": [
@@ -248,7 +248,7 @@
               ],
               "cta": {
                 "label": "Know More About Us",
-                "href": "/why-choose-us"
+                "href": "/about"
               }
             }
           }
@@ -311,7 +311,7 @@
                   "slug": "social-media-marketing",
                   "title": "Social Media ",
                   "highlight": "Marketing",
-                  "mainImage": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80",
+                  "mainImage": "/images/image_04.jpg",
                   "description": "Social media is more than just posting — it's about creating meaningful connections, building brand awareness, and driving real business results. At GrowthHive, we develop customized social media strategies that help your brand stand out, engage the right audience, and turn followers into loyal customers. From content creation to campaign management, we handle everything to grow your online presence. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
                   "whatWeDo": {
                     "description": "We offer complete social media marketing solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
@@ -319,12 +319,12 @@
                       {
                         "title": "Content Creation",
                         "description": "We create engaging and high-quality content tailored to your brand and audience, including posts, reels, and visuals that get noticed.",
-                        "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+                        "image": "/images/image_05.jpg"
                       },
                       {
                         "title": "Audience Engagement",
                         "description": "We help you connect with your target audience, build a loyal community, and increase brand awareness through consistent engagement.",
-                        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+                        "image": "/images/image_06.jpg"
                       }
                     ]
                   },
@@ -344,7 +344,7 @@
                   "slug": "ppc-advertising",
                   "title": "PPC ",
                   "highlight": "Advertising",
-                  "mainImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+                  "mainImage": "/images/image_07.jpg",
                   "description": "We create data-driven PPC campaigns that deliver instant visibility, targeted traffic and higher conversions for your business. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
                   "whatWeDo": {
                     "description": "We offer complete solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
@@ -352,12 +352,12 @@
                       {
                         "title": "Strategy & Planning",
                         "description": "We create engaging and high-quality content tailored to your brand.",
-                        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+                        "image": "/images/image_06.jpg"
                       },
                       {
                         "title": "Execution",
                         "description": "We help you connect with your target audience and build a loyal community.",
-                        "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+                        "image": "/images/image_05.jpg"
                       }
                     ]
                   },
@@ -374,7 +374,7 @@
                   "slug": "seo-optimization",
                   "title": "SEO ",
                   "highlight": "Optimization",
-                  "mainImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+                  "mainImage": "/images/image_07.jpg",
                   "description": "We help your website rank higher on search engines with proven SEO strategies that drive organic traffic and long-term growth. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
                   "whatWeDo": {
                     "description": "We offer complete solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
@@ -382,12 +382,12 @@
                       {
                         "title": "Strategy & Planning",
                         "description": "We create engaging and high-quality content tailored to your brand.",
-                        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+                        "image": "/images/image_06.jpg"
                       },
                       {
                         "title": "Execution",
                         "description": "We help you connect with your target audience and build a loyal community.",
-                        "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+                        "image": "/images/image_05.jpg"
                       }
                     ]
                   },
@@ -404,7 +404,7 @@
                   "slug": "web-development",
                   "title": "Web ",
                   "highlight": "Development",
-                  "mainImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+                  "mainImage": "/images/image_07.jpg",
                   "description": "We build custom, high-performance websites that are fast, responsive and designed to convert visitors into customers. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
                   "whatWeDo": {
                     "description": "We offer complete solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
@@ -412,12 +412,12 @@
                       {
                         "title": "Strategy & Planning",
                         "description": "We create engaging and high-quality content tailored to your brand.",
-                        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+                        "image": "/images/image_06.jpg"
                       },
                       {
                         "title": "Execution",
                         "description": "We help you connect with your target audience and build a loyal community.",
-                        "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+                        "image": "/images/image_05.jpg"
                       }
                     ]
                   },
@@ -434,7 +434,7 @@
                   "slug": "email-marketing",
                   "title": "Email ",
                   "highlight": "Marketing",
-                  "mainImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+                  "mainImage": "/images/image_07.jpg",
                   "description": "We design targeted email marketing campaigns that nurture leads, build customer relationships and drive repeat business. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
                   "whatWeDo": {
                     "description": "We offer complete solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
@@ -442,12 +442,12 @@
                       {
                         "title": "Strategy & Planning",
                         "description": "We create engaging and high-quality content tailored to your brand.",
-                        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+                        "image": "/images/image_06.jpg"
                       },
                       {
                         "title": "Execution",
                         "description": "We help you connect with your target audience and build a loyal community.",
-                        "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+                        "image": "/images/image_05.jpg"
                       }
                     ]
                   },
@@ -464,7 +464,7 @@
                   "slug": "analytics-reporting",
                   "title": "Analytics ",
                   "highlight": "& Reporting",
-                  "mainImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80",
+                  "mainImage": "/images/image_07.jpg",
                   "description": "We provide detailed analytics and performance reports to track progress, measure results and make data-driven decisions for continuous growth. Our dedicated team of experts leverages data-driven insights and industry best practices to ensure that your business not only meets its goals but exceeds them. We focus on scalable strategies that adapt to your unique market dynamics, driving sustainable growth and maximizing your return on investment. Whether you are looking to increase brand awareness, generate high-quality leads, or improve customer retention, our tailored approach provides the perfect roadmap to digital success.",
                   "whatWeDo": {
                     "description": "We offer complete solutions tailored to your business goals. We dive deep into understanding your audience and business objectives to craft campaigns that resonate and deliver measurable impact across all touchpoints.",
@@ -472,12 +472,12 @@
                       {
                         "title": "Strategy & Planning",
                         "description": "We create engaging and high-quality content tailored to your brand.",
-                        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+                        "image": "/images/image_06.jpg"
                       },
                       {
                         "title": "Execution",
                         "description": "We help you connect with your target audience and build a loyal community.",
-                        "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=500&q=80"
+                        "image": "/images/image_05.jpg"
                       }
                     ]
                   },
@@ -529,35 +529,35 @@
                   "category": "Healthcare",
                   "title": "More Patient Inquiries",
                   "description": "How we helped a healthcare provider increase patient inquiries by 150% through local SEO and content marketing.",
-                  "image": "/images/why-choose.jpg",
+                  "image": "/images/image_04.jpg",
                   "slug": "more-patient-inquiries"
                 },
                 {
                   "category": "Travel & Hospitality",
                   "title": "Increased Bookings",
                   "description": "How we helped a travel brand boost direct bookings by 200% with engaging social media campaigns.",
-                  "image": "/images/why-choose-us.png",
+                  "image": "/images/image_08.jpg",
                   "slug": "increased-bookings"
                 },
                 {
                   "category": "Fitness & Wellness",
                   "title": "Stronger Brand Presence",
                   "description": "How we helped a fitness brand grow its community by 300% through creative content and ads.",
-                  "image": "/images/get_tauch.png",
+                  "image": "/images/image_07.jpg",
                   "slug": "stronger-brand-presence"
                 },
                 {
                   "category": "Food & Beverage",
                   "title": "More Footfall & Orders",
                   "description": "How we helped a restaurant brand increase in-store visits and online orders by 170% with targeted campaigns.",
-                  "image": "/images/Hero-banner.png",
+                  "image": "/images/image_06.jpg",
                   "slug": "more-footfall-orders"
                 },
                 {
                   "category": "B2B Services",
                   "title": "Quality Leads Growth",
                   "description": "How we helped a B2B company generate 4x more qualified leads through LinkedIn marketing and content.",
-                  "image": "/images/Original.jpg",
+                  "image": "/images/image_05.jpg",
                   "slug": "quality-leads-growth"
                 }
               ],
@@ -570,9 +570,9 @@
                   "industry": "Fashion & Lifestyle",
                   "duration": "6 Months",
                   "description": "See how we helped StyleWave, a fashion brand, increase their online sales, improve website traffic, and build a stronger brand presence through a data-driven digital marketing strategy.",
-                  "mainImage": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&q=80",
+                  "mainImage": "/images/image_01.jpg",
                   "overview": {
-                    "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+                    "image": "/images/image_02.jpg",
                     "description": "StyleWave is a fast-growing fashion brand offering trendy and affordable clothing for modern women. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
                   },
                   "challenge": {
@@ -618,7 +618,7 @@
                   },
                   "takeaway": {
                     "description": "With the right strategy and consistent execution, StyleWave was able to transform its online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results for eCommerce brands.",
-                    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+                    "image": "/images/image_03.jpg"
                   }
                 },
                 {
@@ -629,9 +629,9 @@
                   "industry": "E-Commerce",
                   "duration": "6 Months",
                   "description": "How we improved an eCommerce brand's conversion rate by 3x with data-driven strategies.",
-                  "mainImage": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+                  "mainImage": "/images/image_04.jpg",
                   "overview": {
-                    "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+                    "image": "/images/image_02.jpg",
                     "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
                   },
                   "challenge": {
@@ -677,7 +677,7 @@
                   },
                   "takeaway": {
                     "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
-                    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+                    "image": "/images/image_03.jpg"
                   }
                 },
                 {
@@ -688,9 +688,9 @@
                   "industry": "Beauty & Personal Care",
                   "duration": "6 Months",
                   "description": "How we helped a skincare brand grow online revenue by 250% with strategic social media marketing.",
-                  "mainImage": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&q=80",
+                  "mainImage": "/images/image_08.jpg",
                   "overview": {
-                    "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+                    "image": "/images/image_02.jpg",
                     "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
                   },
                   "challenge": {
@@ -736,7 +736,7 @@
                   },
                   "takeaway": {
                     "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
-                    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+                    "image": "/images/image_03.jpg"
                   }
                 },
                 {
@@ -747,9 +747,9 @@
                   "industry": "Healthcare",
                   "duration": "6 Months",
                   "description": "How we helped a healthcare provider increase patient inquiries by 150% through local SEO and content marketing.",
-                  "mainImage": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&q=80",
+                  "mainImage": "/images/image_02.jpg",
                   "overview": {
-                    "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+                    "image": "/images/image_02.jpg",
                     "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
                   },
                   "challenge": {
@@ -795,7 +795,7 @@
                   },
                   "takeaway": {
                     "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
-                    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+                    "image": "/images/image_03.jpg"
                   }
                 },
                 {
@@ -806,9 +806,9 @@
                   "industry": "Travel & Hospitality",
                   "duration": "6 Months",
                   "description": "How we helped a travel brand boost direct bookings by 200% with engaging social media campaigns.",
-                  "mainImage": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80",
+                  "mainImage": "/images/image_01.jpg",
                   "overview": {
-                    "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+                    "image": "/images/image_02.jpg",
                     "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
                   },
                   "challenge": {
@@ -854,7 +854,7 @@
                   },
                   "takeaway": {
                     "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
-                    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+                    "image": "/images/image_03.jpg"
                   }
                 },
                 {
@@ -865,9 +865,9 @@
                   "industry": "Fitness & Wellness",
                   "duration": "6 Months",
                   "description": "How we helped a fitness brand grow its community by 300% through creative content and ads.",
-                  "mainImage": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80",
+                  "mainImage": "/images/image_02.jpg",
                   "overview": {
-                    "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+                    "image": "/images/image_02.jpg",
                     "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
                   },
                   "challenge": {
@@ -913,7 +913,7 @@
                   },
                   "takeaway": {
                     "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
-                    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+                    "image": "/images/image_03.jpg"
                   }
                 },
                 {
@@ -924,9 +924,9 @@
                   "industry": "Food & Beverage",
                   "duration": "6 Months",
                   "description": "How we helped a restaurant brand increase in-store visits and online orders by 170% with targeted campaigns.",
-                  "mainImage": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80",
+                  "mainImage": "/images/image_03.jpg",
                   "overview": {
-                    "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+                    "image": "/images/image_02.jpg",
                     "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
                   },
                   "challenge": {
@@ -972,7 +972,7 @@
                   },
                   "takeaway": {
                     "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
-                    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+                    "image": "/images/image_03.jpg"
                   }
                 },
                 {
@@ -983,9 +983,9 @@
                   "industry": "B2B Services",
                   "duration": "6 Months",
                   "description": "How we helped a B2B company generate 4x more qualified leads through LinkedIn marketing and content.",
-                  "mainImage": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80",
+                  "mainImage": "/images/image_04.jpg",
                   "overview": {
-                    "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+                    "image": "/images/image_02.jpg",
                     "description": "Acme Corp is a fast-growing brand. They wanted to increase their online sales, reach a wider audience, and build a stronger digital presence. Our goal was to create a results-driven strategy that drives traffic, engagement, and conversions across multiple digital channels."
                   },
                   "challenge": {
@@ -1031,7 +1031,7 @@
                   },
                   "takeaway": {
                     "description": "With the right strategy and consistent execution, they were able to transform their online presence and achieve exceptional growth. This case shows how a well-planned digital marketing approach can deliver real and measurable results.",
-                    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"
+                    "image": "/images/image_03.jpg"
                   }
                 }
               ]
@@ -1052,7 +1052,7 @@
                   "name": "Aarohi Sharma",
                   "role": "Strategy Lead",
                   "desc": "Turns ideas into clear strategies that drive measurable results.",
-                  "image": "/images/image_01.jpg",
+                  "image": "/images/team_07.jpg",
                   "gender": "Her",
                   "icon": "Lightbulb",
                   "slug": "aarohi-sharma"
@@ -1061,7 +1061,7 @@
                   "name": "Rohan Mehta",
                   "role": "Tech & Development",
                   "desc": "Builds digital experiences that are fast, scalable and future-ready.",
-                  "image": "/images/image_02.jpg",
+                  "image": "/images/team_01.jpg",
                   "gender": "Him",
                   "icon": "Code",
                   "slug": "rohan-mehta"
@@ -1070,7 +1070,7 @@
                   "name": "Meera Kapoor",
                   "role": "Creative Lead",
                   "desc": "Brings brands to life through creative design and storytelling.",
-                  "image": "/images/image_03.jpg",
+                  "image": "/images/team_05.jpg",
                   "gender": "Her",
                   "icon": "Pencil",
                   "slug": "meera-kapoor"
@@ -1079,7 +1079,7 @@
                   "name": "Karan Verma",
                   "role": "Growth Specialist",
                   "desc": "Focuses on data-driven marketing to help brands grow and scale.",
-                  "image": "/images/image_04.jpg",
+                  "image": "/images/team_04.jpg",
                   "gender": "Him",
                   "icon": "BarChart",
                   "slug": "karan-verma"
@@ -1123,7 +1123,7 @@
                   "author": {
                     "name": "Priya Sharma",
                     "role": "Digital Marketing Specialist",
-                    "image": "https://i.pravatar.cc/150?u=priya",
+                    "image": "/images/image_01.jpg",
                     "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
                   },
                   "comments": [
@@ -1131,13 +1131,13 @@
                       "name": "Rahul Mehta",
                       "date": "OCT 22, 2024",
                       "text": "Very helpful insights! Looking forward to more such blogs about marketing.",
-                      "image": "https://i.pravatar.cc/150?u=rahul0"
+                      "image": "/images/image_12.jpg"
                     },
                     {
                       "name": "Anita Desai",
                       "date": "OCT 23, 2024",
                       "text": "Great read! I've been trying to implement these strategies in my own business.",
-                      "image": "https://i.pravatar.cc/150?u=anita0"
+                      "image": "/images/image_02.jpg"
                     }
                   ]
                 },
@@ -1166,7 +1166,7 @@
                   "author": {
                     "name": "Priya Sharma",
                     "role": "Digital Marketing Specialist",
-                    "image": "https://i.pravatar.cc/150?u=priya",
+                    "image": "/images/image_01.jpg",
                     "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
                   },
                   "comments": [
@@ -1174,13 +1174,13 @@
                       "name": "Rahul Mehta",
                       "date": "OCT 22, 2024",
                       "text": "Very helpful insights! Looking forward to more such blogs about business.",
-                      "image": "https://i.pravatar.cc/150?u=rahul1"
+                      "image": "/images/image_03.jpg"
                     },
                     {
                       "name": "Anita Desai",
                       "date": "OCT 23, 2024",
                       "text": "Great read! I've been trying to implement these strategies in my own business.",
-                      "image": "https://i.pravatar.cc/150?u=anita1"
+                      "image": "/images/image_04.jpg"
                     }
                   ]
                 },
@@ -1209,7 +1209,7 @@
                   "author": {
                     "name": "Priya Sharma",
                     "role": "Digital Marketing Specialist",
-                    "image": "https://i.pravatar.cc/150?u=priya",
+                    "image": "/images/image_01.jpg",
                     "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
                   },
                   "comments": [
@@ -1217,13 +1217,13 @@
                       "name": "Rahul Mehta",
                       "date": "OCT 22, 2024",
                       "text": "Very helpful insights! Looking forward to more such blogs about design.",
-                      "image": "https://i.pravatar.cc/150?u=rahul2"
+                      "image": "/images/image_05.jpg"
                     },
                     {
                       "name": "Anita Desai",
                       "date": "OCT 23, 2024",
                       "text": "Great read! I've been trying to implement these strategies in my own business.",
-                      "image": "https://i.pravatar.cc/150?u=anita2"
+                      "image": "/images/image_12.jpg"
                     }
                   ]
                 },
@@ -1252,7 +1252,7 @@
                   "author": {
                     "name": "Priya Sharma",
                     "role": "Digital Marketing Specialist",
-                    "image": "https://i.pravatar.cc/150?u=priya",
+                    "image": "/images/image_01.jpg",
                     "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
                   },
                   "comments": [
@@ -1260,13 +1260,13 @@
                       "name": "Rahul Mehta",
                       "date": "OCT 22, 2024",
                       "text": "Very helpful insights! Looking forward to more such blogs about seo.",
-                      "image": "https://i.pravatar.cc/150?u=rahul3"
+                      "image": "/images/image_02.jpg"
                     },
                     {
                       "name": "Anita Desai",
                       "date": "OCT 23, 2024",
                       "text": "Great read! I've been trying to implement these strategies in my own business.",
-                      "image": "https://i.pravatar.cc/150?u=anita3"
+                      "image": "/images/image_03.jpg"
                     }
                   ]
                 },
@@ -1295,7 +1295,7 @@
                   "author": {
                     "name": "Priya Sharma",
                     "role": "Digital Marketing Specialist",
-                    "image": "https://i.pravatar.cc/150?u=priya",
+                    "image": "/images/image_01.jpg",
                     "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
                   },
                   "comments": [
@@ -1303,13 +1303,13 @@
                       "name": "Rahul Mehta",
                       "date": "OCT 22, 2024",
                       "text": "Very helpful insights! Looking forward to more such blogs about social media.",
-                      "image": "https://i.pravatar.cc/150?u=rahul4"
+                      "image": "/images/image_04.jpg"
                     },
                     {
                       "name": "Anita Desai",
                       "date": "OCT 23, 2024",
                       "text": "Great read! I've been trying to implement these strategies in my own business.",
-                      "image": "https://i.pravatar.cc/150?u=anita4"
+                      "image": "/images/image_05.jpg"
                     }
                   ]
                 },
@@ -1338,7 +1338,7 @@
                   "author": {
                     "name": "Priya Sharma",
                     "role": "Digital Marketing Specialist",
-                    "image": "https://i.pravatar.cc/150?u=priya",
+                    "image": "/images/image_01.jpg",
                     "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
                   },
                   "comments": [
@@ -1346,13 +1346,13 @@
                       "name": "Rahul Mehta",
                       "date": "OCT 22, 2024",
                       "text": "Very helpful insights! Looking forward to more such blogs about strategy.",
-                      "image": "https://i.pravatar.cc/150?u=rahul5"
+                      "image": "/images/image_12.jpg"
                     },
                     {
                       "name": "Anita Desai",
                       "date": "OCT 23, 2024",
                       "text": "Great read! I've been trying to implement these strategies in my own business.",
-                      "image": "https://i.pravatar.cc/150?u=anita5"
+                      "image": "/images/image_02.jpg"
                     }
                   ]
                 },
@@ -1381,7 +1381,7 @@
                   "author": {
                     "name": "Priya Sharma",
                     "role": "Digital Marketing Specialist",
-                    "image": "https://i.pravatar.cc/150?u=priya",
+                    "image": "/images/image_01.jpg",
                     "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
                   },
                   "comments": [
@@ -1389,13 +1389,13 @@
                       "name": "Rahul Mehta",
                       "date": "OCT 22, 2024",
                       "text": "Very helpful insights! Looking forward to more such blogs about trends.",
-                      "image": "https://i.pravatar.cc/150?u=rahul6"
+                      "image": "/images/image_03.jpg"
                     },
                     {
                       "name": "Anita Desai",
                       "date": "OCT 23, 2024",
                       "text": "Great read! I've been trying to implement these strategies in my own business.",
-                      "image": "https://i.pravatar.cc/150?u=anita6"
+                      "image": "/images/image_04.jpg"
                     }
                   ]
                 },
@@ -1424,7 +1424,7 @@
                   "author": {
                     "name": "Priya Sharma",
                     "role": "Digital Marketing Specialist",
-                    "image": "https://i.pravatar.cc/150?u=priya",
+                    "image": "/images/image_01.jpg",
                     "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
                   },
                   "comments": [
@@ -1432,13 +1432,13 @@
                       "name": "Rahul Mehta",
                       "date": "OCT 22, 2024",
                       "text": "Very helpful insights! Looking forward to more such blogs about e-commerce.",
-                      "image": "https://i.pravatar.cc/150?u=rahul7"
+                      "image": "/images/image_05.jpg"
                     },
                     {
                       "name": "Anita Desai",
                       "date": "OCT 23, 2024",
                       "text": "Great read! I've been trying to implement these strategies in my own business.",
-                      "image": "https://i.pravatar.cc/150?u=anita7"
+                      "image": "/images/image_12.jpg"
                     }
                   ]
                 },
@@ -1467,7 +1467,7 @@
                   "author": {
                     "name": "Priya Sharma",
                     "role": "Digital Marketing Specialist",
-                    "image": "https://i.pravatar.cc/150?u=priya",
+                    "image": "/images/image_01.jpg",
                     "bio": "Priya Sharma is a digital marketing expert with 5+ years of experience helping businesses grow online through SEO, content marketing, and social media strategies."
                   },
                   "comments": [
@@ -1475,13 +1475,13 @@
                       "name": "Rahul Mehta",
                       "date": "OCT 22, 2024",
                       "text": "Very helpful insights! Looking forward to more such blogs about content.",
-                      "image": "https://i.pravatar.cc/150?u=rahul8"
+                      "image": "/images/image_02.jpg"
                     },
                     {
                       "name": "Anita Desai",
                       "date": "OCT 23, 2024",
                       "text": "Great read! I've been trying to implement these strategies in my own business.",
-                      "image": "https://i.pravatar.cc/150?u=anita8"
+                      "image": "/images/image_03.jpg"
                     }
                   ]
                 }
@@ -1539,9 +1539,9 @@
                 "main": "Why Choose ",
                 "highlight": "Us"
               },
-              "description": "We don't just market brands — we help them grow with purpose, strategy and measurable results. Our dedicated team works closely with you to understand your unique challenges and deliver customized solutions that maximize your ROI.",
+              "description": "We don't just market brands — we help them grow with purpose, strategy and measurable results.",
               "image": {
-                "src": "/images/why-choose.jpg",
+                "src": "/images/why-choose-us-.png",
                 "alt": "Why Choose Us"
               },
               "features": [
@@ -1579,7 +1579,7 @@
                   "highlight": "Digital Tomorrow."
                 },
                 "description": "We envision a digital world where every brand — big or small — has the tools, insights and opportunities to grow, connect and create meaningful impact. Our goal is to empower businesses with innovative solutions, build lasting relationships and help them thrive in an ever-evolving digital landscape.",
-                "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80"
+                "image": "/images/image_02.jpg"
               },
               "mission": {
                 "badge": "OUR MISSION",
@@ -1588,7 +1588,7 @@
                   "highlight": "Meaningful Growth."
                 },
                 "description": "Our mission is to empower businesses with result-driven digital marketing solutions that create real growth, build lasting relationships and deliver measurable success. We are committed to understanding your unique goals, bringing innovative ideas to life and helping your brand thrive in an ever-changing digital world.",
-                "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80"
+                "image": "/images/image_05.jpg"
               }
             }
           }
@@ -1607,42 +1607,84 @@
                   "name": "Priya Sharma",
                   "role": "Marketing Manager, UrbanKart",
                   "quote": "\"GrowthHive helped us increase our brand visibility and brought in high-quality leads. Their team is professional, creative, and always supportive.\"",
-                  "image": "https://i.pravatar.cc/150?u=priya",
+                  "image": "/images/image_01.jpg",
                   "rating": 5
                 },
                 {
                   "name": "Rahul Mehta",
                   "role": "Founder, StyleHut",
                   "quote": "\"The social media strategy by GrowthHive delivered real results. Our engagement and sales both improved significantly within months. Highly recommended!\"",
-                  "image": "https://i.pravatar.cc/150?u=rahul",
+                  "image": "/images/image_02.jpg",
                   "rating": 5
                 },
                 {
                   "name": "Anjali Verma",
                   "role": "Co-Founder, FitLife",
                   "quote": "\"Their SEO expertise helped us rank higher and get consistent organic traffic. The team is knowledgeable, responsive, and truly understands business goals.\"",
-                  "image": "https://i.pravatar.cc/150?u=anjali",
+                  "image": "/images/team_05.jpg",
                   "rating": 5
                 },
                 {
                   "name": "Karan Malhotra",
                   "role": "CEO, TechNova",
                   "quote": "\"GrowthHive created a data-driven campaign that significantly boosted our conversions. Their strategic approach and creative ideas made a real difference to our business.\"",
-                  "image": "https://i.pravatar.cc/150?u=karan",
+                  "image": "/images/team_01.jpg",
                   "rating": 5
                 },
                 {
                   "name": "Vikram Sinha",
                   "role": "Operations Head, BuildMate",
                   "quote": "\"We saw a clear improvement in our online presence after working with GrowthHive. Their team is proactive, detail-oriented, and easy to work with.\"",
-                  "image": "https://i.pravatar.cc/150?u=vikram",
+                  "image": "/images/team_02.jpg",
                   "rating": 5
                 },
                 {
                   "name": "Neha Kapoor",
                   "role": "Brand Manager, GlowNaturals",
                   "quote": "\"The content and ad strategy by GrowthHive helped us reach the right audience and generate quality leads. Their support throughout the process was excellent.\"",
-                  "image": "https://i.pravatar.cc/150?u=neha",
+                  "image": "/images/team_06.jpg",
+                  "rating": 5
+                },
+                {
+                  "name": "Arjun Desai",
+                  "role": "Director, NestHomes",
+                  "quote": "\"Our PPC campaigns finally started paying off. GrowthHive cut our cost per lead in half while doubling the number of qualified enquiries.\"",
+                  "image": "/images/team_03.jpg",
+                  "rating": 5
+                },
+                {
+                  "name": "Sonal Jain",
+                  "role": "Founder, CraftCorner",
+                  "quote": "\"From branding to social media, GrowthHive handled everything with care. Our online store traffic grew steadily month after month.\"",
+                  "image": "/images/team_07.jpg",
+                  "rating": 5
+                },
+                {
+                  "name": "Rohit Bansal",
+                  "role": "Marketing Head, FinEdge",
+                  "quote": "\"Clear reporting, honest communication and real results. GrowthHive feels like an extension of our own marketing team.\"",
+                  "image": "/images/team_04.jpg",
+                  "rating": 5
+                },
+                {
+                  "name": "Kavya Reddy",
+                  "role": "CEO, BloomBeauty",
+                  "quote": "\"Their email marketing and automation setup brought back so many repeat customers. The ROI has been fantastic from day one.\"",
+                  "image": "/images/image_01.jpg",
+                  "rating": 5
+                },
+                {
+                  "name": "Amit Chauhan",
+                  "role": "Owner, UrbanBites",
+                  "quote": "\"Local SEO by GrowthHive put our restaurants on the map, literally. Online orders and walk-ins have both gone up noticeably.\"",
+                  "image": "/images/image_02.jpg",
+                  "rating": 5
+                },
+                {
+                  "name": "Pooja Iyer",
+                  "role": "Product Lead, LearnSphere",
+                  "quote": "\"The new website they built is fast, beautiful and converts really well. Our sign-ups increased within the first few weeks of launch.\"",
+                  "image": "/images/team_05.jpg",
                   "rating": 5
                 }
               ]
@@ -1716,7 +1758,7 @@
                 {
                   "title": "Result-Driven",
                   "subtitle": "Strategies",
-                  "icon": "BarChart2"
+                  "icon": "/icons/positive-dynamic.png"
                 },
                 {
                   "title": "Expert",
@@ -1741,7 +1783,7 @@
                   "description": "Perfect for small businesses starting their digital journey.",
                   "price": "₹ 9,999",
                   "period": "/ month",
-                  "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
+                  "image": "/images/image_04.jpg",
                   "features": [
                     "Social Media Management",
                     "8 Posts per Month",
@@ -1759,7 +1801,7 @@
                   "description": "Ideal for growing businesses looking for more reach.",
                   "price": "₹ 19,999",
                   "period": "/ month",
-                  "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80",
+                  "image": "/images/image_05.jpg",
                   "isPopular": true,
                   "features": [
                     "Social Media Management",
@@ -1779,7 +1821,7 @@
                   "description": "For established brands that want faster results.",
                   "price": "₹ 29,999",
                   "period": "/ month",
-                  "image": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80",
+                  "image": "/images/image_12.jpg",
                   "features": [
                     "Social Media Management (All Platforms)",
                     "25 Posts per Month",
@@ -1796,7 +1838,7 @@
                   "title": "Enterprise",
                   "description": "Fully customized solutions for large businesses.",
                   "price": "Custom Pricing",
-                  "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80",
+                  "image": "/images/image_02.jpg",
                   "features": [
                     "Everything in Business Plan",
                     "Custom Strategy & Roadmap",
@@ -1844,28 +1886,28 @@
               ],
               "services": [
                 {
+                  "label": "PPC Advertising",
+                  "href": "/services/ppc-advertising"
+                },
+                {
+                  "label": "SEO Optimization",
+                  "href": "/services/seo-optimization"
+                },
+                {
                   "label": "Web Development",
                   "href": "/services/web-development"
                 },
                 {
-                  "label": "UI/UX Design",
-                  "href": "/services/ui-ux-design"
+                  "label": "Social Media Marketing",
+                  "href": "/services/social-media-marketing"
                 },
                 {
-                  "label": "Digital Marketing",
-                  "href": "/services/digital-marketing"
+                  "label": "Email Marketing",
+                  "href": "/services/email-marketing"
                 },
                 {
-                  "label": "Brand Strategy",
-                  "href": "/services/brand-strategy"
-                },
-                {
-                  "label": "E-commerce Solutions",
-                  "href": "/services/ecommerce"
-                },
-                {
-                  "label": "Consulting",
-                  "href": "/services/consulting"
+                  "label": "Analytics & Reporting",
+                  "href": "/services/analytics-reporting"
                 }
               ],
               "resources": [
@@ -1898,7 +1940,7 @@
                 "src": "/images/footer.png",
                 "alt": "Digital marketing growth illustration"
               },
-              "copyright": "© 2025 Growthhive Digital Marketing. All rights reserved."
+              "copyright": "Copyright © 2026 All rights reserved. Powered By Lestow."
             }
           }
         },
@@ -1916,42 +1958,42 @@
                   "category": "E-COMMERCE",
                   "title": "UrbanCart",
                   "description": "Boosted online sales by 200% through a complete website revamp and data-driven digital marketing strategy.",
-                  "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+                  "image": "/images/image_01.jpg",
                   "icon": "ShoppingCart"
                 },
                 {
                   "category": "REAL ESTATE",
                   "title": "DreamSpaces",
                   "description": "Generated 3x more qualified leads with a modern website, SEO strategy and targeted ad campaigns.",
-                  "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80",
+                  "image": "/images/image_01.jpg",
                   "icon": "Home"
                 },
                 {
                   "category": "HEALTHCARE",
                   "title": "MediCare+",
                   "description": "Increased patient inquiries by 150% through local SEO and strategic content marketing.",
-                  "image": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&q=80",
+                  "image": "/images/image_02.jpg",
                   "icon": "HeartPulse"
                 },
                 {
                   "category": "EDUCATION",
                   "title": "EduNext",
                   "description": "Built a high-converting website and ran targeted campaigns, resulting in a 180% increase in enrollments.",
-                  "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80",
+                  "image": "/images/image_05.jpg",
                   "icon": "GraduationCap"
                 },
                 {
                   "category": "FOOD & BEVERAGE",
                   "title": "TastyBites",
                   "description": "Increased online orders by 220% through social media marketing and performance ads.",
-                  "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80",
+                  "image": "/images/image_06.jpg",
                   "icon": "Utensils"
                 },
                 {
                   "category": "TRAVEL & TOURISM",
                   "title": "WanderMore",
                   "description": "Achieved 3x higher bookings with a stunning website and targeted digital campaigns.",
-                  "image": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80",
+                  "image": "/images/image_01.jpg",
                   "icon": "Plane"
                 }
               ]
@@ -2090,7 +2132,7 @@
               },
               "description": "We're proud to partner with businesses across industries, helping them build stronger brands, reach the right audience, and achieve measurable results through result-driven digital marketing.",
               "subDescription": "From startups to established brands, our clients trust us for our commitment, creativity, and consistent performance.",
-              "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+              "image": "/images/image_07.jpg",
               "list": [
                 {
                   "id": 0,
@@ -2184,12 +2226,12 @@
                   {
                     "title": "Retail & E-commerce",
                     "description": "Driving online sales with data-backed strategies and performance marketing.",
-                    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+                    "image": "/images/image_01.jpg",
                     "icon": "ShoppingCart",
                     "link": "/industries/retail-ecommerce",
                     "slug": "retail-e-commerce",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80",
+                      "heroImage": "/images/image_04.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Retail & E-commerce",
                       "headingHighlight": " Industry",
@@ -2200,12 +2242,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the retail & e-commerce industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2229,12 +2271,12 @@
                   {
                     "title": "Healthcare",
                     "description": "Helping healthcare brands build trust and reach more patients online.",
-                    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80",
+                    "image": "/images/image_04.jpg",
                     "icon": "HeartPulse",
                     "link": "/industries/healthcare",
                     "slug": "healthcare",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80",
+                      "heroImage": "/images/image_08.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Healthcare",
                       "headingHighlight": " Industry",
@@ -2245,12 +2287,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the healthcare industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2274,12 +2316,12 @@
                   {
                     "title": "Real Estate",
                     "description": "Generating high-quality leads for residential and commercial properties.",
-                    "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
+                    "image": "/images/image_05.jpg",
                     "icon": "Home",
                     "link": "/industries/real-estate",
                     "slug": "real-estate",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80",
+                      "heroImage": "/images/image_09.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Real Estate",
                       "headingHighlight": " Industry",
@@ -2290,12 +2332,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the real estate industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2319,12 +2361,12 @@
                   {
                     "title": "Education",
                     "description": "Increasing enrollments through targeted digital campaigns.",
-                    "image": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&q=80",
+                    "image": "/images/image_06.jpg",
                     "icon": "GraduationCap",
                     "link": "/industries/education",
                     "slug": "education",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&q=80",
+                      "heroImage": "/images/image_10.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Education",
                       "headingHighlight": " Industry",
@@ -2335,12 +2377,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the education industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2364,12 +2406,12 @@
                   {
                     "title": "Travel & Hospitality",
                     "description": "Attracting more travelers with engaging content and targeted ads.",
-                    "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80",
+                    "image": "/images/image_07.jpg",
                     "icon": "Plane",
                     "link": "/industries/travel-hospitality",
                     "slug": "travel-hospitality",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80",
+                      "heroImage": "/images/image_11.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Travel & Hospitality",
                       "headingHighlight": " Industry",
@@ -2380,12 +2422,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the travel & hospitality industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2409,12 +2451,12 @@
                   {
                     "title": "Food & Beverage",
                     "description": "Building stronger brand presence and driving customer engagement online.",
-                    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
+                    "image": "/images/image_08.jpg",
                     "icon": "Utensils",
                     "link": "/industries/food-beverage",
                     "slug": "food-beverage",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
+                      "heroImage": "/images/image_12.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Food & Beverage",
                       "headingHighlight": " Industry",
@@ -2425,12 +2467,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the food & beverage industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2454,12 +2496,12 @@
                   {
                     "title": "Automotive",
                     "description": "Generating qualified leads and boosting showroom visits through digital marketing.",
-                    "image": "https://images.unsplash.com/photo-1542282088-fe8426682b8f?w=800&q=80",
+                    "image": "/images/image_01.jpg",
                     "icon": "Car",
                     "link": "/industries/automotive",
                     "slug": "automotive",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1542282088-fe8426682b8f?w=800&q=80",
+                      "heroImage": "/images/image_13.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Automotive",
                       "headingHighlight": " Industry",
@@ -2470,12 +2512,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the automotive industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2499,12 +2541,12 @@
                   {
                     "title": "Finance & Insurance",
                     "description": "Building trust and generating high-value leads with data-driven campaigns.",
-                    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+                    "image": "/images/image_01.jpg",
                     "icon": "LineChart",
                     "link": "/industries/finance-insurance",
                     "slug": "finance-insurance",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+                      "heroImage": "/images/image_01.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Finance & Insurance",
                       "headingHighlight": " Industry",
@@ -2515,12 +2557,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the finance & insurance industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2544,12 +2586,12 @@
                   {
                     "title": "Technology & SaaS",
                     "description": "Creating visibility, attracting users, and driving product growth with digital strategies.",
-                    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+                    "image": "/images/image_03.jpg",
                     "icon": "Laptop",
                     "link": "/industries/technology-saas",
                     "slug": "technology-saas",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+                      "heroImage": "/images/image_02.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Technology & SaaS",
                       "headingHighlight": " Industry",
@@ -2560,12 +2602,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the technology & saas industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2589,12 +2631,12 @@
                   {
                     "title": "Manufacturing",
                     "description": "Showcasing capabilities and generating business opportunities globally.",
-                    "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80",
+                    "image": "/images/image_04.jpg",
                     "icon": "Factory",
                     "link": "/industries/manufacturing",
                     "slug": "manufacturing",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80",
+                      "heroImage": "/images/image_03.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Manufacturing",
                       "headingHighlight": " Industry",
@@ -2605,12 +2647,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the manufacturing industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2634,12 +2676,12 @@
                   {
                     "title": "Fashion & Lifestyle",
                     "description": "Building brand awareness and driving online sales with creative campaigns.",
-                    "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80",
+                    "image": "/images/image_05.jpg",
                     "icon": "Shirt",
                     "link": "/industries/fashion-lifestyle",
                     "slug": "fashion-lifestyle",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&q=80",
+                      "heroImage": "/images/image_04.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Fashion & Lifestyle",
                       "headingHighlight": " Industry",
@@ -2650,12 +2692,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the fashion & lifestyle industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2679,12 +2721,12 @@
                   {
                     "title": "Media & Entertainment",
                     "description": "Increasing audience engagement and growing digital presence across platforms.",
-                    "image": "https://images.unsplash.com/photo-1516280440502-86348bb95b05?w=800&q=80",
+                    "image": "/images/image_06.jpg",
                     "icon": "PlaySquare",
                     "link": "/industries/media-entertainment",
                     "slug": "media-entertainment",
                     "detail": {
-                      "heroImage": "https://images.unsplash.com/photo-1516280440502-86348bb95b05?w=800&q=80",
+                      "heroImage": "/images/image_05.jpg",
                       "badge": "INDUSTRY DETAIL",
                       "headingMain": "Media & Entertainment",
                       "headingHighlight": " Industry",
@@ -2695,12 +2737,12 @@
                         "subtitle": "We offer complete digital marketing solutions tailored for the media & entertainment industry.",
                         "cards": [
                           {
-                            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80",
+                            "image": "/images/image_02.jpg",
                             "title": "Product Promotion",
                             "description": "We create targeted campaigns to promote your products, increase visibility, and drive qualified traffic to your online store."
                           },
                           {
-                            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80",
+                            "image": "/images/image_03.jpg",
                             "title": "Conversion Optimization",
                             "description": "We help you optimize your website, product pages, and campaigns to improve conversions and turn visitors into loyal customers."
                           }
@@ -2781,7 +2823,7 @@
                     "desc": "Turns ideas into clear strategies that drive measurable results.",
                     "gender": "Her",
                     "icon": "Lightbulb",
-                    "image": "/images/image_01.jpg",
+                    "image": "/images/team_07.jpg",
                     "slug": "aarohi-sharma",
                     "firstName": "Aarohi",
                     "lastName": "Sharma",
@@ -2790,12 +2832,12 @@
                       "contact": [
                         {
                           "label": "Email",
-                          "value": "aarohi@growthhive.com",
+                          "value": "info@xyz.com",
                           "icon": "Mail"
                         },
                         {
                           "label": "Phone",
-                          "value": "+91 98765 43210",
+                          "value": "+91 0000000000",
                           "icon": "Phone"
                         },
                         {
@@ -2815,7 +2857,7 @@
                         },
                         {
                           "label": "Location",
-                          "value": "New Delhi, India",
+                          "value": "New York, NY, USA",
                           "icon": "MapPin"
                         }
                       ],
@@ -2843,7 +2885,7 @@
                     "desc": "Builds digital experiences that are fast, scalable and future-ready.",
                     "gender": "Him",
                     "icon": "Code",
-                    "image": "/images/image_02.jpg",
+                    "image": "/images/team_01.jpg",
                     "slug": "rohan-mehta",
                     "firstName": "Rohan",
                     "lastName": "Mehta",
@@ -2852,12 +2894,12 @@
                       "contact": [
                         {
                           "label": "Email",
-                          "value": "rohan@growthhive.com",
+                          "value": "info@xyz.com",
                           "icon": "Mail"
                         },
                         {
                           "label": "Phone",
-                          "value": "+91 98765 43210",
+                          "value": "+91 0000000000",
                           "icon": "Phone"
                         },
                         {
@@ -2877,7 +2919,7 @@
                         },
                         {
                           "label": "Location",
-                          "value": "New Delhi, India",
+                          "value": "New York, NY, USA",
                           "icon": "MapPin"
                         }
                       ],
@@ -2905,7 +2947,7 @@
                     "desc": "Brings brands to life through creative design and storytelling.",
                     "gender": "Her",
                     "icon": "Pencil",
-                    "image": "/images/image_03.jpg",
+                    "image": "/images/team_05.jpg",
                     "slug": "meera-kapoor",
                     "firstName": "Meera",
                     "lastName": "Kapoor",
@@ -2914,12 +2956,12 @@
                       "contact": [
                         {
                           "label": "Email",
-                          "value": "meera@growthhive.com",
+                          "value": "info@xyz.com",
                           "icon": "Mail"
                         },
                         {
                           "label": "Phone",
-                          "value": "+91 98765 43210",
+                          "value": "+91 0000000000",
                           "icon": "Phone"
                         },
                         {
@@ -2939,7 +2981,7 @@
                         },
                         {
                           "label": "Location",
-                          "value": "New Delhi, India",
+                          "value": "New York, NY, USA",
                           "icon": "MapPin"
                         }
                       ],
@@ -2967,7 +3009,7 @@
                     "desc": "Focuses on data-driven marketing to help brands grow and scale.",
                     "gender": "Him",
                     "icon": "BarChart3",
-                    "image": "/images/image_04.jpg",
+                    "image": "/images/team_04.jpg",
                     "slug": "karan-verma",
                     "firstName": "Karan",
                     "lastName": "Verma",
@@ -2976,12 +3018,12 @@
                       "contact": [
                         {
                           "label": "Email",
-                          "value": "karan@growthhive.com",
+                          "value": "info@xyz.com",
                           "icon": "Mail"
                         },
                         {
                           "label": "Phone",
-                          "value": "+91 98765 43210",
+                          "value": "+91 0000000000",
                           "icon": "Phone"
                         },
                         {
@@ -3001,7 +3043,7 @@
                         },
                         {
                           "label": "Location",
-                          "value": "New Delhi, India",
+                          "value": "New York, NY, USA",
                           "icon": "MapPin"
                         }
                       ],
@@ -3029,7 +3071,7 @@
                     "desc": "Helps brands rank higher and reach the right audience.",
                     "gender": "Him",
                     "icon": "Megaphone",
-                    "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80",
+                    "image": "/images/team_03.jpg",
                     "slug": "aditya-singh",
                     "firstName": "Aditya",
                     "lastName": "Singh",
@@ -3038,12 +3080,12 @@
                       "contact": [
                         {
                           "label": "Email",
-                          "value": "aditya@growthhive.com",
+                          "value": "info@xyz.com",
                           "icon": "Mail"
                         },
                         {
                           "label": "Phone",
-                          "value": "+91 98765 43210",
+                          "value": "+91 0000000000",
                           "icon": "Phone"
                         },
                         {
@@ -3063,7 +3105,7 @@
                         },
                         {
                           "label": "Location",
-                          "value": "New Delhi, India",
+                          "value": "New York, NY, USA",
                           "icon": "MapPin"
                         }
                       ],
@@ -3091,7 +3133,7 @@
                     "desc": "Creates engaging content that connects brands with people.",
                     "gender": "Her",
                     "icon": "Users",
-                    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&q=80",
+                    "image": "/images/team_06.jpg",
                     "slug": "priya-nair",
                     "firstName": "Priya",
                     "lastName": "Nair",
@@ -3100,12 +3142,12 @@
                       "contact": [
                         {
                           "label": "Email",
-                          "value": "priya@growthhive.com",
+                          "value": "info@xyz.com",
                           "icon": "Mail"
                         },
                         {
                           "label": "Phone",
-                          "value": "+91 98765 43210",
+                          "value": "+91 0000000000",
                           "icon": "Phone"
                         },
                         {
@@ -3125,7 +3167,7 @@
                         },
                         {
                           "label": "Location",
-                          "value": "New Delhi, India",
+                          "value": "New York, NY, USA",
                           "icon": "MapPin"
                         }
                       ],
@@ -3153,7 +3195,7 @@
                     "desc": "Drives targeted traffic and better conversions through ads.",
                     "gender": "Him",
                     "icon": "Settings",
-                    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80",
+                    "image": "/images/team_02.jpg",
                     "slug": "vikram-joshi",
                     "firstName": "Vikram",
                     "lastName": "Joshi",
@@ -3162,12 +3204,12 @@
                       "contact": [
                         {
                           "label": "Email",
-                          "value": "vikram@growthhive.com",
+                          "value": "info@xyz.com",
                           "icon": "Mail"
                         },
                         {
                           "label": "Phone",
-                          "value": "+91 98765 43210",
+                          "value": "+91 0000000000",
                           "icon": "Phone"
                         },
                         {
@@ -3187,7 +3229,7 @@
                         },
                         {
                           "label": "Location",
-                          "value": "New Delhi, India",
+                          "value": "New York, NY, USA",
                           "icon": "MapPin"
                         }
                       ],
@@ -3215,7 +3257,7 @@
                     "desc": "Ensures every client gets the support they need to grow.",
                     "gender": "Her",
                     "icon": "Heart",
-                    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&q=80",
+                    "image": "/images/team_05.jpg",
                     "slug": "sneha-gupta",
                     "firstName": "Sneha",
                     "lastName": "Gupta",
@@ -3224,12 +3266,12 @@
                       "contact": [
                         {
                           "label": "Email",
-                          "value": "sneha@growthhive.com",
+                          "value": "info@xyz.com",
                           "icon": "Mail"
                         },
                         {
                           "label": "Phone",
-                          "value": "+91 98765 43210",
+                          "value": "+91 0000000000",
                           "icon": "Phone"
                         },
                         {
@@ -3249,7 +3291,7 @@
                         },
                         {
                           "label": "Location",
-                          "value": "New Delhi, India",
+                          "value": "New York, NY, USA",
                           "icon": "MapPin"
                         }
                       ],
@@ -3258,254 +3300,6 @@
                       "skills": [
                         {
                           "name": "Client Success Manager",
-                          "percentage": 90
-                        },
-                        {
-                          "name": "Strategic Planning",
-                          "percentage": 80
-                        },
-                        {
-                          "name": "Team Leadership",
-                          "percentage": 85
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "name": "Neha Malhotra",
-                    "role": "Social Media Specialist",
-                    "desc": "Builds strong online communities and meaningful engagement.",
-                    "gender": "Her",
-                    "icon": "BarChart",
-                    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80",
-                    "slug": "neha-malhotra",
-                    "firstName": "Neha",
-                    "lastName": "Malhotra",
-                    "details": {
-                      "bio": "With over 5 years of experience in digital marketing and social media specialist, Neha Malhotra helps brands tell their stories in a way that connects, engages, and drives results. Her creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
-                      "contact": [
-                        {
-                          "label": "Email",
-                          "value": "neha@growthhive.com",
-                          "icon": "Mail"
-                        },
-                        {
-                          "label": "Phone",
-                          "value": "+91 98765 43210",
-                          "icon": "Phone"
-                        },
-                        {
-                          "label": "Website",
-                          "value": "www.growthhive.com",
-                          "icon": "Globe"
-                        },
-                        {
-                          "label": "Department",
-                          "value": "Social Media Specialist",
-                          "icon": "Users"
-                        },
-                        {
-                          "label": "Experience",
-                          "value": "5+ Years",
-                          "icon": "Calendar"
-                        },
-                        {
-                          "label": "Location",
-                          "value": "New Delhi, India",
-                          "icon": "MapPin"
-                        }
-                      ],
-                      "experienceBadge": "5+ YEARS OF EXPERIENCE",
-                      "aboutMe": "I'm a social media specialist with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
-                      "skills": [
-                        {
-                          "name": "Social Media Specialist",
-                          "percentage": 90
-                        },
-                        {
-                          "name": "Strategic Planning",
-                          "percentage": 80
-                        },
-                        {
-                          "name": "Team Leadership",
-                          "percentage": 85
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "name": "Arjun Khanna",
-                    "role": "UI/UX Designer",
-                    "desc": "Designs user-friendly experiences that make brands stand out.",
-                    "gender": "Him",
-                    "icon": "PenTool",
-                    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
-                    "slug": "arjun-khanna",
-                    "firstName": "Arjun",
-                    "lastName": "Khanna",
-                    "details": {
-                      "bio": "With over 5 years of experience in digital marketing and ui/ux designer, Arjun Khanna helps brands tell their stories in a way that connects, engages, and drives results. His creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
-                      "contact": [
-                        {
-                          "label": "Email",
-                          "value": "arjun@growthhive.com",
-                          "icon": "Mail"
-                        },
-                        {
-                          "label": "Phone",
-                          "value": "+91 98765 43210",
-                          "icon": "Phone"
-                        },
-                        {
-                          "label": "Website",
-                          "value": "www.growthhive.com",
-                          "icon": "Globe"
-                        },
-                        {
-                          "label": "Department",
-                          "value": "UI/UX Designer",
-                          "icon": "Users"
-                        },
-                        {
-                          "label": "Experience",
-                          "value": "5+ Years",
-                          "icon": "Calendar"
-                        },
-                        {
-                          "label": "Location",
-                          "value": "New Delhi, India",
-                          "icon": "MapPin"
-                        }
-                      ],
-                      "experienceBadge": "5+ YEARS OF EXPERIENCE",
-                      "aboutMe": "I'm a ui/ux designer with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
-                      "skills": [
-                        {
-                          "name": "UI/UX Designer",
-                          "percentage": 90
-                        },
-                        {
-                          "name": "Strategic Planning",
-                          "percentage": 80
-                        },
-                        {
-                          "name": "Team Leadership",
-                          "percentage": 85
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "name": "Ritika Soni",
-                    "role": "Project Manager",
-                    "desc": "Keeps projects on track and ideas moving forward.",
-                    "gender": "Her",
-                    "icon": "FileText",
-                    "image": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&q=80",
-                    "slug": "ritika-soni",
-                    "firstName": "Ritika",
-                    "lastName": "Soni",
-                    "details": {
-                      "bio": "With over 5 years of experience in digital marketing and project manager, Ritika Soni helps brands tell their stories in a way that connects, engages, and drives results. Her creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
-                      "contact": [
-                        {
-                          "label": "Email",
-                          "value": "ritika@growthhive.com",
-                          "icon": "Mail"
-                        },
-                        {
-                          "label": "Phone",
-                          "value": "+91 98765 43210",
-                          "icon": "Phone"
-                        },
-                        {
-                          "label": "Website",
-                          "value": "www.growthhive.com",
-                          "icon": "Globe"
-                        },
-                        {
-                          "label": "Department",
-                          "value": "Project Manager",
-                          "icon": "Users"
-                        },
-                        {
-                          "label": "Experience",
-                          "value": "5+ Years",
-                          "icon": "Calendar"
-                        },
-                        {
-                          "label": "Location",
-                          "value": "New Delhi, India",
-                          "icon": "MapPin"
-                        }
-                      ],
-                      "experienceBadge": "5+ YEARS OF EXPERIENCE",
-                      "aboutMe": "I'm a project manager with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
-                      "skills": [
-                        {
-                          "name": "Project Manager",
-                          "percentage": 90
-                        },
-                        {
-                          "name": "Strategic Planning",
-                          "percentage": 80
-                        },
-                        {
-                          "name": "Team Leadership",
-                          "percentage": 85
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "name": "Manish Rao",
-                    "role": "Analytics Specialist",
-                    "desc": "Turns data into insights for smarter business decisions.",
-                    "gender": "Him",
-                    "icon": "Target",
-                    "image": "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=400&q=80",
-                    "slug": "manish-rao",
-                    "firstName": "Manish",
-                    "lastName": "Rao",
-                    "details": {
-                      "bio": "With over 5 years of experience in digital marketing and analytics specialist, Manish Rao helps brands tell their stories in a way that connects, engages, and drives results. His creative thinking and data-backed approach ensure every piece of content creates a meaningful impact and supports business growth.",
-                      "contact": [
-                        {
-                          "label": "Email",
-                          "value": "manish@growthhive.com",
-                          "icon": "Mail"
-                        },
-                        {
-                          "label": "Phone",
-                          "value": "+91 98765 43210",
-                          "icon": "Phone"
-                        },
-                        {
-                          "label": "Website",
-                          "value": "www.growthhive.com",
-                          "icon": "Globe"
-                        },
-                        {
-                          "label": "Department",
-                          "value": "Analytics Specialist",
-                          "icon": "Users"
-                        },
-                        {
-                          "label": "Experience",
-                          "value": "5+ Years",
-                          "icon": "Calendar"
-                        },
-                        {
-                          "label": "Location",
-                          "value": "New Delhi, India",
-                          "icon": "MapPin"
-                        }
-                      ],
-                      "experienceBadge": "5+ YEARS OF EXPERIENCE",
-                      "aboutMe": "I'm a analytics specialist with a passion for creating meaningful content that informs, inspires, and drives action. I enjoy researching trends, developing creative ideas, and collaborating with teams to bring compelling stories to life. At GrowthHive, I focus on creating content that not only engages audiences but also supports our clients' goals and brand voice.",
-                      "skills": [
-                        {
-                          "name": "Analytics Specialist",
                           "percentage": 90
                         },
                         {

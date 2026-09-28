@@ -4,8 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Lightbulb, Code, Pencil, BarChart3, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
-import data from "../data/dataMapper";
-import { GrowthHiveData } from "../types/growthHive";
+import { site, type TeamData, type SectionProps } from "@/data";
 
 const getTeamIcon = (iconName: string) => {
   const cls = "text-[#4db8ff] size-3.5 sm:size-4";
@@ -47,12 +46,16 @@ const memberSlug = (member: { slug?: string; name: string }) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/(^-|-$)/g, "");
 
-export default function Team() {
-  const typedData = data as GrowthHiveData;
-  const { team } = typedData;
+export default function Team({
+  data,
+  className,
+}: SectionProps<TeamData> = {}) {
+  const team = data ?? site.team;
 
   return (
-    <section className="bg-[#000b1e] text-white pt-8 sm:pt-10 md:pt-12 pb-10 sm:pb-12 md:pb-16">
+    <section
+      className={`bg-[#000b1e] text-white pt-8 sm:pt-10 md:pt-12 pb-10 sm:pb-12 md:pb-16 ${className ?? ""}`.trim()}
+    >
       <motion.div
         variants={staggerContainer}
         initial="hidden"
@@ -111,7 +114,7 @@ export default function Team() {
                     alt={member.name}
                     width={100}
                     height={100}
-                    className="w-full h-full object-cover object-center rounded-full"
+                    className="w-full h-full object-cover object-top rounded-full"
                   />
                 </div>
               </div>

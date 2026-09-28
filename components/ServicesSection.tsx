@@ -8,8 +8,7 @@ import { FaCode } from "react-icons/fa";
 import { TbHandClick, TbSeo, TbChartBar } from "react-icons/tb";
 import { HiOutlineSpeakerphone, HiOutlineMail } from "react-icons/hi";
 import { BsArrowRight } from "react-icons/bs";
-import data from "../data/dataMapper";
-import { GrowthHiveData } from "../types/growthHive";
+import { site, type ServicesData, type SectionProps } from "@/data";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
@@ -35,14 +34,18 @@ function getIconComponent(iconName: string, size = 24) {
   }
 }
 
-export default function ServicesSection() {
-  const typedData = data as GrowthHiveData;
-  const services = typedData.services;
+export default function ServicesSection({
+  data,
+  className,
+}: SectionProps<ServicesData> = {}) {
+  const services = data ?? site.services;
 
   if (!services) return null;
 
   return (
-    <section className="bg-white py-10 sm:py-14 md:py-24">
+    <section
+      className={`bg-white py-10 sm:py-14 md:py-24 ${className ?? ""}`.trim()}
+    >
       <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-12 md:mb-16 px-1">

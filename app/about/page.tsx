@@ -13,8 +13,9 @@ export default function AboutPage() {
         }
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "About" }]}
       />
-      <AboutUs />
-      <WhyChooseUsSection />
+      <AboutUs showCta={false} className="pb-4! sm:pb-6! md:pb-8!" />
+      <WhyChooseUsSection variant="dark" />
+      <div className="bg-white h-12 sm:h-16 md:h-20" />
     </>
   );
 }

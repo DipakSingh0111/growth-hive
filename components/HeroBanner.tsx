@@ -11,8 +11,7 @@ import {
   Heart,
 } from "lucide-react";
 import { FaInstagram, FaFacebookF } from "react-icons/fa";
-import data from "../data/dataMapper";
-import { GrowthHiveData } from "../types/growthHive";
+import { site, type HeroBannerData, type SectionProps } from "@/data";
 
 function GoogleIcon({ className }: { className?: string }) {
   return (
@@ -81,12 +80,16 @@ const staggerContainer = {
   },
 };
 
-export default function HeroBanner() {
-  const typedData = data as GrowthHiveData;
-  const { heroBanner } = typedData;
+export default function HeroBanner({
+  data,
+  className,
+}: SectionProps<HeroBannerData> = {}) {
+  const heroBanner = data ?? site.heroBanner;
 
   return (
-    <section className="bg-[#001f3f] text-white pt-8 sm:pt-10 md:pt-12 pb-12 sm:pb-16 md:pb-20 overflow-hidden border-t border-[#003b70]/30">
+    <section
+      className={`bg-[#001f3f] text-white pt-8 sm:pt-10 md:pt-12 pb-12 sm:pb-16 md:pb-20 overflow-hidden border-t border-[#003b70]/30 ${className ?? ""}`.trim()}
+    >
       <motion.div
         variants={staggerContainer}
         initial="hidden"
@@ -101,7 +104,7 @@ export default function HeroBanner() {
         >
           <div className="inline-flex items-center gap-2 bg-[#003b70]/50 border border-[#0099ff]/20 rounded-full px-3 sm:px-4 py-1.5 mb-5 sm:mb-7 md:mb-8 text-xs sm:text-sm">
             <BarChart2 size={14} className="text-[#0099ff] shrink-0 sm:w-4 sm:h-4" />
-            <span className="text-gray-200 font-medium whitespace-nowrap">
+            <span className="text-gray-200 font-medium whitespace-normal sm:whitespace-nowrap">
               {heroBanner.badge}
             </span>
           </div>
@@ -133,22 +136,22 @@ export default function HeroBanner() {
             {heroBanner.description}
           </p>
 
-          {/* Features — 2x2 on mobile, row on md+ */}
-          <div className="grid grid-cols-2 gap-x-3 gap-y-5 w-full md:flex md:flex-nowrap md:items-start md:gap-0 md:divide-x md:divide-white/20">
+          {/* Features — 2x2 on mobile, 4 columns on tablet, divided row on lg+ */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-3 md:gap-x-4 gap-y-5 w-full lg:flex lg:flex-nowrap lg:items-start lg:gap-0 lg:divide-x lg:divide-white/20">
             {heroBanner.features.map((feature, index) => (
               <div
                 key={index}
                 className={`flex items-start gap-2 sm:gap-2.5 ${
                   index === 0
-                    ? "md:pr-5 lg:pr-6"
+                    ? "lg:pr-5 xl:pr-6"
                     : index === heroBanner.features.length - 1
-                      ? "md:pl-5 lg:pl-6"
-                      : "md:px-5 lg:px-6"
+                      ? "lg:pl-5 xl:pl-6"
+                      : "lg:px-5 xl:px-6"
                 }`}
               >
                 {getFeatureIcon(
                   feature.icon,
-                  "text-[#3BA9F4] shrink-0 mt-0.5 size-6 md:size-8",
+                  "text-[#3BA9F4] shrink-0 mt-0.5 size-6 lg:size-8",
                   28,
                   2.5
                 )}
@@ -170,7 +173,7 @@ export default function HeroBanner() {
           variants={fadeInUp}
           className="w-full lg:w-[45%] flex justify-center lg:justify-end relative mt-2 sm:mt-4 lg:mt-0"
         >
-          <div className="relative w-full max-w-[20rem] sm:max-w-md md:max-w-lg lg:max-w-2xl scale-100 lg:scale-110 lg:origin-right">
+          <div className="relative w-full max-w-[20rem] sm:max-w-md md:max-w-lg lg:max-w-2xl scale-100 xl:scale-110 xl:origin-right">
             <Image
               src={heroBanner.image.src}
               alt={heroBanner.image.alt || "Hero Banner"}

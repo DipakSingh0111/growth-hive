@@ -1,16 +1,14 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import data from "@/data/dataMapper";
+import { site } from "@/data";
 import { notFound } from "next/navigation";
 import PageBanner from "@/components/common/PageBanner";
 
 export async function generateStaticParams() {
-  return data.industriesPage.content.industries.map(
-    (ind: { slug: string }) => ({
-      slug: ind.slug,
-    })
-  );
+  return site.industriesPage.content.industries.map((ind) => ({
+    slug: ind.slug,
+  }));
 }
 
 export default async function IndustryDetailPage({
@@ -19,8 +17,8 @@ export default async function IndustryDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const industry = data.industriesPage.content.industries.find(
-    (i: { slug: string }) => i.slug === slug
+  const industry = site.industriesPage.content.industries.find(
+    (i) => i.slug === slug
   );
 
   if (!industry) {
@@ -28,8 +26,8 @@ export default async function IndustryDetailPage({
   }
 
   const { detail } = industry;
-  const { sidebar } = data.industriesPage;
-  const dh = data.industriesPage.detailHero;
+  const { sidebar } = site.industriesPage;
+  const dh = site.industriesPage.detailHero;
 
   return (
     <main className="min-h-screen bg-white">
@@ -57,8 +55,8 @@ export default async function IndustryDetailPage({
                 {sidebar.title}
               </h3>
               <ul className="space-y-1">
-                {data.industriesPage.content.industries.map(
-                  (ind: { slug: string; title: string }, i: number) => {
+                {site.industriesPage.content.industries.map(
+                  (ind, i) => {
                     const isActive = ind.slug === slug;
                     return (
                       <li key={i}>
@@ -84,16 +82,14 @@ export default async function IndustryDetailPage({
                 {sidebar.openingHours.title}
               </h3>
               <div className="space-y-3 sm:space-y-4 mb-5 sm:mb-6">
-                {sidebar.openingHours.schedule.map(
-                  (item: { days: string; hours: string }, i: number) => (
+                {sidebar.openingHours.schedule.map((item, i) => (
                     <div key={i}>
                       <h5 className="text-[#000b1e] font-bold text-sm">
                         {item.days}
                       </h5>
                       <p className="text-[#5a7184] text-[13px]">{item.hours}</p>
                     </div>
-                  )
-                )}
+                  ))}
               </div>
               <Link
                 href={sidebar.openingHours.buttonLink}
@@ -147,15 +143,7 @@ export default async function IndustryDetailPage({
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
-                {detail.whatWeDo.cards.map(
-                  (
-                    card: {
-                      image: string;
-                      title: string;
-                      description: string;
-                    },
-                    i: number
-                  ) => (
+                {detail.whatWeDo.cards.map((card, i) => (
                     <div
                       key={i}
                       className="bg-white rounded-xl sm:rounded-[20px] overflow-hidden shadow-sm"
@@ -179,8 +167,7 @@ export default async function IndustryDetailPage({
                         </p>
                       </div>
                     </div>
-                  )
-                )}
+                  ))}
               </div>
             </div>
 
@@ -197,7 +184,7 @@ export default async function IndustryDetailPage({
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
-                {detail.challenges.list.map((item: string, i: number) => (
+                {detail.challenges.list.map((item, i) => (
                   <div
                     key={i}
                     className="bg-[#f8f9fa] border border-gray-100 p-4 sm:p-5 rounded-xl flex items-center"

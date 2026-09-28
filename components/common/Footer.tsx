@@ -11,8 +11,7 @@ import {
   FaFacebookF,
   FaYoutube,
 } from "react-icons/fa6";
-import data from "../../data/dataMapper";
-import { GrowthHiveData } from "../../types/growthHive";
+import { site, type FooterData, type SectionProps } from "@/data";
 
 const getSocialIcon = (iconName: string) => {
   switch (iconName) {
@@ -42,12 +41,17 @@ function FooterHeading({ children }: { children: React.ReactNode }) {
   );
 }
 
-export default function Footer() {
-  const typedData = data as GrowthHiveData;
-  const { footer, global } = typedData;
+export default function Footer({
+  data,
+  className,
+}: SectionProps<FooterData> = {}) {
+  const footer = data ?? site.footer;
+  const { global } = site;
 
   return (
-    <footer className="bg-[#001f3f] text-white mt-auto">
+    <footer
+      className={`bg-[#001f3f] text-white mt-auto ${className ?? ""}`.trim()}
+    >
       <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 pt-10 sm:pt-12 md:pt-14 pb-8 sm:pb-10">
         {/* Brand — full width */}
         <div className="mb-8 sm:mb-10 lg:mb-0 lg:hidden">
@@ -71,9 +75,9 @@ export default function Footer() {
                   key={social.name}
                   href={social.url}
                   aria-label={social.name}
-                  className="size-9 rounded-full border border-white/40 flex items-center justify-center text-white hover:border-[#3BA9F4] hover:text-[#3BA9F4] transition-colors"
+                  className="size-10 rounded-full border border-white/40 flex items-center justify-center text-white hover:border-[#3BA9F4] hover:text-[#3BA9F4] transition-colors"
                 >
-                  <Icon size={14} />
+                  <Icon size={18} />
                 </a>
               );
             })}
@@ -104,9 +108,9 @@ export default function Footer() {
                     key={social.name}
                     href={social.url}
                     aria-label={social.name}
-                    className="w-9 h-9 rounded-full border border-white/40 flex items-center justify-center text-white hover:border-[#3BA9F4] hover:text-[#3BA9F4] transition-colors"
+                    className="w-10 h-10 rounded-full border border-white/40 flex items-center justify-center text-white hover:border-[#3BA9F4] hover:text-[#3BA9F4] transition-colors"
                   >
-                    <Icon size={14} />
+                    <Icon size={18} />
                   </a>
                 );
               })}
@@ -179,24 +183,36 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-[#3BA9F4]/35">
-        <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 py-4 flex flex-col lg:flex-row items-center justify-between gap-3 lg:gap-6 text-xs sm:text-sm">
-          <p className="text-white/80 text-center lg:text-left shrink-0">
+        <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 py-5 sm:py-4 flex flex-col lg:flex-row items-stretch sm:items-center justify-between gap-4 sm:gap-3 lg:gap-6 text-sm">
+          <p className="order-2 lg:order-1 text-white/70 sm:text-white/80 text-xs sm:text-sm text-center lg:text-left shrink-0 pt-4 sm:pt-0 border-t border-white/10 sm:border-0">
             {footer.copyright}
           </p>
 
-          <div className="flex flex-wrap items-center justify-center gap-x-0 gap-y-2 text-white/85">
-            <div className="flex items-center gap-1.5 px-3 sm:px-4">
-              <MapPin size={14} className="text-[#3BA9F4] shrink-0" />
-              <span className="leading-snug whitespace-nowrap">{global.contact.address}</span>
+          <div className="order-1 lg:order-2 flex flex-col sm:flex-row sm:flex-wrap sm:items-center sm:justify-center gap-3 sm:gap-y-2 sm:gap-x-0 text-white/85">
+            <div className="flex items-start sm:items-center gap-3 sm:gap-1.5 sm:px-4">
+              <span className="size-8 sm:size-auto shrink-0 rounded-full bg-[#3BA9F4]/10 sm:bg-transparent flex items-center justify-center">
+                <MapPin size={15} className="text-[#3BA9F4]" />
+              </span>
+              <span className="leading-snug pt-1.5 sm:pt-0">{global.contact.address}</span>
             </div>
-            <div className="flex items-center gap-1.5 px-3 sm:px-4 sm:border-l sm:border-white/30">
-              <Phone size={14} className="text-[#3BA9F4] shrink-0" />
+            <a
+              href={`tel:${global.contact.phone.replace(/\s/g, "")}`}
+              className="flex items-center gap-3 sm:gap-1.5 sm:px-4 sm:border-l sm:border-white/30 hover:text-[#3BA9F4] transition-colors"
+            >
+              <span className="size-8 sm:size-auto shrink-0 rounded-full bg-[#3BA9F4]/10 sm:bg-transparent flex items-center justify-center">
+                <Phone size={15} className="text-[#3BA9F4]" />
+              </span>
               <span className="whitespace-nowrap">{global.contact.phone}</span>
-            </div>
-            <div className="flex items-center gap-1.5 px-3 sm:px-4 sm:border-l sm:border-white/30">
-              <Mail size={14} className="text-[#3BA9F4] shrink-0" />
-              <span className="whitespace-nowrap">{global.contact.email}</span>
-            </div>
+            </a>
+            <a
+              href={`mailto:${global.contact.email}`}
+              className="flex items-center gap-3 sm:gap-1.5 sm:px-4 sm:border-l sm:border-white/30 hover:text-[#3BA9F4] transition-colors min-w-0"
+            >
+              <span className="size-8 sm:size-auto shrink-0 rounded-full bg-[#3BA9F4]/10 sm:bg-transparent flex items-center justify-center">
+                <Mail size={15} className="text-[#3BA9F4]" />
+              </span>
+              <span className="break-all sm:break-normal sm:whitespace-nowrap">{global.contact.email}</span>
+            </a>
           </div>
         </div>
       </div>

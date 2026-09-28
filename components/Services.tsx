@@ -5,8 +5,7 @@ import { FaCode } from "react-icons/fa";
 import { TbHandClick, TbSeo, TbChartBar } from "react-icons/tb";
 import { HiOutlineSpeakerphone, HiOutlineMail } from "react-icons/hi";
 import { motion } from "framer-motion";
-import data from "../data/dataMapper";
-import { GrowthHiveData } from "../types/growthHive";
+import { site, type ServicesData, type SectionProps } from "@/data";
 import Link from "next/link";
 
 const getServiceIcon = (iconName: string, size = 28) => {
@@ -63,12 +62,16 @@ const staggerContainer = {
   },
 };
 
-export default function Services() {
-  const typedData = data as GrowthHiveData;
-  const { services } = typedData;
+export default function Services({
+  data,
+  className,
+}: SectionProps<ServicesData> = {}) {
+  const services = data ?? site.services;
 
   return (
-    <section className="bg-[#001730] text-white py-10 sm:py-12 md:py-16">
+    <section
+      className={`bg-[#001730] text-white py-10 sm:py-12 md:py-16 ${className ?? ""}`.trim()}
+    >
       <motion.div
         variants={staggerContainer}
         initial="hidden"
@@ -117,9 +120,9 @@ export default function Services() {
                 />
 
                 <div className="absolute top-0 right-0 size-14 sm:size-[4.5rem] bg-gradient-to-br from-[#00bfff] to-[#0055ff] rounded-bl-[1.75rem] sm:rounded-bl-[2.5rem] flex items-center justify-center z-10 shadow-lg">
-                  <span className="sm:hidden">{getServiceIcon(service.icon, 22)}</span>
+                  <span className="sm:hidden">{getServiceIcon(service.icon, 28)}</span>
                   <span className="hidden sm:inline-flex">
-                    {getServiceIcon(service.icon, 30)}
+                    {getServiceIcon(service.icon, 38)}
                   </span>
                 </div>
               </div>

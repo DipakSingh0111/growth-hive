@@ -5,22 +5,25 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { BsArrowRight } from "react-icons/bs";
-import data from "../data/dataMapper";
-import { GrowthHiveData } from "../types/growthHive";
+import { site, type CaseStudiesData, type SectionProps } from "@/data";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.5 } }
 };
 
-export default function CaseStudiesSection() {
-  const typedData = data as GrowthHiveData;
-  const caseStudies = typedData.caseStudies;
+export default function CaseStudiesSection({
+  data,
+  className,
+}: SectionProps<CaseStudiesData> = {}) {
+  const caseStudies = data ?? site.caseStudies;
 
   if (!caseStudies) return null;
 
   return (
-    <section className="bg-white py-12 md:py-20">
+    <section
+      className={`bg-white py-12 md:py-20 ${className ?? ""}`.trim()}
+    >
       <div className="max-w-[85rem] mx-auto px-4 md:px-8">
         
         {/* Header */}
@@ -32,7 +35,7 @@ export default function CaseStudiesSection() {
             </span>
             <span className="h-[1.5px] w-16 bg-[#0066ff]" />
           </div>
-          <h2 className="text-4xl md:text-5xl lg:text-5xl xl:text-6xl font-extrabold text-[#001533] tracking-tight leading-tight mb-5 md:whitespace-nowrap">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold text-[#001533] tracking-tight leading-tight mb-5 xl:whitespace-nowrap">
             {caseStudies.heading.main}
             <span className="text-[#0066ff]">{caseStudies.heading.highlight}</span>
           </h2>

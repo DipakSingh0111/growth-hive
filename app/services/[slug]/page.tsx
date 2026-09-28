@@ -3,12 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/dataMapper";
-import { GrowthHiveData } from "@/types/growthHive";
+import { site } from "@/data";
 
 export async function generateStaticParams() {
-  const typedData = data as GrowthHiveData;
-  return typedData.services.list.map((service) => ({
+  return site.services.list.map((service) => ({
     slug: service.slug,
   }));
 }
@@ -19,13 +17,12 @@ export default async function ServiceDetailsPage({
   params: Promise<{ slug: string }>;
 }) {
   const resolvedParams = await params;
-  const typedData = data as GrowthHiveData;
   const slug = resolvedParams.slug;
 
-  const serviceDetail = typedData.services.serviceDetails?.find(
+  const serviceDetail = site.services.serviceDetails.find(
     (s) => s.slug === slug
   );
-  const allServices = typedData.services.list;
+  const allServices = site.services.list;
 
   if (!serviceDetail) {
     return notFound();

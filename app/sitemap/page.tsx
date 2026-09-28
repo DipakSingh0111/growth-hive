@@ -1,11 +1,11 @@
 import React from "react";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
-import data from "@/data/dataMapper";
+import { site } from "@/data";
 import PageBanner from "@/components/common/PageBanner";
 
 export default function SitemapPage() {
-  const { hero, content } = data.sitemapPage;
+  const { hero, content } = site.sitemapPage;
 
   return (
     <main className="min-h-screen bg-white">
@@ -35,7 +35,7 @@ export default function SitemapPage() {
             <div className="h-px bg-[#3BA9F4] w-16" />
           </div>
 
-          <h2 className="text-[2.5rem] md:text-[3.25rem] font-black text-[#000b1e] leading-tight mb-4">
+          <h2 className="text-3xl sm:text-[2.25rem] md:text-[2.75rem] lg:text-[3.25rem] font-black text-[#000b1e] leading-tight mb-4">
             {content.headingMain}
             <span className="text-[#3BA9F4]">{content.headingHighlight}</span>
           </h2>
@@ -47,7 +47,7 @@ export default function SitemapPage() {
 
         {/* Disclaimer Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {content.cards.map((card: any, idx: number) => (
+          {content.cards.map((card, idx) => (
             <div key={idx} className="flex flex-col h-full rounded-[24px] overflow-hidden shadow-lg shadow-gray-200/50">
               {/* Top Header */}
               <div className="bg-[#f0f8ff] py-6 px-6 flex items-center justify-center text-center">
@@ -65,7 +65,7 @@ export default function SitemapPage() {
                 <div className="w-full h-px bg-[#1a3a5c] mb-6" />
 
                 <ul className="space-y-4 flex-1">
-                  {card.bullets.map((bullet: string, bIdx: number) => (
+                  {card.bullets.map((bullet, bIdx) => (
                     <li key={bIdx} className="flex items-start gap-3">
                       <CheckCircle2 size={20} className="text-[#3BA9F4] flex-shrink-0 mt-0.5" />
                       <span className="text-[#a1b8d1] text-[13.5px] leading-relaxed">

@@ -5,8 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { Lightbulb, ArrowRight } from "lucide-react";
 import { FaUsers, FaChartColumn } from "react-icons/fa6";
-import data from "../../data/dataMapper";
-import { GrowthHiveData } from "../../types/growthHive";
+import { site, type AboutUsData, type SectionProps } from "@/data";
 
 const getAboutIcon = (iconName: string) => {
   switch (iconName) {
@@ -69,12 +68,17 @@ const maskStyle: React.CSSProperties = {
   maskRepeat: "no-repeat",
 };
 
-export default function AboutUs() {
-  const typedData = data as GrowthHiveData;
-  const { aboutUs } = typedData;
+export default function AboutUs({
+  data,
+  className,
+  showCta = true,
+}: SectionProps<AboutUsData> & { showCta?: boolean } = {}) {
+  const aboutUs = data ?? site.aboutUs;
 
   return (
-    <section className="bg-white py-10 sm:py-12 md:py-16 overflow-hidden">
+    <section
+      className={`bg-white py-10 sm:py-12 md:py-16 overflow-hidden ${className ?? ""}`.trim()}
+    >
       <motion.div
         variants={staggerContainer}
         initial="hidden"
@@ -158,6 +162,7 @@ export default function AboutUs() {
             ))}
           </motion.div>
 
+          {showCta && (
           <motion.div variants={fadeUp} className="w-full sm:w-auto">
             <Link
               href={aboutUs.cta.href}
@@ -167,6 +172,7 @@ export default function AboutUs() {
               <ArrowRight size={18} className="sm:w-5 sm:h-5" />
             </Link>
           </motion.div>
+          )}
         </motion.div>
       </motion.div>
     </section>

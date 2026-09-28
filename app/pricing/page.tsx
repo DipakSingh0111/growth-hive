@@ -4,8 +4,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/dataMapper";
-import { GrowthHiveData } from "@/types/growthHive";
+import { site } from "@/data";
 import {
   BarChart2,
   Users,
@@ -16,13 +15,23 @@ import {
 } from "lucide-react";
 
 export default function PricingPage() {
-  const typedData = data as GrowthHiveData;
-  const { pricing } = typedData;
+  const { pricing } = site;
 
   if (!pricing) return null;
 
   const renderFeatureIcon = (iconName: string) => {
-    const props = { size: 20, className: "text-[#0066ff] sm:w-6 sm:h-6" };
+    if (iconName.startsWith("/")) {
+      return (
+        <Image
+          src={iconName}
+          alt=""
+          width={32}
+          height={32}
+          className="size-7 sm:size-8 object-contain"
+        />
+      );
+    }
+    const props = { size: 28, className: "text-[#0066ff] sm:w-8 sm:h-8" };
     switch (iconName) {
       case "BarChart2":
         return <BarChart2 {...props} />;
@@ -79,16 +88,16 @@ export default function PricingPage() {
             {pricing.features.map((feature, idx) => (
               <div
                 key={idx}
-                className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 text-center sm:text-left"
+                className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 text-center sm:text-left"
               >
-                <div className="size-11 sm:size-12 rounded-full bg-[#e5f0ff] flex items-center justify-center shrink-0">
+                <div className="size-14 sm:size-16 rounded-full bg-[#e5f0ff] flex items-center justify-center shrink-0">
                   {renderFeatureIcon(feature.icon)}
                 </div>
                 <div className="flex flex-col min-w-0">
-                  <span className="text-[#001730] font-bold text-xs sm:text-sm leading-tight">
+                  <span className="text-[#001730] font-bold text-sm sm:text-base leading-tight">
                     {feature.title}
                   </span>
-                  <span className="text-[#5a6b82] text-[11px] sm:text-xs font-medium">
+                  <span className="text-[#5a6b82] text-xs sm:text-sm font-medium">
                     {feature.subtitle}
                   </span>
                 </div>
@@ -97,14 +106,14 @@ export default function PricingPage() {
           </div>
 
           {/* Pricing Cards Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-6 lg:gap-8 items-stretch justify-center max-w-[1200px] mx-auto pt-4 sm:pt-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-6 lg:gap-8 items-stretch justify-center pt-4 sm:pt-6">
             {pricing.plans.map((plan, index) => {
               const isPopular = plan.isPopular;
 
               return (
                 <div
                   key={index}
-                  className={`relative flex flex-col w-full max-w-[340px] sm:max-w-[320px] mx-auto rounded-[40px] sm:rounded-[60px] bg-white transition-all duration-300 h-full ${
+                  className={`relative flex flex-col w-full max-w-[340px] sm:max-w-none mx-auto rounded-[40px] sm:rounded-[60px] bg-white transition-all duration-300 h-full ${
                     isPopular
                       ? "z-10 shadow-[0_20px_50px_rgba(0,102,255,0.15)] ring-4 ring-[#0066ff]/20 sm:-translate-y-2"
                       : "shadow-xl border border-gray-100 hover:-translate-y-2"

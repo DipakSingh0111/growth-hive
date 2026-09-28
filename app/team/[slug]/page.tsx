@@ -2,12 +2,12 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import * as Icons from "lucide-react";
-import data from "@/data/dataMapper";
+import { site } from "@/data";
 import { notFound } from "next/navigation";
 import PageBanner from "@/components/common/PageBanner";
 
 export async function generateStaticParams() {
-  return data.teamPage.content.members.map((member: { slug: string }) => ({
+  return site.teamPage.content.members.map((member) => ({
     slug: member.slug,
   }));
 }
@@ -18,9 +18,7 @@ export default async function TeamDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const member = data.teamPage.content.members.find(
-    (m: { slug: string }) => m.slug === slug
-  );
+  const member = site.teamPage.content.members.find((m) => m.slug === slug);
 
   if (!member) {
     notFound();
@@ -28,7 +26,7 @@ export default async function TeamDetailPage({
 
   const { details } = member;
   const contactCount = details.contact.length;
-  const dh = data.teamPage.detailHero;
+  const dh = site.teamPage.detailHero;
 
   return (
     <main className="min-h-screen bg-white">
@@ -47,12 +45,12 @@ export default async function TeamDetailPage({
       />
 
       {/* Main Content */}
-      <section className="pt-8 sm:pt-12 pb-12 sm:pb-16 max-w-[75rem] mx-auto px-4 sm:px-6 md:px-8">
+      <section className="pt-8 sm:pt-12 pb-12 sm:pb-16 max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
         {/* Top Section */}
         <div className="flex flex-col lg:flex-row gap-8 sm:gap-12 lg:gap-16 mb-6 sm:mb-8">
           {/* Left Info */}
           <div className="lg:w-1/2 flex flex-col justify-center order-2 lg:order-1">
-            <h2 className="text-[1.75rem] sm:text-4xl md:text-[3.5rem] lg:text-[4rem] font-black text-[#000b1e] leading-[1.1] mb-1 sm:mb-2">
+            <h2 className="text-[1.75rem] sm:text-4xl md:text-5xl lg:text-[3.5rem] xl:text-[4rem] font-black text-[#000b1e] leading-[1.1] mb-1 sm:mb-2">
               {member.firstName}{" "}
               <span className="text-[#3BA9F4]">{member.lastName}</span>
             </h2>
@@ -72,11 +70,7 @@ export default async function TeamDetailPage({
 
             {/* Contact — 1 col mobile, 2 col sm+ */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 sm:gap-x-8">
-              {details.contact.map(
-                (
-                  item: { icon: string; label: string; value: string },
-                  i: number
-                ) => {
+              {details.contact.map((item, i) => {
                   const IconComp = (Icons as any)[item.icon] || Icons.Info;
                   const isLastMobile = i === contactCount - 1;
                   const isLastDesktopRow = i >= contactCount - 2;
@@ -112,13 +106,13 @@ export default async function TeamDetailPage({
 
           {/* Right Image — show first on mobile */}
           <div className="lg:w-1/2 order-1 lg:order-2">
-            <div className="relative rounded-2xl sm:rounded-[24px] overflow-hidden bg-[#001f3f] aspect-[4/5] sm:aspect-[4/5] md:aspect-auto md:h-[520px] lg:h-[600px] w-full max-w-[420px] sm:max-w-[500px] mx-auto shadow-xl sm:shadow-2xl">
+            <div className="relative rounded-2xl sm:rounded-[24px] overflow-hidden aspect-[4/5] sm:aspect-[4/5] md:aspect-auto md:h-[480px] lg:h-[600px] w-full max-w-[420px] sm:max-w-[460px] lg:max-w-[560px] xl:max-w-[600px] mx-auto lg:mr-0 shadow-xl sm:shadow-2xl">
               <Image
                 src={member.image}
                 alt={member.name}
                 fill
                 sizes="(max-width: 1024px) 90vw, 500px"
-                className="object-cover opacity-90 mix-blend-luminosity hover:mix-blend-normal transition-all duration-500"
+                className="object-cover"
                 unoptimized
               />
               <div className="absolute top-0 right-0 h-full w-9 sm:w-[50px] bg-[#3BA9F4] rounded-l-xl sm:rounded-l-[16px] flex items-center justify-center pointer-events-none">
@@ -135,9 +129,9 @@ export default async function TeamDetailPage({
           {/* About Me */}
           <div className="md:pr-8 lg:pr-12 xl:pr-16 md:border-r md:border-gray-200 pb-8 md:pb-0 border-b md:border-b-0 border-gray-100">
             <h3 className="text-lg sm:text-xl md:text-2xl lg:text-[2rem] font-bold text-[#000b1e] mb-3 sm:mb-4">
-              {data.teamPage.detailHero.aboutMain}
+              {dh.aboutMain}
               <span className="text-[#3BA9F4]">
-                {data.teamPage.detailHero.aboutHighlight}
+                {dh.aboutHighlight}
               </span>
             </h3>
             <p className="text-[#5a7184] text-sm sm:text-[15px] leading-relaxed">
@@ -148,15 +142,14 @@ export default async function TeamDetailPage({
           {/* Key Skills */}
           <div className="md:pl-8 lg:pl-12 xl:pl-16">
             <h3 className="text-lg sm:text-xl md:text-2xl lg:text-[2rem] font-bold text-[#000b1e] mb-5 sm:mb-6 md:mb-8">
-              {data.teamPage.detailHero.skillsMain}
+              {dh.skillsMain}
               <span className="text-[#3BA9F4]">
-                {data.teamPage.detailHero.skillsHighlight}
+                {dh.skillsHighlight}
               </span>
             </h3>
 
             <div className="space-y-5 sm:space-y-6">
-              {details.skills.map(
-                (skill: { name: string; percentage: number }, i: number) => (
+              {details.skills.map((skill, i) => (
                   <div key={i} className="w-full">
                     <div className="flex justify-between items-center mb-2.5 gap-3">
                       <span className="text-[13px] sm:text-[14px] font-bold text-[#000b1e] leading-snug">
@@ -175,8 +168,7 @@ export default async function TeamDetailPage({
                       </div>
                     </div>
                   </div>
-                )
-              )}
+                ))}
             </div>
           </div>
         </div>

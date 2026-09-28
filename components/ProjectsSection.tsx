@@ -13,8 +13,7 @@ import {
   Utensils,
   Plane,
 } from "lucide-react";
-import data from "../data/dataMapper";
-import { GrowthHiveData } from "../types/growthHive";
+import { site, type ProjectsData, type SectionProps } from "@/data";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 20 },
@@ -40,14 +39,18 @@ function getCategoryIcon(iconName: string, size = 14) {
   }
 }
 
-export default function ProjectsSection() {
-  const typedData = data as GrowthHiveData;
-  const projects = typedData.projects;
+export default function ProjectsSection({
+  data,
+  className,
+}: SectionProps<ProjectsData> = {}) {
+  const projects = data ?? site.projects;
 
   if (!projects) return null;
 
   return (
-    <section className="bg-white pt-6 sm:pt-8 md:pt-12 pb-10 sm:pb-14 md:pb-20">
+    <section
+      className={`bg-white pt-6 sm:pt-8 md:pt-12 pb-10 sm:pb-14 md:pb-20 ${className ?? ""}`.trim()}
+    >
       <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
         {/* Header */}
         <div className="text-center max-w-4xl mx-auto mb-6 sm:mb-8 md:mb-12 px-1">
@@ -59,7 +62,7 @@ export default function ProjectsSection() {
             <span className="h-px sm:h-[1.5px] w-8 sm:w-12 md:w-16 bg-[#0066ff] shrink-0" />
           </div>
 
-          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold text-[#001533] tracking-tight leading-[1.2] mb-2 sm:mb-3 lg:whitespace-nowrap">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-extrabold text-[#001533] tracking-tight leading-[1.2] mb-2 sm:mb-3 xl:whitespace-nowrap">
             {projects.heading.main}
             <span className="text-[#0066ff]">{projects.heading.highlight}</span>
           </h2>
@@ -90,9 +93,9 @@ export default function ProjectsSection() {
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
 
-                <div className="absolute top-3 left-3 sm:top-4 sm:left-4 bg-[#0055ff] text-white px-3 sm:px-4 py-1 sm:py-1.5 rounded-full flex items-center gap-1.5 sm:gap-2 shadow-md">
-                  {getCategoryIcon(project.icon, 12)}
-                  <span className="text-[10px] sm:text-xs font-bold tracking-wider">
+                <div className="absolute top-3 left-3 sm:top-4 sm:left-4 bg-[#0055ff] text-white px-4 sm:px-5 py-1.5 sm:py-2 rounded-full flex items-center gap-2 shadow-md">
+                  {getCategoryIcon(project.icon, 16)}
+                  <span className="text-xs sm:text-sm font-bold tracking-wider">
                     {project.category}
                   </span>
                 </div>

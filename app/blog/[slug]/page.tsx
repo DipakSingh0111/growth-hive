@@ -6,11 +6,10 @@ import {
   User,
   CheckCircle2,
   Search,
-  Link as LinkIcon,
 } from "lucide-react";
-import { FaFacebookF, FaLinkedinIn, FaXTwitter } from "react-icons/fa6";
-import data from "../../../data/dataMapper";
+import { site } from "@/data";
 import PageBanner from "@/components/common/PageBanner";
+import ShareButtons from "@/components/common/ShareButtons";
 
 // Helper to generate a URL-friendly slug from a title
 const generateSlug = (title: string) => {
@@ -20,13 +19,19 @@ const generateSlug = (title: string) => {
     .replace(/(^-|-$)+/g, "");
 };
 
+export async function generateStaticParams() {
+  return site.blog.posts.map((post) => ({
+    slug: generateSlug(post.title),
+  }));
+}
+
 export default async function BlogDetailsPage({
   params,
 }: {
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const posts = data.blog.posts;
+  const posts = site.blog.posts;
 
   // Find the requested post by slug, fallback to the first post if not found
   const post = posts.find((p) => generateSlug(p.title) === slug) || posts[0];
@@ -55,7 +60,7 @@ export default async function BlogDetailsPage({
           {/* LEFT COLUMN - BLOG CONTENT */}
           <div className="lg:w-[70%]">
             {/* Featured Image */}
-            <div className="relative w-full h-[350px] md:h-[500px] rounded-[20px] overflow-hidden mb-8">
+            <div className="relative w-full h-[260px] sm:h-[340px] md:h-[420px] lg:h-[500px] rounded-[20px] overflow-hidden mb-8">
               <Image
                 src={post.image}
                 alt={post.title}
@@ -95,12 +100,12 @@ export default async function BlogDetailsPage({
   <h3 className="text-[22px] font-bold text-[#3BA9F4] mb-4 mt-10">{post.content?.heading1}</h3>
   <p className="mb-6 leading-relaxed text-[15px]">{post.content?.paragraph1}</p>
   <div className="w-full h-[250px] md:h-[350px] relative rounded-[20px] overflow-hidden my-8">
-    <Image src={post.content?.secondaryImage || "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1000&q=80"} alt="Strategy" fill className="object-cover" unoptimized />
+    <Image src={post.content?.secondaryImage || "/images/image_13.jpg"} alt="Strategy" fill className="object-cover" unoptimized />
   </div>
   <h3 className="text-[22px] font-bold text-[#000b1e] mb-4">{post.content?.heading2}</h3>
   <p className="mb-4 text-[15px]">{post.content?.paragraph2}</p>
   <ul className="list-none pl-0 mb-8 space-y-3">
-    {post.content?.list?.map((item: any, i: any) => (
+    {post.content?.list?.map((item, i) => (
       <li key={i} className="flex items-start gap-3">
         <CheckCircle2 className="text-[#3BA9F4] flex-shrink-0 mt-0.5" size={20} />
         <span className="text-[#000b1e] font-medium text-[15px]">{item}</span>
@@ -128,27 +133,13 @@ export default async function BlogDetailsPage({
                   </span>
                 ))}
               </div>
-              <div className="flex items-center gap-3 shrink-0">
-                <span className="font-bold text-[#000b1e] mr-2">Share:</span>
-                <button className="w-8 h-8 rounded-full bg-[#3BA9F4] text-white flex items-center justify-center hover:bg-[#000b1e] transition-colors">
-                  <FaFacebookF size={14} />
-                </button>
-                <button className="w-8 h-8 rounded-full bg-[#3BA9F4] text-white flex items-center justify-center hover:bg-[#000b1e] transition-colors">
-                  <FaLinkedinIn size={14} />
-                </button>
-                <button className="w-8 h-8 rounded-full bg-[#3BA9F4] text-white flex items-center justify-center hover:bg-[#000b1e] transition-colors">
-                  <FaXTwitter size={14} />
-                </button>
-                <button className="w-8 h-8 rounded-full bg-[#3BA9F4] text-white flex items-center justify-center hover:bg-[#000b1e] transition-colors">
-                  <LinkIcon size={14} />
-                </button>
-              </div>
+              <ShareButtons title={post.title} />
             </div>
 
             {/* Author Box */}
             <div className="bg-[#f8f9fa] rounded-2xl p-8 flex flex-col sm:flex-row items-center sm:items-start gap-6 mb-12">
               <Image
-                src={post.author?.image || "https://i.pravatar.cc/150?u=priya"}
+                src={post.author?.image || "/images/image_12.jpg"}
 alt={post.author?.name}
 width={80}
 height={80}
@@ -168,7 +159,7 @@ unoptimized
                 {post.comments?.length || 0} Comments
               </h3>
               <div className="space-y-6">
-                {post.comments?.map((comment: any, i: number) => (
+                {post.comments?.map((comment, i) => (
                   <React.Fragment key={i}>
                     <div className="flex gap-4">
                       <Image
@@ -208,11 +199,11 @@ unoptimized
           </div>
 
           {/* RIGHT COLUMN - SIDEBAR */}
-          <div className="lg:w-[30%] space-y-12 pt-4 sticky top-[150px] self-start z-0">
+          <div className="w-full lg:w-[30%] space-y-10 lg:space-y-12 pt-4 lg:sticky lg:top-[150px] self-start z-0">
             {/* Latest Posts */}
             <div>
               <h3 className="text-[19px] font-bold text-[#000b1e] mb-5">
-                {data.blog.sidebar?.latestPostsTitle || "Latest Posts"}
+                {site.blog.sidebar?.latestPostsTitle || "Latest Posts"}
               </h3>
               <div className="space-y-6">
                 {latestPosts.map((latestPost, i) => (
@@ -247,10 +238,10 @@ unoptimized
             {/* Categories */}
             <div>
               <h3 className="text-[19px] font-bold text-[#000b1e] mb-5">
-                {data.blog.sidebar?.categoriesTitle || "Categories"}
+                {site.blog.sidebar?.categoriesTitle || "Categories"}
               </h3>
               <ul className="space-y-4">
-                {data.blog.categories?.map((cat: any, i: number) => {
+                {site.blog.categories?.map((cat, i) => {
                   const matchedPost =
                     posts.find(
                       (p) =>
@@ -286,10 +277,10 @@ unoptimized
             {/* Popular Tags */}
             <div>
               <h3 className="text-[19px] font-bold text-[#000b1e] mb-5">
-                {data.blog.sidebar?.popularTagsTitle || "Popular Tags"}
+                {site.blog.sidebar?.popularTagsTitle || "Popular Tags"}
               </h3>
               <div className="flex flex-wrap gap-2.5">
-                {data.blog.popularTags?.map((tag: string, i: number) => {
+                {site.blog.popularTags?.map((tag, i) => {
                   const matchedPost =
                     posts.find(
                       (p) =>

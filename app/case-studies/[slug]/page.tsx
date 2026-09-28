@@ -3,12 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/dataMapper";
-import { GrowthHiveData } from "@/types/growthHive";
+import { site } from "@/data";
 
 export async function generateStaticParams() {
-  const typedData = data as GrowthHiveData;
-  return typedData.caseStudies.list.map((study) => ({
+  return site.caseStudies.list.map((study) => ({
     slug: study.slug,
   }));
 }
@@ -19,10 +17,9 @@ export default async function CaseStudyDetailsPage({
   params: Promise<{ slug: string }>;
 }) {
   const resolvedParams = await params;
-  const typedData = data as GrowthHiveData;
   const slug = resolvedParams.slug;
 
-  const caseStudy = typedData.caseStudies.caseStudyDetails?.find(
+  const caseStudy = site.caseStudies.caseStudyDetails.find(
     (c) => c.slug === slug
   );
 

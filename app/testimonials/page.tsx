@@ -2,14 +2,12 @@
 
 import React, { useState, useRef, useEffect } from "react";
 import PageBanner from "@/components/common/PageBanner";
-import data from "@/data/dataMapper";
-import { GrowthHiveData } from "@/types/growthHive";
+import { site } from "@/data";
 import Image from "next/image";
-import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
+import { FaChevronLeft, FaChevronRight, FaStar } from "react-icons/fa";
 
 export default function TestimonialsPage() {
-  const typedData = data as GrowthHiveData;
-  const testimonials = typedData.testimonials;
+  const testimonials = site.testimonials;
   
   const [currentPage, setCurrentPage] = useState(0);
   const itemsPerPage = 4; // Showing 4 items per page for the grid
@@ -31,10 +29,7 @@ export default function TestimonialsPage() {
       return;
     }
     
-    if (gridRef.current) {
-      const topPos = gridRef.current.getBoundingClientRect().top + window.scrollY - 180;
-      window.scrollTo({ top: topPos, behavior: 'smooth' });
-    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }, [currentPage]);
 
   if (!testimonials) return null;
@@ -63,7 +58,7 @@ export default function TestimonialsPage() {
       />
 
       <section className="py-16 md:py-24 bg-[#f8f9fc]">
-        <div className="max-w-[1200px] mx-auto px-4 md:px-8 text-center">
+        <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 text-center">
           
           {/* Header */}
           <div className="mb-14">
@@ -84,7 +79,7 @@ export default function TestimonialsPage() {
             {visibleTestimonials.map((testimonial, index) => (
               <div 
                 key={index}
-                className="group bg-white rounded-[10px] p-8 md:p-10 flex flex-col md:flex-row items-center md:items-start gap-6 border-l-[6px] border-[#0066ff] hover:bg-[#001730] transition-colors duration-300 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-xl"
+                className="group bg-white rounded-[10px] p-6 sm:p-8 lg:p-10 flex flex-col lg:flex-row items-center lg:items-start text-center lg:text-left gap-5 lg:gap-6 border-l-[6px] border-[#0066ff] hover:bg-[#001730] transition-colors duration-300 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-xl"
               >
                 {/* Avatar */}
                 <div className="w-[100px] h-[100px] rounded-full overflow-hidden flex-shrink-0 border-4 border-white shadow-sm">
@@ -102,6 +97,12 @@ export default function TestimonialsPage() {
                   <p className="text-[#5a6b82] group-hover:text-gray-200 text-[15px] leading-[1.8] mb-5 font-medium transition-colors duration-300">
                     {testimonial.quote}
                   </p>
+
+                  <div className="flex items-center justify-center lg:justify-start gap-1 mb-3">
+                    {[...Array(testimonial.rating || 5)].map((_, i) => (
+                      <FaStar key={i} className="text-[#fbbf24] text-lg" />
+                    ))}
+                  </div>
                   
                   {/* Name & Role */}
                   <h4 className="text-[#001730] group-hover:text-white font-extrabold text-[19px] mb-1 transition-colors duration-300">

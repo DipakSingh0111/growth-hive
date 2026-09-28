@@ -1,21 +1,17 @@
 "use client";
 
 import React from "react";
-import data from "@/data/dataMapper";
-import { GrowthHiveData } from "@/types/growthHive";
+import { site } from "@/data";
 import LegalPageLayout from "@/components/common/LegalPageLayout";
 
 export default function CookiePolicyPage() {
-  const typedData = data as GrowthHiveData;
-  const pageData = typedData.legalPages?.["cookie-policy"];
-
-  if (!pageData) return null;
+  const pageData = site.legalPages["cookie-policy"];
 
   return (
-    <LegalPageLayout 
-      pageId="cookie-policy" 
-      data={pageData} 
-      breadcrumbLabel="Cookie Policy" 
+    <LegalPageLayout
+      pageId="cookie-policy"
+      data={pageData}
+      breadcrumbLabel="Cookie Policy"
     />
   );
 }

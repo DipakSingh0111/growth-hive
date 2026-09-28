@@ -3,11 +3,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import * as Icons from "lucide-react";
-import data from "@/data/dataMapper";
+import { site } from "@/data";
 import PageBanner from "@/components/common/PageBanner";
 
 export default function IndustriesPage() {
-  const { hero, content } = data.industriesPage;
+  const { hero, content } = site.industriesPage;
 
   return (
     <main className="min-h-screen bg-[#f8f9fa]">
@@ -36,7 +36,7 @@ export default function IndustriesPage() {
             <div className="h-px bg-[#3BA9F4] w-6 sm:w-10 md:w-16 shrink-0" />
           </div>
 
-          <h2 className="text-[#000b1e] text-2xl sm:text-3xl md:text-[3rem] lg:text-[3.25rem] font-black leading-[1.2] mb-3 sm:mb-5 lg:whitespace-nowrap">
+          <h2 className="text-[#000b1e] text-2xl sm:text-3xl md:text-[2.5rem] lg:text-[3.25rem] font-black leading-[1.2] mb-3 sm:mb-5 xl:whitespace-nowrap">
             {content.heading.main}
             <span className="text-[#3BA9F4]">{content.heading.highlight}</span>
           </h2>
@@ -48,7 +48,7 @@ export default function IndustriesPage() {
 
         {/* Industries Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 lg:gap-8">
-          {content.industries.map((industry: any, index: any) => {
+          {content.industries.map((industry, index) => {
             const IconComponent =
               (Icons as any)[industry.icon] || Icons.HelpCircle;
 
