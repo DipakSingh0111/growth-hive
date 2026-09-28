@@ -4,7 +4,7 @@ import React, { useState, useRef, useEffect } from "react";
 import PageBanner from "@/components/common/PageBanner";
 import { site } from "@/data";
 import Image from "next/image";
-import { FaChevronLeft, FaChevronRight, FaStar } from "react-icons/fa";
+import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
 export default function TestimonialsPage() {
   const testimonials = site.testimonials;
@@ -97,13 +97,6 @@ export default function TestimonialsPage() {
                   <p className="text-[#5a6b82] group-hover:text-gray-200 text-[15px] leading-[1.8] mb-5 font-medium transition-colors duration-300">
                     {testimonial.quote}
                   </p>
-
-                  <div className="flex items-center justify-center lg:justify-start gap-1 mb-3">
-                    {[...Array(testimonial.rating || 5)].map((_, i) => (
-                      <FaStar key={i} className="text-[#fbbf24] text-lg" />
-                    ))}
-                  </div>
-                  
                   {/* Name & Role */}
                   <h4 className="text-[#001730] group-hover:text-white font-extrabold text-[19px] mb-1 transition-colors duration-300">
                     {testimonial.name}
