@@ -55,7 +55,7 @@ export default async function BlogDetailsPage({
       />
 
       {/* Main Content Area */}
-      <section className="max-w-[85rem] mx-auto px-4 md:px-8 py-16">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: max-w-[85rem] mx-auto px-4 md:px-8">
         <div className="flex flex-col lg:flex-row gap-12 lg:gap-16">
           {/* LEFT COLUMN - BLOG CONTENT */}
           <div className="lg:w-[70%]">
@@ -153,49 +153,7 @@ unoptimized
               </div>
             </div>
 
-            {/* Comments */}
-            <div>
-              <h3 className="text-[22px] font-bold text-[#3BA9F4] mb-8">
-                {post.comments?.length || 0} Comments
-              </h3>
-              <div className="space-y-6">
-                {post.comments?.map((comment, i) => (
-                  <React.Fragment key={i}>
-                    <div className="flex gap-4">
-                      <Image
-                        src={comment.image}
-                        alt={comment.name}
-                        width={50}
-                        height={50}
-                        className="rounded-full object-cover self-start shrink-0"
-                        unoptimized
-                      />
-                      <div className="flex-1">
-                        <div className="flex justify-between items-start mb-2">
-                          <div>
-                            <h5 className="font-bold text-[#000b1e] text-[15px]">
-                              {comment.name}
-                            </h5>
-                            <span className="text-[#5a7184] text-[12px] font-medium">
-                              {comment.date}
-                            </span>
-                          </div>
-                          <button className="text-[#3BA9F4] font-bold text-[13px] hover:underline">
-                            Reply
-                          </button>
-                        </div>
-                        <p className="text-[#5a7184] text-[14px]">
-                          {comment.text}
-                        </p>
-                      </div>
-                    </div>
-                    {i < post.comments.length - 1 && (
-                      <div className="h-px bg-gray-100 w-full" />
-                    )}
-                  </React.Fragment>
-                ))}
-              </div>
-            </div>
+
           </div>
 
           {/* RIGHT COLUMN - SIDEBAR */}
@@ -274,32 +232,7 @@ unoptimized
               </ul>
             </div>
 
-            {/* Popular Tags */}
-            <div>
-              <h3 className="text-[19px] font-bold text-[#000b1e] mb-5">
-                {site.blog.sidebar?.popularTagsTitle || "Popular Tags"}
-              </h3>
-              <div className="flex flex-wrap gap-2.5">
-                {site.blog.popularTags?.map((tag, i) => {
-                  const matchedPost =
-                    posts.find(
-                      (p) =>
-                        p.category.toLowerCase().includes(tag.toLowerCase()) ||
-                        tag.toLowerCase().includes(p.category.toLowerCase()),
-                    ) || posts[0];
 
-                  return (
-                    <Link
-                      href={`/blog/${generateSlug(matchedPost.title)}`}
-                      key={i}
-                      className="bg-[#f2f8ff] text-[#5a7184] hover:bg-[#3BA9F4] hover:text-white transition-colors text-[12px] font-semibold px-4 py-2 rounded-full border border-transparent"
-                    >
-                      {tag}
-                    </Link>
-                  );
-                })}
-              </div>
-            </div>
           </div>
         </div>
       </section>

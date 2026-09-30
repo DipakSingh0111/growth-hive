@@ -56,11 +56,12 @@ export default function PricingPage() {
         }
         breadcrumbs={[
           { label: "Home", href: "/" },
+          { label: "Services", href: "/services" },
           { label: "Pricing" },
         ]}
       />
 
-      <section className="py-8 sm:py-12 md:py-20 bg-white overflow-hidden">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: md: sm: md: bg-white overflow-hidden">
         <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
           {/* Header */}
           <div className="flex flex-col items-center text-center mb-6 sm:mb-8 md:mb-10">

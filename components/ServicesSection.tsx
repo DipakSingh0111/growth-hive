@@ -44,7 +44,7 @@ export default function ServicesSection({
 
   return (
     <section
-      className={`bg-white py-10 sm:py-14 md:py-24 ${className ?? ""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 bg-white sm: md: sm: md: ${className ??""}`.trim()}
     >
       <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
         {/* Header */}
@@ -104,7 +104,7 @@ export default function ServicesSection({
 
                 <Link
                   href={`/services/${service.slug}`}
-                  className="inline-flex items-center gap-2 text-[#0099ff] font-bold text-sm hover:text-[#001f3f] transition-colors mt-auto w-fit"
+                  className="inline-flex items-center justify-center gap-2 border border-[#0099ff] text-[#0099ff] font-bold text-sm hover:text-white hover:bg-[#0099ff] px-5 py-2 rounded-full transition-all duration-300 mt-auto w-fit shadow-sm"
                 >
                   Read More <BsArrowRight size={16} className="font-bold stroke-[1]" />
                 </Link>

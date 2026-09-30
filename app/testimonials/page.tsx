@@ -53,11 +53,12 @@ export default function TestimonialsPage() {
         title="Testimonials"
         breadcrumbs={[
           { label: "Home", href: "/" },
+          { label: "About", href: "/about" },
           { label: "Testimonials" },
         ]}
       />
 
-      <section className="py-16 md:py-24 bg-[#f8f9fc]">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: md: md: bg-[#f8f9fc]">
         <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 text-center">
           
           {/* Header */}

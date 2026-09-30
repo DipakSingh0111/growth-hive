@@ -25,7 +25,7 @@ export default function IndustriesPage() {
       />
 
       {/* Main Content */}
-      <section className="pt-8 sm:pt-12 md:pt-16 pb-14 sm:pb-20 md:pb-28 px-4 sm:px-6 md:px-8 max-w-[85rem] mx-auto text-center">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: md: sm: md: px-4 sm:px-6 md:px-8 max-w-[85rem] mx-auto text-center">
         {/* Section Header */}
         <div className="mb-8 sm:mb-12 md:mb-16 max-w-4xl mx-auto flex flex-col items-center px-1">
           <div className="flex items-center justify-center gap-2 sm:gap-3 md:gap-4 mb-3 sm:mb-4">

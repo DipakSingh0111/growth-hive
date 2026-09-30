@@ -22,7 +22,7 @@ export default function CaseStudiesSection({
 
   return (
     <section
-      className={`bg-white py-12 md:py-20 ${className ?? ""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 bg-white md: ${className ??""}`.trim()}
     >
       <div className="max-w-[85rem] mx-auto px-4 md:px-8">
         

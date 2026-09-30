@@ -54,7 +54,7 @@ export default function Team({
 
   return (
     <section
-      className={`bg-[#000b1e] text-white pt-8 sm:pt-10 md:pt-12 pb-10 sm:pb-12 md:pb-16 ${className ?? ""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 bg-[#000b1e] text-white sm: md: sm: md: ${className ??""}`.trim()}
     >
       <motion.div
         variants={staggerContainer}

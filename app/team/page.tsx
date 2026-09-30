@@ -20,12 +20,13 @@ export default function TeamPage() {
         }
         breadcrumbs={[
           { label: hero.breadcrumb[0], href: "/" },
+          { label: "About", href: "/about" },
           { label: hero.breadcrumb[1] },
         ]}
       />
 
       {/* Main Team Section */}
-      <section className="pt-8 sm:pt-12 md:pt-16 pb-10 sm:pb-12 md:pb-16 px-4 sm:px-6 md:px-8 max-w-[85rem] mx-auto text-center">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: md: sm: md: px-4 sm:px-6 md:px-8 max-w-[85rem] mx-auto text-center">
         {/* Section Header */}
         <div className="mb-8 sm:mb-10 md:mb-12 max-w-4xl mx-auto flex flex-col items-center">
           <div className="flex items-center justify-center gap-2.5 sm:gap-4 mb-3 sm:mb-4">

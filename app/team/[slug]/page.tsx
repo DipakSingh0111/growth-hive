@@ -39,13 +39,14 @@ export default async function TeamDetailPage({
         }
         breadcrumbs={[
           { label: dh.breadcrumbHome, href: "/" },
+          { label: "About", href: "/about" },
           { label: dh.breadcrumbTeam, href: "/team" },
           { label: member.name },
         ]}
       />
 
       {/* Main Content */}
-      <section className="pt-8 sm:pt-12 pb-12 sm:pb-16 max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: sm: max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
         {/* Top Section */}
         <div className="flex flex-col lg:flex-row gap-8 sm:gap-12 lg:gap-16 mb-6 sm:mb-8">
           {/* Left Info */}

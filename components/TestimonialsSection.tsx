@@ -20,7 +20,7 @@ export default function TestimonialsSection({
 
   return (
     <section
-      className={`bg-[#f7f9fc] py-10 md:py-12 overflow-hidden ${className ?? ""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 bg-[#f7f9fc] md: overflow-hidden ${className ??""}`.trim()}
     >
       <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
         {/* Header */}

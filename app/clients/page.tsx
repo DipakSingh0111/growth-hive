@@ -69,11 +69,12 @@ export default function ClientsPage() {
         }
         breadcrumbs={[
           { label: "Home", href: "/" },
+          { label: "Services", href: "/services" },
           { label: "Clients" },
         ]}
       />
 
-      <section className="pt-8 sm:pt-10 md:pt-14 pb-10 sm:pb-14 md:pb-24 bg-white">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: md: sm: md: bg-white">
         <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
           {/* Top Section */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-16 items-center mb-10 sm:mb-14 md:mb-20">
@@ -123,7 +124,7 @@ export default function ClientsPage() {
                   key={index}
                   className="bg-white border border-gray-100 rounded-lg sm:rounded-xl flex items-center justify-center p-3 sm:p-4 h-[72px] sm:h-[90px] md:h-[100px] shadow-sm hover:shadow-md transition-shadow duration-300 group cursor-pointer"
                 >
-                  <div className="relative w-full max-w-[100px] sm:max-w-[110px] h-8 sm:h-[45px] opacity-70 group-hover:opacity-100 transition-opacity duration-300">
+                  <div className="relative w-full max-w-[120px] sm:max-w-[140px] h-10 sm:h-[55px] opacity-70 group-hover:opacity-100 transition-opacity duration-300">
                     <Image
                       src={logo.src}
                       alt={logo.alt}

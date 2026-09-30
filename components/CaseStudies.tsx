@@ -28,7 +28,7 @@ export default function CaseStudies({
 
   return (
     <section
-      className={`bg-[#f8f9fa] pt-10 sm:pt-12 pb-6 sm:pb-8 ${className ?? ""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 bg-[#f8f9fa] sm: sm: ${className ??""}`.trim()}
     >
       <motion.div 
         variants={staggerContainer}

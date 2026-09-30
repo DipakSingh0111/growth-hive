@@ -21,7 +21,7 @@ export default function GetAQuotePage() {
         ]}
       />
 
-      <section className="py-12 md:py-16 bg-white overflow-hidden">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: md: md: bg-white overflow-hidden">
         <div className="max-w-[85rem] mx-auto px-4 md:px-8">
           
           <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">

@@ -1791,8 +1791,8 @@
                     "Monthly Performance Report"
                   ],
                   "button": {
-                    "label": "Get Started",
-                    "href": "/get-a-quote"
+                    "label": "Enquire Now",
+                    "href": "/contact"
                   }
                 },
                 {
@@ -1810,8 +1810,8 @@
                     "Google Ads Management"
                   ],
                   "button": {
-                    "label": "Get Started",
-                    "href": "/get-a-quote",
+                    "label": "Enquire Now",
+                    "href": "/contact",
                     "primary": true
                   }
                 },
@@ -1829,8 +1829,8 @@
                     "Google & Meta Ads Management"
                   ],
                   "button": {
-                    "label": "Get Started",
-                    "href": "/get-a-quote"
+                    "label": "Enquire Now",
+                    "href": "/contact"
                   }
                 },
                 {
@@ -1846,7 +1846,7 @@
                     "Dedicated Team"
                   ],
                   "button": {
-                    "label": "Contact Us",
+                    "label": "Enquire Now",
                     "href": "/contact"
                   }
                 }
@@ -1932,8 +1932,8 @@
                   "href": "/disclaimer"
                 },
                 {
-                  "label": "Sitemap",
-                  "href": "/sitemap"
+                  "label": "Thank You",
+                  "href": "/thank-you"
                 }
               ],
               "image": {

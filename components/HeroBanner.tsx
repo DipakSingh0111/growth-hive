@@ -88,7 +88,7 @@ export default function HeroBanner({
 
   return (
     <section
-      className={`bg-[#001f3f] text-white pt-8 sm:pt-10 md:pt-12 pb-12 sm:pb-16 md:pb-20 overflow-hidden border-t border-[#003b70]/30 ${className ?? ""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 bg-[#001f3f] text-white sm: md: sm: md: overflow-hidden border-t border-[#003b70]/30 ${className ??""}`.trim()}
     >
       <motion.div
         variants={staggerContainer}

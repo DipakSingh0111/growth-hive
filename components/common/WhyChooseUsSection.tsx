@@ -23,9 +23,7 @@ export default function WhyChooseUsSection({
 
   return (
     <section
-      className={`relative overflow-hidden ${
-        dark
-          ? "bg-gradient-to-br from-[#001a3d] via-[#002457] to-[#001633] pt-14 md:pt-20 pb-12 md:pb-14"
+      className={`py-8 sm:py-10 md:py-12 relative overflow-hidden ${ dark ?"bg-gradient-to-br from-[#001a3d] via-[#002457] to-[#001633] pt-14 md:pt-20 pb-12 md:pb-14"
           : "bg-gradient-to-br from-white via-[#f7faff] to-[#eef4ff] py-10 md:py-14"
       } ${className ?? ""}`.trim()}
     >
@@ -122,7 +120,7 @@ export default function WhyChooseUsSection({
                   alt={feature.title}
                   width={44}
                   height={44}
-                  className={`w-11 h-11 object-contain bg-transparent ${dark ? "brightness-0 invert" : ""}`}
+                  className="w-11 h-11 object-contain bg-transparent"
                 />
               </div>
               <h3

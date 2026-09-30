@@ -31,7 +31,7 @@ export default function FAQPage() {
         ]}
       />
 
-      <section className="pt-8 pb-12 md:pt-10 md:pb-20 bg-white">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: md: md: bg-white">
         <div className="max-w-[85rem] mx-auto px-4 md:px-8">
           
           {/* Header */}

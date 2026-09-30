@@ -8,7 +8,7 @@ export default function WhyChooseUsPage() {
     <>
       <PageBanner
         title="Why Choose Us"
-        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Why Choose Us" }]}
+        breadcrumbs={[{ label: "Home", href: "/" }, { label: "About", href: "/about" }, { label: "Why Choose Us" }]}
       />
       <WhyChooseUsSection />
       <TestimonialsSection />

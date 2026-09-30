@@ -48,7 +48,7 @@ export default function LegalPageLayout({
       <PageBanner
         title={
           <>
-            {data.heading.main}{" "}
+            {data.heading.main}{pageId === 'disclaimer' ? "" : " "}
             {data.heading.highlight && (
               <span className="text-[#0099ff]">
                 {data.heading.highlight}
@@ -63,7 +63,7 @@ export default function LegalPageLayout({
       />
 
       <section
-        className={`py-12 md:py-16 bg-white overflow-hidden ${className ?? ""}`.trim()}
+        className={`py-8 sm:py-10 md:py-12 md: bg-white overflow-hidden ${className ??""}`.trim()}
       >
         <motion.div 
           className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 [&>*]:max-w-[1000px]"

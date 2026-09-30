@@ -18,6 +18,7 @@ export default function MissionVisionPage() {
         }
         breadcrumbs={[
           { label: "Home", href: "/" },
+          { label: "About", href: "/about" },
           { label: "Mission & Vision" }
         ]}
       />

@@ -36,7 +36,7 @@ export default function MissionVisionSection({
 
   return (
     <section
-      className={`bg-white pt-16 md:pt-24 pb-12 md:pb-14 overflow-hidden ${className ?? ""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 bg-white md: md: overflow-hidden ${className ??""}`.trim()}
     >
       <div className="max-w-[85rem] mx-auto px-4 md:px-8 flex flex-col gap-16 md:gap-20 lg:gap-12">
         

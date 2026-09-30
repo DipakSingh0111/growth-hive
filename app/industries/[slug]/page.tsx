@@ -46,7 +46,7 @@ export default async function IndustryDetailPage({
       />
 
       {/* Main Content */}
-      <section className="py-8 sm:py-12 md:py-16 lg:py-20 max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: md: sm: md: lg: max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
         <div className="flex flex-col lg:flex-row gap-6 sm:gap-8 lg:gap-10">
           {/* Sidebar — after content on mobile */}
           <aside className="lg:w-[30%] space-y-5 sm:space-y-8 lg:space-y-10 order-2 lg:order-1 lg:sticky lg:top-28 h-fit">
@@ -81,13 +81,13 @@ export default async function IndustryDetailPage({
               <h3 className="text-base sm:text-[18px] font-bold text-[#000b1e] mb-3 sm:mb-4 pb-3 sm:pb-4 border-b border-gray-200">
                 {sidebar.openingHours.title}
               </h3>
-              <div className="space-y-3 sm:space-y-4 mb-5 sm:mb-6">
+              <div className="space-y-3 mb-5 sm:mb-6">
                 {sidebar.openingHours.schedule.map((item, i) => (
-                    <div key={i}>
-                      <h5 className="text-[#000b1e] font-bold text-sm">
+                    <div key={i} className="flex justify-between items-center pb-2 border-b border-gray-200 last:border-0 last:pb-0">
+                      <h5 className="text-[#000b1e] font-bold text-[13px] sm:text-sm">
                         {item.days}
                       </h5>
-                      <p className="text-[#5a7184] text-[13px]">{item.hours}</p>
+                      <p className="text-[#5a7184] text-[12px] sm:text-[13px]">{item.hours}</p>
                     </div>
                   ))}
               </div>

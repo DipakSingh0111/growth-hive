@@ -45,7 +45,7 @@ export default async function ServiceDetailsPage({
         ]}
       />
 
-      <section className="py-8 sm:py-12 md:py-16 lg:py-24 bg-white">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: md: sm: md: lg: bg-white">
         <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
           <div className="flex flex-col lg:flex-row gap-6 sm:gap-8 lg:gap-12">
             {/* Left Sidebar — after content on mobile */}

@@ -70,7 +70,7 @@ export default function Services({
 
   return (
     <section
-      className={`bg-[#001730] text-white py-10 sm:py-12 md:py-16 ${className ?? ""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 bg-[#001730] text-white sm: md: ${className ??""}`.trim()}
     >
       <motion.div
         variants={staggerContainer}

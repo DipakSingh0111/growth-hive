@@ -21,7 +21,7 @@ export default function NotFound() {
         ]}
       />
 
-      <section className="py-16 md:py-24 bg-white flex items-center justify-center">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: md: md: bg-white flex items-center justify-center">
         <div className="max-w-3xl mx-auto px-4 md:px-8 text-center flex flex-col items-center">
           
           <div className="relative w-full max-w-[500px] h-[250px] md:h-[300px] mb-8">

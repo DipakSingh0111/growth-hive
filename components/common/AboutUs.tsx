@@ -11,12 +11,16 @@ const getAboutIcon = (iconName: string) => {
   switch (iconName) {
     case "Lightbulb":
       return (
-        <Lightbulb className="text-[#0066ff] size-5 sm:size-6 md:size-7" strokeWidth={2.5} />
+        <img src="/icons/lightbulb.png" alt="Mission" className="w-8 sm:w-9 md:w-10 h-auto object-contain" />
       );
     case "FaUsers":
-      return <FaUsers className="text-[#0066ff] size-5 sm:size-6 md:size-[26px]" />;
+      return (
+        <img src="/icons/people.png" alt="People" className="w-8 sm:w-9 md:w-10 h-auto object-contain" />
+      );
     case "FaChartColumn":
-      return <FaChartColumn className="text-[#0066ff] size-5 sm:size-6 md:size-[26px]" />;
+      return (
+        <img src="/icons/growth.png" alt="Approach" className="w-8 sm:w-9 md:w-10 h-auto object-contain" />
+      );
     default:
       return null;
   }
@@ -77,7 +81,7 @@ export default function AboutUs({
 
   return (
     <section
-      className={`bg-white py-10 sm:py-12 md:py-16 overflow-hidden ${className ?? ""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 bg-white sm: md: sm: md: overflow-hidden ${className ??""}`.trim()}
     >
       <motion.div
         variants={staggerContainer}

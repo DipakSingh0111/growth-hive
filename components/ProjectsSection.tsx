@@ -49,7 +49,7 @@ export default function ProjectsSection({
 
   return (
     <section
-      className={`bg-white pt-6 sm:pt-8 md:pt-12 pb-10 sm:pb-14 md:pb-20 ${className ?? ""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 bg-white sm: md: sm: md: ${className ??""}`.trim()}
     >
       <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8">
         {/* Header */}
@@ -109,16 +109,6 @@ export default function ProjectsSection({
                 <p className="text-sm sm:text-[15px] leading-relaxed mb-5 sm:mb-6 flex-1 text-gray-500 group-hover:text-blue-100 transition-colors duration-300">
                   {project.description}
                 </p>
-
-                <Link
-                  href="#"
-                  className="inline-flex items-center gap-2 font-bold text-sm sm:text-[15px] transition-colors mt-auto w-fit group/btn text-[#001f3f] group-hover:text-white"
-                >
-                  View Live Project
-                  <div className="size-6 rounded-full flex items-center justify-center transition-colors bg-[#e6f0ff] text-[#0055ff] group-hover:bg-[#0055ff] group-hover:text-white group-hover/btn:shadow-lg">
-                    <BsArrowRight size={14} className="stroke-[1]" />
-                  </div>
-                </Link>
               </div>
             </motion.div>
           ))}

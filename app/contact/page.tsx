@@ -21,7 +21,7 @@ export default function ContactPage() {
         ]}
       />
 
-      <section className="py-12 md:py-16 bg-white">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: md: md: bg-white">
         <div className="max-w-[85rem] mx-auto px-4 md:px-8">
           
           <div className="flex flex-col lg:flex-row gap-10 lg:gap-14">
@@ -45,22 +45,22 @@ export default function ContactPage() {
                 and we&apos;ll get back to you as soon as possible.
               </p>
 
-              <div className="flex flex-col gap-8">
+              <div className="flex flex-col gap-5">
                 {/* Office */}
-                <div className="flex items-start gap-5 group">
+                <div className="flex items-start gap-4 group">
                   <div className="w-14 h-14 rounded-full bg-[#e5f0ff] text-[#0066ff] flex items-center justify-center shrink-0 group-hover:bg-[#0099ff] group-hover:text-white transition-colors duration-300">
                     <MapPin size={24} />
                   </div>
                   <div>
                     <h3 className="text-[#001730] font-extrabold text-[1.1rem] mb-1">Our Office</h3>
-                    <p className="text-[#5a6b82] text-[15px] leading-relaxed max-w-xs">
+                    <p className="text-[#5a6b82] text-[15px] leading-snug max-w-xs">
                       {contact.address}
                     </p>
                   </div>
                 </div>
 
                 {/* Email */}
-                <div className="flex items-start gap-5 group border-t border-gray-100 pt-8">
+                <div className="flex items-start gap-4 group border-t border-gray-100 pt-5">
                   <div className="w-14 h-14 rounded-full bg-[#e5f0ff] text-[#0066ff] flex items-center justify-center shrink-0 group-hover:bg-[#0099ff] group-hover:text-white transition-colors duration-300">
                     <Mail size={24} />
                   </div>
@@ -73,7 +73,7 @@ export default function ContactPage() {
                 </div>
 
                 {/* Phone */}
-                <div className="flex items-start gap-5 group border-t border-gray-100 pt-8">
+                <div className="flex items-start gap-4 group border-t border-gray-100 pt-5">
                   <div className="w-14 h-14 rounded-full bg-[#e5f0ff] text-[#0066ff] flex items-center justify-center shrink-0 group-hover:bg-[#0099ff] group-hover:text-white transition-colors duration-300">
                     <Phone size={24} />
                   </div>
@@ -86,7 +86,7 @@ export default function ContactPage() {
                 </div>
 
                 {/* Working Hours */}
-                <div className="flex items-start gap-5 group border-t border-gray-100 pt-8">
+                <div className="flex items-start gap-4 group border-t border-gray-100 pt-5">
                   <div className="w-14 h-14 rounded-full bg-[#e5f0ff] text-[#0066ff] flex items-center justify-center shrink-0 group-hover:bg-[#0099ff] group-hover:text-white transition-colors duration-300">
                     <Clock size={24} />
                   </div>
@@ -111,39 +111,43 @@ export default function ContactPage() {
                 </p>
 
                 <form className="flex flex-col gap-5">
-                  <input 
-                    type="text" 
-                    placeholder="Your Name *" 
-                    required
-                    className="w-full px-5 py-4 rounded-xl border border-gray-200 bg-white text-[#001730] focus:outline-none focus:border-[#0066ff] focus:ring-1 focus:ring-[#0066ff] transition-all placeholder:text-gray-400"
-                  />
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <input 
+                      type="text" 
+                      placeholder="Your Name *" 
+                      required
+                      className="w-full px-5 py-4 rounded-xl border border-[#e6f0ff] bg-[#f8faff] text-[#001730] focus:outline-none focus:border-[#0066ff] focus:bg-white focus:shadow-[0_4px_20px_rgba(0,102,255,0.08)] transition-all duration-300 placeholder:text-[#8a9bb1]"
+                    />
+                    
+                    <input 
+                      type="email" 
+                      placeholder="Your Email *" 
+                      required
+                      className="w-full px-5 py-4 rounded-xl border border-[#e6f0ff] bg-[#f8faff] text-[#001730] focus:outline-none focus:border-[#0066ff] focus:bg-white focus:shadow-[0_4px_20px_rgba(0,102,255,0.08)] transition-all duration-300 placeholder:text-[#8a9bb1]"
+                    />
+                  </div>
                   
-                  <input 
-                    type="email" 
-                    placeholder="Your Email *" 
-                    required
-                    className="w-full px-5 py-4 rounded-xl border border-gray-200 bg-white text-[#001730] focus:outline-none focus:border-[#0066ff] focus:ring-1 focus:ring-[#0066ff] transition-all placeholder:text-gray-400"
-                  />
-                  
-                  <input 
-                    type="tel" 
-                    placeholder="Your Phone Number *" 
-                    required
-                    className="w-full px-5 py-4 rounded-xl border border-gray-200 bg-white text-[#001730] focus:outline-none focus:border-[#0066ff] focus:ring-1 focus:ring-[#0066ff] transition-all placeholder:text-gray-400"
-                  />
-                  
-                  <input 
-                    type="text" 
-                    placeholder="Subject *" 
-                    required
-                    className="w-full px-5 py-4 rounded-xl border border-gray-200 bg-white text-[#001730] focus:outline-none focus:border-[#0066ff] focus:ring-1 focus:ring-[#0066ff] transition-all placeholder:text-gray-400"
-                  />
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <input 
+                      type="tel" 
+                      placeholder="Your Phone Number *" 
+                      required
+                      className="w-full px-5 py-4 rounded-xl border border-[#e6f0ff] bg-[#f8faff] text-[#001730] focus:outline-none focus:border-[#0066ff] focus:bg-white focus:shadow-[0_4px_20px_rgba(0,102,255,0.08)] transition-all duration-300 placeholder:text-[#8a9bb1]"
+                    />
+                    
+                    <input 
+                      type="text" 
+                      placeholder="Subject *" 
+                      required
+                      className="w-full px-5 py-4 rounded-xl border border-[#e6f0ff] bg-[#f8faff] text-[#001730] focus:outline-none focus:border-[#0066ff] focus:bg-white focus:shadow-[0_4px_20px_rgba(0,102,255,0.08)] transition-all duration-300 placeholder:text-[#8a9bb1]"
+                    />
+                  </div>
                   
                   <textarea 
                     placeholder="Enter your Message *" 
                     rows={4}
                     required
-                    className="w-full px-5 py-4 rounded-xl border border-gray-200 bg-white text-[#001730] focus:outline-none focus:border-[#0066ff] focus:ring-1 focus:ring-[#0066ff] transition-all placeholder:text-gray-400 resize-none"
+                    className="w-full px-5 py-4 rounded-xl border border-[#e6f0ff] bg-[#f8faff] text-[#001730] focus:outline-none focus:border-[#0066ff] focus:bg-white focus:shadow-[0_4px_20px_rgba(0,102,255,0.08)] transition-all duration-300 placeholder:text-[#8a9bb1] resize-none"
                   ></textarea>
 
                   <button 

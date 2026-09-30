@@ -18,6 +18,7 @@ export default function CaseStudiesPage() {
         }
         breadcrumbs={[
           { label: "Home", href: "/" },
+          { label: "Services", href: "/services" },
           { label: "Case Studies" }
         ]}
       />

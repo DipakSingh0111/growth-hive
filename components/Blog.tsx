@@ -61,7 +61,7 @@ function BlogContent({ data, className, limit }: BlogProps) {
 
   return (
     <section
-      className={`bg-white py-10 sm:py-14 md:py-20 ${className ?? ""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 bg-white sm: md: ${className ??""}`.trim()}
     >
       <motion.div
         variants={staggerContainer}

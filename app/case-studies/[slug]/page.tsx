@@ -45,7 +45,7 @@ export default async function CaseStudyDetailsPage({
         ]}
       />
 
-      <section className="py-8 sm:py-12 md:py-16 bg-[#fafcff]">
+      <section className="py-8 sm:py-10 md:py-12 sm: md: sm: md: sm: md: bg-[#fafcff]">
         <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 flex flex-col gap-6 sm:gap-8 md:gap-12 lg:gap-14">
           {/* Hero */}
           <div className={cardClass}>
@@ -93,15 +93,7 @@ export default async function CaseStudyDetailsPage({
                   </span>
                 </div>
               </div>
-
-              <Link
-                href="#"
-                className="mt-2 sm:mt-4 inline-flex justify-center w-full sm:w-max bg-[#0066ff] hover:bg-[#0044cc] text-white px-8 sm:px-10 py-3 rounded-md font-bold text-sm sm:text-[15px] transition-colors"
-              >
-                Live Link
-              </Link>
             </div>
-
             <div className="flex-1 w-full aspect-[16/10] sm:aspect-auto sm:h-[320px] md:h-[400px] lg:h-[450px] relative rounded-xl sm:rounded-2xl overflow-hidden shadow-md sm:shadow-lg border border-gray-100 order-1 lg:order-2">
               <Image
                 src={caseStudy.mainImage}
