@@ -20,7 +20,7 @@ export default async function ServiceDetailsPage({
   const slug = resolvedParams.slug;
 
   const serviceDetail = site.services.serviceDetails.find(
-    (s) => s.slug === slug
+    (s) => s.slug === slug,
   );
   const allServices = site.services.list;
 
@@ -40,7 +40,8 @@ export default async function ServiceDetailsPage({
           { label: "Home", href: "/" },
           { label: "Services", href: "/services" },
           {
-            label: `${serviceDetail.title} ${serviceDetail.highlight || ""}`.trim(),
+            label:
+              `${serviceDetail.title} ${serviceDetail.highlight || ""}`.trim(),
           },
         ]}
       />
@@ -87,13 +88,17 @@ export default async function ServiceDetailsPage({
                     <h4 className="text-[#001f3f] font-bold text-sm mb-1">
                       Monday - Friday
                     </h4>
-                    <p className="text-[#0055ff] text-sm">09:00 AM - 06:00 PM</p>
+                    <p className="text-[#0055ff] text-sm">
+                      09:00 AM - 06:00 PM
+                    </p>
                   </div>
                   <div>
                     <h4 className="text-[#001f3f] font-bold text-sm mb-1">
                       Saturday
                     </h4>
-                    <p className="text-[#0055ff] text-sm">09:00 AM - 02:00 PM</p>
+                    <p className="text-[#0055ff] text-sm">
+                      09:00 AM - 02:00 PM
+                    </p>
                   </div>
                   <div>
                     <h4 className="text-[#001f3f] font-bold text-sm mb-1">
@@ -193,7 +198,10 @@ export default async function ServiceDetailsPage({
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 sm:gap-x-8 gap-y-3 sm:gap-y-4 bg-[#f8faff] rounded-xl sm:rounded-2xl p-4 sm:p-6 md:p-8">
                   {serviceDetail.challenge.list.map((item, index) => (
-                    <div key={index} className="flex items-start gap-2.5 sm:gap-3">
+                    <div
+                      key={index}
+                      className="flex items-start gap-2.5 sm:gap-3"
+                    >
                       <span className="mt-0.5 text-[#0055ff] text-sm shrink-0">
                         ✓
                       </span>
