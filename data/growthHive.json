@@ -124,7 +124,7 @@
                       "label": "Testimonials",
                       "href": "/testimonials"
                     },
-                   
+
                     {
                       "label": "Our Teams",
                       "href": "/team"
@@ -151,7 +151,8 @@
                     {
                       "label": "Pricing",
                       "href": "/pricing"
-                    }, {
+                    },
+                    {
                       "label": "Clients",
                       "href": "/clients"
                     }
@@ -2059,8 +2060,8 @@
               },
               "disclaimer": {
                 "heading": {
-                  "main": "Dis",
-                  "highlight": "claimer"
+                  "main": "Disclaimer",
+                  "highlight": ""
                 },
                 "description": "The information provided by GrowthHive on our website is for general informational purposes only.",
                 "policies": [
@@ -2204,10 +2205,7 @@
             "GrowthHiveIndustriesPage1": {
               "hero": {
                 "title": "Industries We Serve",
-                "breadcrumb": [
-                  "Home",
-                  "Industries We Serve"
-                ],
+                "breadcrumb": ["Home", "Industries We Serve"],
                 "titleMain": "Industries ",
                 "titleHighlight": "We Serve"
               },
@@ -2798,10 +2796,7 @@
             "GrowthHiveTeamPage1": {
               "hero": {
                 "title": "Our Teams",
-                "breadcrumb": [
-                  "Home",
-                  "Our Teams"
-                ],
+                "breadcrumb": ["Home", "Our Teams"],
                 "titleMain": "Our ",
                 "titleHighlight": "Teams"
               },
@@ -3331,10 +3326,7 @@
               "hero": {
                 "titleMain": "Site",
                 "titleHighlight": "map",
-                "breadcrumb": [
-                  "Home",
-                  "Sitemap"
-                ]
+                "breadcrumb": ["Home", "Sitemap"]
               },
               "content": {
                 "badge": "DISCLAIMER",

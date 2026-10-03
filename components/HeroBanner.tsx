@@ -88,28 +88,28 @@ export default function HeroBanner({
 
   return (
     <section
-      className={`py-8 sm:py-10 md:py-12 bg-[#001f3f] text-white sm: md: sm: md: overflow-hidden border-t border-[#003b70]/30 ${className ??""}`.trim()}
+      className={`py-8 sm:py-10 md:py-12 lg:py-10 xl:py-12 2xl:py-16 lg:min-h-[calc(100svh-128px)] lg:flex lg:items-center bg-[#001f3f] text-white overflow-hidden border-t border-[#003b70]/30 ${className ??""}`.trim()}
     >
       <motion.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-50px" }}
-        className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 flex flex-col lg:flex-row items-center justify-between gap-8 sm:gap-10 lg:gap-12"
+        className="w-full max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 flex flex-col lg:flex-row items-center justify-between gap-8 sm:gap-10 lg:gap-8 xl:gap-12"
       >
         {/* Left Content */}
         <motion.div
           variants={fadeInUp}
-          className="w-full lg:w-[55%] flex flex-col items-start z-10"
+          className="w-full lg:w-[55%] xl:flex-1 flex flex-col items-start z-10"
         >
-          <div className="inline-flex items-center gap-2 bg-[#003b70]/50 border border-[#0099ff]/20 rounded-full px-3 sm:px-4 py-1.5 mb-5 sm:mb-7 md:mb-8 text-xs sm:text-sm">
+          <div className="inline-flex items-center gap-2 bg-[#003b70]/50 border border-[#0099ff]/20 rounded-full px-3 sm:px-4 py-1.5 mb-5 sm:mb-7 md:mb-8 lg:mb-6 2xl:mb-8 text-xs sm:text-sm">
             <BarChart2 size={14} className="text-[#0099ff] shrink-0 sm:w-4 sm:h-4" />
             <span className="text-gray-200 font-medium whitespace-normal sm:whitespace-nowrap">
               {heroBanner.badge}
             </span>
           </div>
 
-          <h1 className="text-[1.75rem] leading-[1.2] sm:text-4xl md:text-5xl lg:text-[3.5rem] font-bold mb-4 sm:mb-6 tracking-tight">
+          <h1 className="text-[1.75rem] leading-[1.2] sm:text-4xl md:text-5xl lg:text-[2.5rem] xl:text-[2.8rem] 2xl:text-[3.5rem] font-bold mb-4 sm:mb-6 tracking-tight">
             <span className="whitespace-normal md:whitespace-pre-line">
               {heroBanner.heading.main}
             </span>
@@ -132,34 +132,28 @@ export default function HeroBanner({
             </span>
           </h1>
 
-          <p className="text-white/90 text-sm sm:text-base md:text-lg mb-8 sm:mb-10 md:mb-12 max-w-xl leading-relaxed">
+          <p className="text-white/90 text-sm sm:text-base md:text-lg lg:text-base xl:text-lg mb-8 sm:mb-10 md:mb-12 lg:mb-8 2xl:mb-10 max-w-xl leading-relaxed">
             {heroBanner.description}
           </p>
 
-          {/* Features — 2x2 on mobile, 4 columns on tablet, divided row on lg+ */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-3 md:gap-x-4 gap-y-5 w-full lg:flex lg:flex-nowrap lg:items-start lg:gap-0 lg:divide-x lg:divide-white/20">
+          {/* Features */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-3 sm:gap-x-4 gap-y-6 w-full mt-2 lg:flex lg:flex-nowrap lg:justify-between lg:gap-4 lg:max-w-[640px] 2xl:max-w-[720px]">
             {heroBanner.features.map((feature, index) => (
               <div
                 key={index}
-                className={`flex items-start gap-2 sm:gap-2.5 ${
-                  index === 0
-                    ? "lg:pr-5 xl:pr-6"
-                    : index === heroBanner.features.length - 1
-                      ? "lg:pl-5 xl:pl-6"
-                      : "lg:px-5 xl:px-6"
-                }`}
+                className="flex items-start gap-2 sm:gap-3 lg:gap-2.5 lg:whitespace-nowrap"
               >
                 {getFeatureIcon(
                   feature.icon,
-                  "text-[#3BA9F4] shrink-0 mt-0.5 size-6 lg:size-8",
+                  "text-[#3BA9F4] shrink-0 mt-0.5 size-6 lg:size-7 xl:size-8 2xl:size-9",
                   28,
                   2.5
                 )}
                 <div className="flex flex-col min-w-0">
-                  <span className="font-semibold text-xs sm:text-sm text-white leading-snug">
+                  <span className="font-semibold text-xs sm:text-sm 2xl:text-base text-white leading-snug">
                     {feature.title}
                   </span>
-                  <span className="text-white/70 text-[11px] sm:text-xs mt-0.5 leading-snug">
+                  <span className="text-white/70 text-[11px] sm:text-xs 2xl:text-sm mt-0.5 leading-snug">
                     {feature.subtitle}
                   </span>
                 </div>
@@ -171,14 +165,14 @@ export default function HeroBanner({
         {/* Right Content — image */}
         <motion.div
           variants={fadeInUp}
-          className="w-full lg:w-[45%] flex justify-center lg:justify-end relative mt-2 sm:mt-4 lg:mt-0"
+          className="w-full lg:w-[45%] flex justify-center lg:justify-end relative mt-6 sm:mt-8 lg:mt-0"
         >
-          <div className="relative w-full max-w-[20rem] sm:max-w-md md:max-w-lg lg:max-w-2xl scale-100 xl:scale-110 xl:origin-right">
+          <div className="relative w-full max-w-[20rem] sm:max-w-md md:max-w-lg lg:max-w-[min(100%,calc((100vh-240px)*1.21))] lg:min-w-[340px]">
             <Image
               src={heroBanner.image.src}
               alt={heroBanner.image.alt || "Hero Banner"}
-              width={800}
-              height={700}
+              width={550}
+              height={454}
               className="w-full h-auto object-contain mix-blend-lighten"
               priority
               sizes="(max-width: 640px) 90vw, (max-width: 1024px) 60vw, 45vw"

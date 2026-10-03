@@ -11,7 +11,7 @@ interface PageBannerProps {
 
 export default function PageBanner({ title, breadcrumbs }: PageBannerProps) {
   return (
-    <section className="bg-[#001f3f] py-12 sm:py-16 md:py-24 lg:py-28 relative overflow-hidden border-t border-[#003b70]/40">
+    <section className="bg-[#001f3f] py-8 sm:py-10 md:py-12 lg:py-16 relative overflow-hidden border-t border-[#003b70]/40">
       <div className="max-w-[85rem] mx-auto px-4 sm:px-6 md:px-8 relative z-10 flex flex-col items-center justify-center text-center">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
@@ -19,7 +19,6 @@ export default function PageBanner({ title, breadcrumbs }: PageBannerProps) {
           transition={{ duration: 0.4 }}
           className="w-full max-w-3xl"
         >
-          <div className="h-1 w-8 sm:w-10 bg-[#0099ff] mx-auto mb-3" />
           <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[2.75rem] font-extrabold text-white mb-2.5 leading-tight px-1">
             {title}
           </h1>

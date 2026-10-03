@@ -73,14 +73,14 @@ export default function Navbar({
     <nav
       className={`bg-[#001f3f] text-white relative z-40 ${className ?? ""}`.trim()}
     >
-      <div className="max-w-[85rem] mx-auto py-3 md:py-4 px-4 sm:px-6 md:px-8 flex justify-between items-center gap-4">
+      <div className="max-w-[85rem] mx-auto py-2 md:py-3 px-4 sm:px-6 md:px-8 flex justify-between items-center gap-4">
         <Link href="/" className="flex items-center shrink-0" onClick={closeMenu}>
           <Image
             src={global.logo.src}
             alt={global.logo.alt || "Logo"}
             width={350}
             height={100}
-            className="h-16 sm:h-[4.5rem] md:h-16 lg:h-20 w-auto object-contain"
+            className="h-12 sm:h-14 lg:h-16 w-auto object-contain"
             priority
           />
         </Link>
